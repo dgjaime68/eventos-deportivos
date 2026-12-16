@@ -3,7 +3,7 @@ import urllib.request
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-DIAS_FUTBOL = 2
+DIAS_FUTBOL = 7
 
 TZ = ZoneInfo("America/Guayaquil")
 AHORA = datetime.now(TZ)
