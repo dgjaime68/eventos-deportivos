@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-15",
-  "actualizado": "2026-12-15 23:38",
+  "actualizado": "2026-12-15 23:47",
   "deporte": "Hockey",
   "total": 11,
   "eventos": [
@@ -197,11 +197,11 @@
       "visitante": {
         "nombre": "New York Islanders",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-        "marcador": "2"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-16T02:00Z",
       "hora_local": "2026-12-15 21:00",
-      "estado": "In Progress",
+      "estado": "Final",
       "fuente": "ESPN"
     },
     {
@@ -221,7 +221,7 @@
       },
       "hora_utc": "2026-12-16T02:30Z",
       "hora_local": "2026-12-15 21:30",
-      "estado": "End of Period",
+      "estado": "In Progress",
       "fuente": "ESPN"
     }
   ]
