@@ -56,6 +56,10 @@ except Exception:
     previo = {}
 
 
+def lim(x):
+    return (x or "").strip()
+
+
 def get_json(url):
     req = urllib.request.Request(url, headers=CABECERAS)
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -66,7 +70,7 @@ def equipos_espn(deporte, ruta, codigo, pais):
     data = get_json(URL.format(ruta, codigo))
     sports = data.get("sports") or [{}]
     liga = (sports[0].get("leagues") or [{}])[0]
-    nombre_liga = liga.get("name") or codigo
+    nombre_liga = lim(liga.get("name")) or codigo
     salida = []
     vistos = set()
     for item in liga.get("teams") or []:
@@ -77,10 +81,10 @@ def equipos_espn(deporte, ruta, codigo, pais):
         vistos.add(tid)
         logos = t.get("logos") or []
         e = {
-            "n": t.get("displayName", ""),
-            "c": t.get("shortDisplayName", ""),
-            "a": t.get("name", ""),
-            "ab": t.get("abbreviation", ""),
+            "n": lim(t.get("displayName")),
+            "c": lim(t.get("shortDisplayName")),
+            "a": lim(t.get("name")),
+            "ab": lim(t.get("abbreviation")),
             "l": logos[0].get("href", "") if logos else "",
             "li": codigo,
             "ln": nombre_liga,
@@ -112,24 +116,25 @@ def equipos_mlb():
     por = {}
     for t in data.get("teams") or []:
         lig = t.get("league") or {}
-        nombre_liga = lig.get("name") or "Liga invernal"
+        nombre_liga = lim(lig.get("name")) or "Liga invernal"
+        pais = pais_invernal(nombre_liga)
+        if not pais:
+            continue
         if lig.get("id"):
             liga_id = "mlb-" + str(lig.get("id"))
         else:
             liga_id = "mlb-" + nombre_liga.lower().replace(" ", "-")
         e = {
-            "n": t.get("name", ""),
-            "c": t.get("shortName") or t.get("teamName", ""),
-            "a": t.get("teamName", ""),
-            "ab": t.get("abbreviation", ""),
+            "n": lim(t.get("name")),
+            "c": lim(t.get("shortName") or t.get("teamName")),
+            "a": lim(t.get("teamName")),
+            "ab": lim(t.get("abbreviation")),
             "l": "",
             "li": liga_id,
             "ln": nombre_liga,
             "d": BEI,
+            "p": pais,
         }
-        pais = pais_invernal(nombre_liga)
-        if pais:
-            e["p"] = pais
         por.setdefault(liga_id, []).append(e)
     return por
 
@@ -156,7 +161,7 @@ try:
 except Exception as e:
     errores.append("beisbol-invierno: " + str(e) + " (se conservaron los datos anteriores)")
     for k in previo:
-        if k.startswith("mlb-"):
+        if k.startswith("mlb-") and previo[k] and previo[k][0].get("p"):
             ligas[k] = previo[k]
 
 por_liga = {k: len(v) for k, v in ligas.items()}
