@@ -1,12 +1,16 @@
 import json
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
+
+DIAS_FUTBOL = 2
 
 TZ = ZoneInfo("America/Guayaquil")
 AHORA = datetime.now(TZ)
 FECHA = AHORA.strftime("%Y%m%d")
 FECHA_ISO = AHORA.strftime("%Y-%m-%d")
+MANANA_ISO = (AHORA + timedelta(days=1)).strftime("%Y-%m-%d")
+FECHA_FUTBOL = FECHA + "-" + (AHORA + timedelta(days=DIAS_FUTBOL - 1)).strftime("%Y%m%d")
 
 BASE = "https://site.api.espn.com/apis/site/v2/sports/{}/{}/scoreboard?dates={}&limit=300{}"
 
@@ -44,11 +48,27 @@ LIGAS.append((HOC, "hockey", "nhl", ""))
 
 errores = []
 
+CABECERAS = {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36",
+    "Accept": "application/json",
+}
+
 
 def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(url, headers=CABECERAS)
     with urllib.request.urlopen(req, timeout=25) as r:
         return json.load(r)
+
+
+def box_datos(fecha_iso):
+    ultimo = None
+    for clave in ("123", "3"):
+        url = "https://www.thesportsdb.com/api/v1/json/" + clave + "/eventsday.php?d=" + fecha_iso + "&s=Boxing"
+        try:
+            return get_json(url)
+        except Exception as e:
+            ultimo = e
+    raise ultimo
 
 
 def lado(comp):
@@ -72,7 +92,8 @@ eventos = {}
 
 for deporte, ruta, codigo, extra in LIGAS:
     try:
-        data = get_json(BASE.format(ruta, codigo, FECHA, extra))
+        fechas = FECHA_FUTBOL if deporte == FUT else FECHA
+        data = get_json(BASE.format(ruta, codigo, fechas, extra))
         liga = (data.get("leagues") or [{}])[0]
         liga_nombre = liga.get("name", codigo)
         liga_logo = (liga.get("logos") or [{}])[0].get("href", "")
@@ -101,8 +122,36 @@ for deporte, ruta, codigo, extra in LIGAS:
         errores.append(ruta + "/" + codigo + ": " + str(e))
 
 try:
-    url = "https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d=" + FECHA_ISO + "&s=Boxing"
-    data = get_json(url)
+    for dia in (FECHA_ISO, MANANA_ISO):
+        url = "https://statsapi.mlb.com/api/v1/schedule?sportId=17&hydrate=team(league)&date=" + dia
+        data = get_json(url)
+        for d in data.get("dates") or []:
+            for g in d.get("games") or []:
+                t = g.get("teams") or {}
+                casa = t.get("home") or {}
+                fuera = t.get("away") or {}
+                ct = casa.get("team") or {}
+                ft = fuera.get("team") or {}
+                eid = "mlb-" + str(g.get("gamePk"))
+                iso = g.get("gameDate", "") or ""
+                nombre_liga = (ct.get("league") or {}).get("name") or "Liga invernal"
+                eventos[eid] = {
+                    "id": eid,
+                    "deporte": BEI,
+                    "liga": nombre_liga,
+                    "liga_logo": "",
+                    "local": {"nombre": ct.get("name", ""), "logo": "", "marcador": str(casa.get("score", ""))},
+                    "visitante": {"nombre": ft.get("name", ""), "logo": "", "marcador": str(fuera.get("score", ""))},
+                    "hora_utc": iso,
+                    "hora_local": hora_local(iso),
+                    "estado": (g.get("status") or {}).get("detailedState", ""),
+                    "fuente": "MLB",
+                }
+except Exception as e:
+    errores.append("beisbol-invierno: " + str(e))
+
+try:
+    data = box_datos(FECHA_ISO)
     for ev in data.get("events") or []:
         nombre = ev.get("strEvent", "")
         partes = nombre.split(" vs ")
