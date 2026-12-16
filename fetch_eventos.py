@@ -71,6 +71,23 @@ def box_datos(fecha_iso):
     raise ultimo
 
 
+def mlb_datos(dia):
+    base = "https://statsapi.mlb.com/api/v1/schedule?sportId=17&date=" + dia + "&hydrate="
+    try:
+        return get_json(base + "team(league),linescore")
+    except Exception:
+        return get_json(base + "team(league)")
+
+
+def norm_texto(txt):
+    s = (txt or "").lower()
+    if "final" in s or "finished" in s or "full time" in s or s == "ft":
+        return "post"
+    if "scheduled" in s or "not started" in s or "preview" in s or s in ("", "ns"):
+        return "pre"
+    return "in"
+
+
 def lado(comp):
     t = comp.get("team") or comp.get("athlete") or {}
     return {
@@ -78,6 +95,21 @@ def lado(comp):
         "logo": t.get("logo") or (t.get("flag") or {}).get("href") or "",
         "marcador": comp.get("score", ""),
     }
+
+
+def transmision(comp):
+    salida = []
+    for b in comp.get("broadcasts") or []:
+        for n in b.get("names") or []:
+            t = n.strip() if isinstance(n, str) else ""
+            if t and t not in salida:
+                salida.append(t)
+    for g in comp.get("geoBroadcasts") or []:
+        m = (g.get("media") or {}).get("shortName")
+        t = m.strip() if isinstance(m, str) else ""
+        if t and t not in salida:
+            salida.append(t)
+    return salida
 
 
 def hora_local(iso):
@@ -110,17 +142,27 @@ for deporte, ruta, codigo, extra in LIGAS:
             local = next((c for c in cs if c.get("homeAway") == "home"), cs[0])
             visita = next((c for c in cs if c.get("homeAway") == "away"), cs[1])
             eid = "espn-" + codigo + "-" + str(ev.get("id"))
-            estado = ((ev.get("status") or {}).get("type") or {}).get("description", "")
+            tipo = (ev.get("status") or {}).get("type") or {}
+            estado = tipo.get("description", "")
+            en = tipo.get("state", "")
+            if en not in ("pre", "in", "post"):
+                en = norm_texto(estado)
+            detalle = tipo.get("shortDetail", "") if en in ("in", "post") else ""
             eventos[eid] = {
                 "id": eid,
                 "deporte": deporte,
                 "liga": liga_nombre,
+                "liga_id": codigo,
                 "liga_logo": liga_logo,
                 "local": lado(local),
                 "visitante": lado(visita),
                 "hora_utc": ev.get("date", ""),
                 "hora_local": hora_local(ev.get("date", "")),
                 "estado": estado,
+                "estado_norm": en,
+                "estado_codigo": tipo.get("name", ""),
+                "detalle": detalle,
+                "transmision": transmision(comp),
                 "fuente": "ESPN",
             }
     if liga_error:
@@ -128,8 +170,7 @@ for deporte, ruta, codigo, extra in LIGAS:
 
 try:
     for dia in (FECHA_ISO, MANANA_ISO):
-        url = "https://statsapi.mlb.com/api/v1/schedule?sportId=17&hydrate=team(league)&date=" + dia
-        data = get_json(url)
+        data = mlb_datos(dia)
         for d in data.get("dates") or []:
             for g in d.get("games") or []:
                 t = g.get("teams") or {}
@@ -137,19 +178,45 @@ try:
                 fuera = t.get("away") or {}
                 ct = casa.get("team") or {}
                 ft = fuera.get("team") or {}
+                st = g.get("status") or {}
+                ls = g.get("linescore") or {}
+                lt = ls.get("teams") or {}
                 eid = "mlb-" + str(g.get("gamePk"))
                 iso = g.get("gameDate", "") or ""
-                nombre_liga = (ct.get("league") or {}).get("name") or "Liga invernal"
+                lig = ct.get("league") or {}
+                nombre_liga = lig.get("name") or "Liga invernal"
+                if lig.get("id"):
+                    liga_id = "mlb-" + str(lig.get("id"))
+                else:
+                    liga_id = "mlb-" + nombre_liga.lower().replace(" ", "-")
+                mapa = {"Preview": "pre", "Live": "in", "Final": "post"}
+                en = mapa.get(st.get("abstractGameState", "")) or norm_texto(st.get("detailedState", ""))
+                detalle = ""
+                if en == "in":
+                    detalle = (str(ls.get("inningState", "")) + " " + str(ls.get("currentInningOrdinal", ""))).strip()
+                elif en == "post":
+                    detalle = st.get("detailedState", "")
+                mc = casa.get("score")
+                if mc is None:
+                    mc = (lt.get("home") or {}).get("runs")
+                mv = fuera.get("score")
+                if mv is None:
+                    mv = (lt.get("away") or {}).get("runs")
                 eventos[eid] = {
                     "id": eid,
                     "deporte": BEI,
                     "liga": nombre_liga,
+                    "liga_id": liga_id,
                     "liga_logo": "",
-                    "local": {"nombre": ct.get("name", ""), "logo": "", "marcador": str(casa.get("score", ""))},
-                    "visitante": {"nombre": ft.get("name", ""), "logo": "", "marcador": str(fuera.get("score", ""))},
+                    "local": {"nombre": ct.get("name", ""), "logo": "", "marcador": "" if mc is None else str(mc), "id_equipo": ct.get("id", "")},
+                    "visitante": {"nombre": ft.get("name", ""), "logo": "", "marcador": "" if mv is None else str(mv), "id_equipo": ft.get("id", "")},
                     "hora_utc": iso,
                     "hora_local": hora_local(iso),
-                    "estado": (g.get("status") or {}).get("detailedState", ""),
+                    "estado": st.get("detailedState", ""),
+                    "estado_norm": en,
+                    "estado_codigo": st.get("statusCode", ""),
+                    "detalle": detalle,
+                    "transmision": [],
                     "fuente": "MLB",
                 }
 except Exception as e:
@@ -166,16 +233,23 @@ try:
         iso = ev.get("strTimestamp", "") or ""
         if iso and not iso.endswith("Z") and "+" not in iso:
             iso += "Z"
+        est = ev.get("strStatus", "") or ""
+        en = norm_texto(est)
         eventos[eid] = {
             "id": eid,
             "deporte": "Box",
             "liga": ev.get("strLeague", "Boxeo"),
+            "liga_id": "tsdb-" + str(ev.get("idLeague", "")),
             "liga_logo": ev.get("strLeagueBadge", "") or "",
             "local": {"nombre": a, "logo": ev.get("strHomeTeamBadge", "") or "", "marcador": ""},
             "visitante": {"nombre": b, "logo": ev.get("strAwayTeamBadge", "") or "", "marcador": ""},
             "hora_utc": iso,
             "hora_local": hora_local(iso),
-            "estado": ev.get("strStatus", "") or "",
+            "estado": est,
+            "estado_norm": en,
+            "estado_codigo": est,
+            "detalle": est if en != "pre" else "",
+            "transmision": [],
             "imagen": ev.get("strThumb", "") or "",
             "fuente": "TheSportsDB",
         }
