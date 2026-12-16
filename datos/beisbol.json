@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "actualizado": "2026-12-16 10:49",
+  "actualizado": "2026-12-16 14:39",
   "deporte": "Béisbol",
   "total": 21,
   "eventos": [
@@ -8,420 +8,567 @@
       "id": "mlb-851494",
       "deporte": "Béisbol",
       "liga": "Liga de Beisbol Dominicano",
+      "liga_id": "mlb-131",
       "liga_logo": "",
       "local": {
         "nombre": "Gigantes del Cibao",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 670
       },
       "visitante": {
         "nombre": "Leones del Escogido",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 671
       },
       "hora_utc": "2026-12-16T23:00:00Z",
       "hora_local": "2026-12-16 18:00",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-869921",
       "deporte": "Béisbol",
       "liga": "Liga Venezuela Beisbol Profesional",
+      "liga_id": "mlb-135",
       "liga_logo": "",
       "local": {
         "nombre": "Caribes de Anzoategui",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 694
       },
       "visitante": {
         "nombre": "Cardenales de Lara",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 693
       },
       "hora_utc": "2026-12-16T23:00:00Z",
       "hora_local": "2026-12-16 18:00",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-869913",
       "deporte": "Béisbol",
       "liga": "Liga Venezuela Beisbol Profesional",
+      "liga_id": "mlb-135",
       "liga_logo": "",
       "local": {
         "nombre": "Aguilas del Zulia",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 692
       },
       "visitante": {
         "nombre": "Tigres de Aragua",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 699
       },
       "hora_utc": "2026-12-16T23:00:00Z",
       "hora_local": "2026-12-16 18:00",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-872010",
       "deporte": "Béisbol",
       "liga": "Liga de Beisbol Profesional Roberto Clemente",
+      "liga_id": "mlb-133",
       "liga_logo": "",
       "local": {
         "nombre": "Indios de Mayaguez",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 688
       },
       "visitante": {
         "nombre": "Gigantes de Carolina",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 687
       },
       "hora_utc": "2026-12-16T23:21:00Z",
       "hora_local": "2026-12-16 18:21",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-872011",
       "deporte": "Béisbol",
       "liga": "Liga de Beisbol Profesional Roberto Clemente",
+      "liga_id": "mlb-133",
       "liga_logo": "",
       "local": {
         "nombre": "Leones de Ponce",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 689
       },
       "visitante": {
         "nombre": "Cangrejeros de Santurce",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 685
       },
       "hora_utc": "2026-12-16T23:21:00Z",
       "hora_local": "2026-12-16 18:21",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-851511",
       "deporte": "Béisbol",
       "liga": "Liga de Beisbol Dominicano",
+      "liga_id": "mlb-131",
       "liga_logo": "",
       "local": {
         "nombre": "Estrellas Orientales",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 669
       },
       "visitante": {
         "nombre": "Aguilas Cibaenas",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 667
       },
       "hora_utc": "2026-12-16T23:30:00Z",
       "hora_local": "2026-12-16 18:30",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-851443",
       "deporte": "Béisbol",
       "liga": "Liga de Beisbol Dominicano",
+      "liga_id": "mlb-131",
       "liga_logo": "",
       "local": {
         "nombre": "Tigres del Licey",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 672
       },
       "visitante": {
         "nombre": "Toros del Este",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 668
       },
       "hora_utc": "2026-12-16T23:30:00Z",
       "hora_local": "2026-12-16 18:30",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850296",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Tomateros de Culiacan",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 678
       },
       "visitante": {
         "nombre": "Aguilas de Mexicali",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 673
       },
       "hora_utc": "2026-12-17T02:05:00Z",
       "hora_local": "2026-12-16 21:05",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850294",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Yaquis de Obregon",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 680
       },
       "visitante": {
         "nombre": "Naranjeros de Hermosillo",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 677
       },
       "hora_utc": "2026-12-17T02:10:00Z",
       "hora_local": "2026-12-16 21:10",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850298",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Mayos de Navojoa",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 676
       },
       "visitante": {
         "nombre": "Charros de Jalisco",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 674
       },
       "hora_utc": "2026-12-17T02:30:00Z",
       "hora_local": "2026-12-16 21:30",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850299",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Caneros de los Mochis",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 675
       },
       "visitante": {
         "nombre": "Venados de Mazatlan",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 679
       },
       "hora_utc": "2026-12-17T02:30:00Z",
       "hora_local": "2026-12-16 21:30",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850289",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Algodoneros de Guasave",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 5482
       },
       "visitante": {
         "nombre": "Jaguares de Nayarit",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 6483
       },
       "hora_utc": "2026-12-17T02:30:00Z",
       "hora_local": "2026-12-16 21:30",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-851228",
       "deporte": "Béisbol",
       "liga": "Australian Baseball League",
+      "liga_id": "mlb-595",
       "liga_logo": "",
       "local": {
         "nombre": "Sydney Blue Sox",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 4069
       },
       "visitante": {
         "nombre": "Adelaide Giants",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 4064
       },
       "hora_utc": "2026-12-17T08:00:00Z",
       "hora_local": "2026-12-17 03:00",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-851252",
       "deporte": "Béisbol",
       "liga": "Australian Baseball League",
+      "liga_id": "mlb-595",
       "liga_logo": "",
       "local": {
         "nombre": "Perth Heat",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 4068
       },
       "visitante": {
         "nombre": "Brisbane Bandits",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 4065
       },
       "hora_utc": "2026-12-17T11:00:00Z",
       "hora_local": "2026-12-17 06:00",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-869903",
       "deporte": "Béisbol",
       "liga": "Liga Venezuela Beisbol Profesional",
+      "liga_id": "mlb-135",
       "liga_logo": "",
       "local": {
         "nombre": "Navegantes del Magallanes",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 696
       },
       "visitante": {
         "nombre": "Leones del Caracas",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 695
       },
       "hora_utc": "2026-12-17T23:00:00Z",
       "hora_local": "2026-12-17 18:00",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-872012",
       "deporte": "Béisbol",
       "liga": "Liga de Beisbol Profesional Roberto Clemente",
+      "liga_id": "mlb-133",
       "liga_logo": "",
       "local": {
         "nombre": "Gigantes de Carolina",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 687
       },
       "visitante": {
         "nombre": "Cangrejeros de Santurce",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 685
       },
       "hora_utc": "2026-12-17T23:21:00Z",
       "hora_local": "2026-12-17 18:21",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850288",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Tomateros de Culiacan",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 678
       },
       "visitante": {
         "nombre": "Aguilas de Mexicali",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 673
       },
       "hora_utc": "2026-12-18T02:05:00Z",
       "hora_local": "2026-12-17 21:05",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850295",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Yaquis de Obregon",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 680
       },
       "visitante": {
         "nombre": "Naranjeros de Hermosillo",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 677
       },
       "hora_utc": "2026-12-18T02:10:00Z",
       "hora_local": "2026-12-17 21:10",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850291",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Mayos de Navojoa",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 676
       },
       "visitante": {
         "nombre": "Charros de Jalisco",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 674
       },
       "hora_utc": "2026-12-18T02:30:00Z",
       "hora_local": "2026-12-17 21:30",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850297",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Caneros de los Mochis",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 675
       },
       "visitante": {
         "nombre": "Venados de Mazatlan",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 679
       },
       "hora_utc": "2026-12-18T02:30:00Z",
       "hora_local": "2026-12-17 21:30",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     },
     {
       "id": "mlb-850301",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
         "nombre": "Algodoneros de Guasave",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 5482
       },
       "visitante": {
         "nombre": "Jaguares de Nayarit",
         "logo": "",
-        "marcador": ""
+        "marcador": "",
+        "id_equipo": 6483
       },
       "hora_utc": "2026-12-18T02:30:00Z",
       "hora_local": "2026-12-17 21:30",
       "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
       "fuente": "MLB"
     }
   ]
