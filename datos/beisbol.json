@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-15",
-  "actualizado": "2026-12-15 23:47",
+  "actualizado": "2026-12-15 23:58",
   "deporte": "Béisbol",
   "total": 26,
   "eventos": [
@@ -212,16 +212,16 @@
       "local": {
         "nombre": "Yaquis de Obregon",
         "logo": "",
-        "marcador": ""
+        "marcador": "7"
       },
       "visitante": {
         "nombre": "Naranjeros de Hermosillo",
         "logo": "",
-        "marcador": ""
+        "marcador": "1"
       },
       "hora_utc": "2026-12-16T02:10:00Z",
       "hora_local": "2026-12-15 21:10",
-      "estado": "In Progress",
+      "estado": "Game Over",
       "fuente": "MLB"
     },
     {

@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-15",
-  "actualizado": "2026-12-15 23:47",
+  "actualizado": "2026-12-15 23:58",
   "deporte": "Basquetbol",
   "total": 79,
   "eventos": [
@@ -1512,12 +1512,12 @@
       "local": {
         "nombre": "Seattle U Redhawks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
-        "marcador": "70"
+        "marcador": "76"
       },
       "visitante": {
         "nombre": "Austin Peay Governors",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
-        "marcador": "51"
+        "marcador": "55"
       },
       "hora_utc": "2026-12-16T03:00Z",
       "hora_local": "2026-12-15 22:00",
@@ -1572,12 +1572,12 @@
       "local": {
         "nombre": "Portland Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "marcador": "28"
+        "marcador": "37"
       },
       "visitante": {
         "nombre": "Denver Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-        "marcador": "29"
+        "marcador": "46"
       },
       "hora_utc": "2026-12-16T04:00Z",
       "hora_local": "2026-12-15 23:00",
