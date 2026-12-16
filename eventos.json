@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "actualizado": "2026-12-16 14:39",
+  "actualizado": "2026-12-16 17:55",
   "zona_horaria": "America/Guayaquil",
   "total": 199,
   "eventos": [
@@ -308,19 +308,19 @@
       "local": {
         "nombre": "West Georgia Wolves",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
-        "marcador": "55"
+        "marcador": "102"
       },
       "visitante": {
         "nombre": "LaGrange Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/548.png",
-        "marcador": "17"
+        "marcador": "44"
       },
       "hora_utc": "2026-12-16T19:00Z",
       "hora_local": "2026-12-16 14:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "0:00 - 2nd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -335,19 +335,19 @@
       "local": {
         "nombre": "Chattanooga Mocs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png",
-        "marcador": "0"
+        "marcador": "24"
       },
       "visitante": {
         "nombre": "Radford Highlanders",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
-        "marcador": "0"
+        "marcador": "25"
       },
       "hora_utc": "2026-12-16T22:00Z",
       "hora_local": "2026-12-16 17:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "ESPN+"
       ],
@@ -362,21 +362,21 @@
       "local": {
         "nombre": "Gigantes del Cibao",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 670
       },
       "visitante": {
         "nombre": "Leones del Escogido",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 671
       },
       "hora_utc": "2026-12-16T23:00:00Z",
       "hora_local": "2026-12-16 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Warmup",
+      "estado_norm": "in",
+      "estado_codigo": "PW",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -389,21 +389,21 @@
       "local": {
         "nombre": "Caribes de Anzoategui",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 694
       },
       "visitante": {
         "nombre": "Cardenales de Lara",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 693
       },
       "hora_utc": "2026-12-16T23:00:00Z",
       "hora_local": "2026-12-16 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Warmup",
+      "estado_norm": "in",
+      "estado_codigo": "PW",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -416,21 +416,21 @@
       "local": {
         "nombre": "Aguilas del Zulia",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 692
       },
       "visitante": {
         "nombre": "Tigres de Aragua",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 699
       },
       "hora_utc": "2026-12-16T23:00:00Z",
       "hora_local": "2026-12-16 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Warmup",
+      "estado_norm": "in",
+      "estado_codigo": "PW",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -848,21 +848,21 @@
       "local": {
         "nombre": "Indios de Mayaguez",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 688
       },
       "visitante": {
         "nombre": "Gigantes de Carolina",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 687
       },
       "hora_utc": "2026-12-16T23:21:00Z",
       "hora_local": "2026-12-16 18:21",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Warmup",
+      "estado_norm": "in",
+      "estado_codigo": "PW",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -875,21 +875,21 @@
       "local": {
         "nombre": "Leones de Ponce",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 689
       },
       "visitante": {
         "nombre": "Cangrejeros de Santurce",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 685
       },
       "hora_utc": "2026-12-16T23:21:00Z",
       "hora_local": "2026-12-16 18:21",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Warmup",
+      "estado_norm": "in",
+      "estado_codigo": "PW",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -902,20 +902,20 @@
       "local": {
         "nombre": "Estrellas Orientales",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 669
       },
       "visitante": {
         "nombre": "Aguilas Cibaenas",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 667
       },
       "hora_utc": "2026-12-16T23:30:00Z",
       "hora_local": "2026-12-16 18:30",
-      "estado": "Scheduled",
+      "estado": "Pre-Game",
       "estado_norm": "pre",
-      "estado_codigo": "S",
+      "estado_codigo": "P",
       "detalle": "",
       "transmision": [],
       "fuente": "MLB"
@@ -929,20 +929,20 @@
       "local": {
         "nombre": "Tigres del Licey",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 672
       },
       "visitante": {
         "nombre": "Toros del Este",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 668
       },
       "hora_utc": "2026-12-16T23:30:00Z",
       "hora_local": "2026-12-16 18:30",
-      "estado": "Scheduled",
+      "estado": "Pre-Game",
       "estado_norm": "pre",
-      "estado_codigo": "S",
+      "estado_codigo": "P",
       "detalle": "",
       "transmision": [],
       "fuente": "MLB"

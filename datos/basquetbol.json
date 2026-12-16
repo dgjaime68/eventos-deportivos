@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "actualizado": "2026-12-16 14:39",
+  "actualizado": "2026-12-16 17:55",
   "deporte": "Basquetbol",
   "total": 114,
   "eventos": [
@@ -308,19 +308,19 @@
       "local": {
         "nombre": "West Georgia Wolves",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
-        "marcador": "55"
+        "marcador": "102"
       },
       "visitante": {
         "nombre": "LaGrange Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/548.png",
-        "marcador": "17"
+        "marcador": "44"
       },
       "hora_utc": "2026-12-16T19:00Z",
       "hora_local": "2026-12-16 14:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "0:00 - 2nd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -335,19 +335,19 @@
       "local": {
         "nombre": "Chattanooga Mocs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png",
-        "marcador": "0"
+        "marcador": "24"
       },
       "visitante": {
         "nombre": "Radford Highlanders",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
-        "marcador": "0"
+        "marcador": "25"
       },
       "hora_utc": "2026-12-16T22:00Z",
       "hora_local": "2026-12-16 17:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "ESPN+"
       ],
