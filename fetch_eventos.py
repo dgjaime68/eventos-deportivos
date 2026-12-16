@@ -10,7 +10,7 @@ AHORA = datetime.now(TZ)
 FECHA = AHORA.strftime("%Y%m%d")
 FECHA_ISO = AHORA.strftime("%Y-%m-%d")
 MANANA_ISO = (AHORA + timedelta(days=1)).strftime("%Y-%m-%d")
-FECHA_FUTBOL = FECHA + "-" + (AHORA + timedelta(days=DIAS_FUTBOL - 1)).strftime("%Y%m%d")
+DIAS_LISTA = [(AHORA + timedelta(days=i)).strftime("%Y%m%d") for i in range(DIAS_FUTBOL)]
 
 BASE = "https://site.api.espn.com/apis/site/v2/sports/{}/{}/scoreboard?dates={}&limit=300{}"
 
@@ -91,9 +91,14 @@ def hora_local(iso):
 eventos = {}
 
 for deporte, ruta, codigo, extra in LIGAS:
-    try:
-        fechas = FECHA_FUTBOL if deporte == FUT else FECHA
-        data = get_json(BASE.format(ruta, codigo, fechas, extra))
+    fechas = DIAS_LISTA if deporte == FUT else [FECHA]
+    liga_error = None
+    for fch in fechas:
+        try:
+            data = get_json(BASE.format(ruta, codigo, fch, extra))
+        except Exception as e:
+            liga_error = str(e)
+            continue
         liga = (data.get("leagues") or [{}])[0]
         liga_nombre = liga.get("name", codigo)
         liga_logo = (liga.get("logos") or [{}])[0].get("href", "")
@@ -118,8 +123,8 @@ for deporte, ruta, codigo, extra in LIGAS:
                 "estado": estado,
                 "fuente": "ESPN",
             }
-    except Exception as e:
-        errores.append(ruta + "/" + codigo + ": " + str(e))
+    if liga_error:
+        errores.append(ruta + "/" + codigo + ": " + liga_error)
 
 try:
     for dia in (FECHA_ISO, MANANA_ISO):
