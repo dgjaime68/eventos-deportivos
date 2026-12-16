@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-15",
-  "actualizado": "2026-12-15 23:25",
+  "actualizado": "2026-12-15 23:32",
   "zona_horaria": "America/Guayaquil",
   "total": 92,
   "eventos": [
@@ -1772,12 +1772,12 @@
       "local": {
         "nombre": "Seattle U Redhawks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
-        "marcador": "54"
+        "marcador": "59"
       },
       "visitante": {
         "nombre": "Austin Peay Governors",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
-        "marcador": "40"
+        "marcador": "41"
       },
       "hora_utc": "2026-12-16T03:00Z",
       "hora_local": "2026-12-15 22:00",
@@ -1792,16 +1792,16 @@
       "local": {
         "nombre": "Portland State Vikings",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png",
-        "marcador": "69"
+        "marcador": "76"
       },
       "visitante": {
         "nombre": "Willamette Bearcats",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2930.png",
-        "marcador": "31"
+        "marcador": "41"
       },
       "hora_utc": "2026-12-16T03:00Z",
       "hora_local": "2026-12-15 22:00",
-      "estado": "End of Period",
+      "estado": "In Progress",
       "fuente": "ESPN"
     },
     {
@@ -1812,12 +1812,12 @@
       "local": {
         "nombre": "Saint Mary's Gaels",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2608.png",
-        "marcador": "74"
+        "marcador": "76"
       },
       "visitante": {
         "nombre": "San Francisco State Gators",
         "logo": "https://a.espncdn.com/guid/a386d410-eb7a-ea4b-920a-0c3856a57f3d/logos/default.png",
-        "marcador": "38"
+        "marcador": "41"
       },
       "hora_utc": "2026-12-16T03:00Z",
       "hora_local": "2026-12-15 22:00",
@@ -1832,7 +1832,7 @@
       "local": {
         "nombre": "Portland Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "marcador": "15"
+        "marcador": "18"
       },
       "visitante": {
         "nombre": "Denver Nuggets",
