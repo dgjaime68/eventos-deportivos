@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-17",
-  "actualizado": "2026-12-17 05:48",
+  "actualizado": "2026-12-17 12:06",
   "deporte": "Basquetbol",
   "total": 56,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Stony Brook Seawolves",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
-        "marcador": "0"
+        "marcador": "43"
       },
       "visitante": {
         "nombre": "Delaware Blue Hens",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
-        "marcador": "0"
+        "marcador": "23"
       },
       "hora_utc": "2026-12-17T16:00Z",
       "hora_local": "2026-12-17 11:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "8:44 - 3rd",
       "transmision": [
         "FloSports"
       ],
@@ -40,19 +40,19 @@
       "local": {
         "nombre": "Morehead State Eagles",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
-        "marcador": "0"
+        "marcador": "54"
       },
       "visitante": {
         "nombre": "Alice Lloyd Eagles",
         "logo": "https://a.espncdn.com/guid/a9d30587-708b-6e9c-2ae5-b96e6540467f/logos/default.png",
-        "marcador": "0"
+        "marcador": "31"
       },
       "hora_utc": "2026-12-17T16:00Z",
       "hora_local": "2026-12-17 11:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "5:45 - 3rd",
       "transmision": [
         "ESPN+"
       ],
@@ -67,19 +67,19 @@
       "local": {
         "nombre": "East Carolina Pirates",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-        "marcador": "0"
+        "marcador": "32"
       },
       "visitante": {
         "nombre": "Campbell Fighting Camels",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
-        "marcador": "0"
+        "marcador": "23"
       },
       "hora_utc": "2026-12-17T16:00Z",
       "hora_local": "2026-12-17 11:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "ESPN+"
       ],
@@ -94,19 +94,19 @@
       "local": {
         "nombre": "Wisconsin Badgers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
-        "marcador": "0"
+        "marcador": "7"
       },
       "visitante": {
         "nombre": "Delaware State Hornets",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-17T17:00Z",
       "hora_local": "2026-12-17 12:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "7:43 - 1st",
       "transmision": [
         "B1G+"
       ],
@@ -121,19 +121,19 @@
       "local": {
         "nombre": "DePaul Blue Demons",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "visitante": {
         "nombre": "Eastern Illinois Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2197.png",
-        "marcador": "0"
+        "marcador": "8"
       },
       "hora_utc": "2026-12-17T17:00Z",
       "hora_local": "2026-12-17 12:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "6:42 - 1st",
       "transmision": [
         "ESPN+"
       ],

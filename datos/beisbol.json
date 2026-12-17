@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-17",
-  "actualizado": "2026-12-17 05:48",
+  "actualizado": "2026-12-17 12:06",
   "deporte": "Béisbol",
   "total": 26,
   "eventos": [
@@ -24,10 +24,10 @@
       },
       "hora_utc": "2026-12-17T08:00:00Z",
       "hora_local": "2026-12-17 03:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Bottom 9th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -40,21 +40,21 @@
       "local": {
         "nombre": "Perth Heat",
         "logo": "",
-        "marcador": "0",
+        "marcador": "4",
         "id_equipo": 4068
       },
       "visitante": {
         "nombre": "Brisbane Bandits",
         "logo": "",
-        "marcador": "0",
+        "marcador": "7",
         "id_equipo": 4065
       },
       "hora_utc": "2026-12-17T11:00:00Z",
       "hora_local": "2026-12-17 06:00",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
