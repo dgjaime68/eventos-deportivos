@@ -26,6 +26,8 @@ SOCCER = [
     "usa.1", "mex.1", "concacaf.champions", "concacaf.gold",
     "arg.1", "bra.1", "col.1", "chi.1", "uru.1", "ecu.1", "per.1",
     "conmebol.libertadores", "conmebol.sudamericana", "fifa.world",
+    "esp.copa_del_rey", "eng.league_cup", "eng.fa", "ksa.1",
+    "uefa.europa.conf", "uefa.wchampions", "fra.coupe_de_france",
 ]
 
 BASEBALL = [
@@ -271,3 +273,10 @@ with open("eventos.json", "w", encoding="utf-8") as f:
     json.dump(salida, f, ensure_ascii=False, indent=2)
 
 print("Eventos:", len(lista), "| Errores:", len(errores))
+conteo = {}
+for e in lista:
+    conteo[e["liga_id"]] = conteo.get(e["liga_id"], 0) + 1
+print("Eventos por liga:", json.dumps(conteo, ensure_ascii=False, sort_keys=True))
+for er in errores:
+    print("  error:", er[:200])
+
