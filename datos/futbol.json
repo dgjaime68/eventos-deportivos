@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-17",
-  "actualizado": "2026-12-17 12:06",
+  "actualizado": "2026-12-17 16:50",
   "deporte": "Fútbol",
   "total": 119,
   "eventos": [
@@ -38,7 +38,7 @@
       "local": {
         "nombre": "Al Hilal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Abha",
@@ -47,10 +47,10 @@
       },
       "hora_utc": "2026-12-17T16:00Z",
       "hora_local": "2026-12-17 11:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "HT",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -63,19 +63,19 @@
       "local": {
         "nombre": "Cádiz",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Sporting Gijón",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "hora_utc": "2026-12-17T18:00Z",
       "hora_local": "2026-12-17 13:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final Score - After Extra Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL_AET",
+      "detalle": "AET",
       "transmision": [
         "ESPN+"
       ],
@@ -90,19 +90,19 @@
       "local": {
         "nombre": "FC Andorra",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Tenerife",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-17T18:00Z",
       "hora_local": "2026-12-17 13:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final Score - After Penalties",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL_PEN",
+      "detalle": "FT-Pens",
       "transmision": [
         "ESPN+"
       ],
@@ -122,14 +122,14 @@
       "visitante": {
         "nombre": "Athletic Club",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "marcador": "0"
+        "marcador": "6"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "88'",
       "transmision": [
         "ESPN+"
       ],
@@ -144,19 +144,19 @@
       "local": {
         "nombre": "Real Ávila",
         "logo": "",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Real Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+3'",
       "transmision": [
         "ESPN Deportes",
         "ESPN+"
@@ -177,14 +177,14 @@
       "visitante": {
         "nombre": "Everton",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -199,19 +199,19 @@
       "local": {
         "nombre": "Ajax Amsterdam",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Getafe",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "88'",
       "transmision": [
         "Paramount+"
       ],
@@ -226,7 +226,7 @@
       "local": {
         "nombre": "AS Monaco",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-        "marcador": "0"
+        "marcador": "6"
       },
       "visitante": {
         "nombre": "Lincoln Red Imps",
@@ -235,10 +235,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+2'",
       "transmision": [
         "Paramount+"
       ],
@@ -253,7 +253,7 @@
       "local": {
         "nombre": "Atalanta",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "visitante": {
         "nombre": "Mjällby AIF",
@@ -262,10 +262,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'",
       "transmision": [
         "Paramount+"
       ],
@@ -285,14 +285,14 @@
       "visitante": {
         "nombre": "Riga FC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-        "marcador": "0"
+        "marcador": "6"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+1'",
       "transmision": [
         "Paramount+"
       ],
@@ -307,19 +307,19 @@
       "local": {
         "nombre": "Braga",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "visitante": {
         "nombre": "Egnatia",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+2'",
       "transmision": [
         "Paramount+"
       ],
@@ -334,19 +334,19 @@
       "local": {
         "nombre": "CSKA Sofia",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "visitante": {
         "nombre": "FC Thun",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'",
       "transmision": [
         "Paramount+"
       ],
@@ -361,7 +361,7 @@
       "local": {
         "nombre": "FC Lugano",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Sint-Truidense",
@@ -370,10 +370,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "89'",
       "transmision": [
         "Paramount+"
       ],
@@ -397,10 +397,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'",
       "transmision": [
         "Paramount+"
       ],
@@ -415,7 +415,7 @@
       "local": {
         "nombre": "FC Nordsjælland",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
-        "marcador": "0"
+        "marcador": "5"
       },
       "visitante": {
         "nombre": "KuPS Kuopio",
@@ -424,10 +424,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+2'",
       "transmision": [
         "Paramount+"
       ],
@@ -442,7 +442,7 @@
       "local": {
         "nombre": "FC Twente",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Kairat Almaty",
@@ -451,10 +451,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+1'",
       "transmision": [
         "Paramount+"
       ],
@@ -478,10 +478,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'",
       "transmision": [
         "Paramount+"
       ],
@@ -496,7 +496,7 @@
       "local": {
         "nombre": "Jablonec",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Iberia 1999",
@@ -505,10 +505,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "88'",
       "transmision": [
         "Paramount+"
       ],
@@ -523,7 +523,7 @@
       "local": {
         "nombre": "KAA Gent",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "SK Brann",
@@ -532,10 +532,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "87'",
       "transmision": [
         "Paramount+"
       ],
@@ -555,14 +555,14 @@
       "visitante": {
         "nombre": "SC Freiburg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "86'",
       "transmision": [
         "Paramount+"
       ],
@@ -582,14 +582,14 @@
       "visitante": {
         "nombre": "Heart of Midlothian",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+1'",
       "transmision": [
         "Paramount+"
       ],
@@ -604,19 +604,19 @@
       "local": {
         "nombre": "Panathinaikos",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Brighton & Hove Albion",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+1'",
       "transmision": [
         "CBSSN",
         "Paramount+"
@@ -632,19 +632,19 @@
       "local": {
         "nombre": "Red Star Belgrade",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Trabzonspor",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+1'",
       "transmision": [
         "Paramount+"
       ],
@@ -664,14 +664,14 @@
       "visitante": {
         "nombre": "F.C. København",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "90'+1'",
       "transmision": [
         "Paramount+"
       ],

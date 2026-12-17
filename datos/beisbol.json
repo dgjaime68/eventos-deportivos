@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-17",
-  "actualizado": "2026-12-17 12:06",
+  "actualizado": "2026-12-17 16:50",
   "deporte": "Béisbol",
   "total": 26,
   "eventos": [
@@ -67,20 +67,20 @@
       "local": {
         "nombre": "Navegantes del Magallanes",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 696
       },
       "visitante": {
         "nombre": "Leones del Caracas",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 695
       },
       "hora_utc": "2026-12-17T23:00:00Z",
       "hora_local": "2026-12-17 18:00",
-      "estado": "Scheduled",
+      "estado": "Pre-Game",
       "estado_norm": "pre",
-      "estado_codigo": "S",
+      "estado_codigo": "P",
       "detalle": "",
       "transmision": [],
       "fuente": "MLB"
@@ -302,6 +302,33 @@
       "fuente": "MLB"
     },
     {
+      "id": "mlb-869895",
+      "deporte": "Béisbol",
+      "liga": "Liga Venezuela Beisbol Profesional",
+      "liga_id": "mlb-135",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Tigres de Aragua",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 699
+      },
+      "visitante": {
+        "nombre": "Leones del Caracas",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 695
+      },
+      "hora_utc": "2026-12-18T18:00:00Z",
+      "hora_local": "2026-12-18 13:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
       "id": "mlb-869901",
       "deporte": "Béisbol",
       "liga": "Liga Venezuela Beisbol Profesional",
@@ -372,33 +399,6 @@
         "logo": "",
         "marcador": "",
         "id_equipo": 694
-      },
-      "hora_utc": "2026-12-18T23:00:00Z",
-      "hora_local": "2026-12-18 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-869895",
-      "deporte": "Béisbol",
-      "liga": "Liga Venezuela Beisbol Profesional",
-      "liga_id": "mlb-135",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Tigres de Aragua",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 699
-      },
-      "visitante": {
-        "nombre": "Leones del Caracas",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 695
       },
       "hora_utc": "2026-12-18T23:00:00Z",
       "hora_local": "2026-12-18 18:00",
