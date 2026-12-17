@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "actualizado": "2026-12-16 22:04",
+  "actualizado": "2026-12-16 22:34",
   "deporte": "Béisbol",
   "total": 21,
   "eventos": [
@@ -46,7 +46,7 @@
       "visitante": {
         "nombre": "Cardenales de Lara",
         "logo": "",
-        "marcador": "10",
+        "marcador": "14",
         "id_equipo": 693
       },
       "hora_utc": "2026-12-16T23:00:00Z",
@@ -54,7 +54,7 @@
       "estado": "In Progress",
       "estado_norm": "in",
       "estado_codigo": "I",
-      "detalle": "Bottom 8th",
+      "detalle": "Bottom 9th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -94,7 +94,7 @@
       "local": {
         "nombre": "Indios de Mayaguez",
         "logo": "",
-        "marcador": "7",
+        "marcador": "8",
         "id_equipo": 688
       },
       "visitante": {
@@ -105,10 +105,10 @@
       },
       "hora_utc": "2026-12-16T23:21:00Z",
       "hora_local": "2026-12-16 18:21",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Bottom 9th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -132,10 +132,10 @@
       },
       "hora_utc": "2026-12-16T23:21:00Z",
       "hora_local": "2026-12-16 18:21",
-      "estado": "Game Over",
+      "estado": "Final",
       "estado_norm": "post",
-      "estado_codigo": "O",
-      "detalle": "Game Over",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -181,15 +181,15 @@
       "visitante": {
         "nombre": "Toros del Este",
         "logo": "",
-        "marcador": "4",
+        "marcador": "5",
         "id_equipo": 668
       },
       "hora_utc": "2026-12-16T23:30:00Z",
       "hora_local": "2026-12-16 18:30",
-      "estado": "Player challenge",
-      "estado_norm": "in",
-      "estado_codigo": "MJ",
-      "detalle": "Top 9th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -202,7 +202,7 @@
       "local": {
         "nombre": "Tomateros de Culiacan",
         "logo": "",
-        "marcador": "4",
+        "marcador": "5",
         "id_equipo": 678
       },
       "visitante": {
@@ -216,7 +216,7 @@
       "estado": "In Progress",
       "estado_norm": "in",
       "estado_codigo": "I",
-      "detalle": "Bottom 3rd",
+      "detalle": "Bottom 4th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -229,7 +229,7 @@
       "local": {
         "nombre": "Yaquis de Obregon",
         "logo": "",
-        "marcador": "0",
+        "marcador": "1",
         "id_equipo": 680
       },
       "visitante": {
@@ -243,7 +243,7 @@
       "estado": "In Progress",
       "estado_norm": "in",
       "estado_codigo": "I",
-      "detalle": "Top 2nd",
+      "detalle": "Top 4th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -270,7 +270,7 @@
       "estado": "In Progress",
       "estado_norm": "in",
       "estado_codigo": "I",
-      "detalle": "Bottom 2nd",
+      "detalle": "Top 4th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -283,7 +283,7 @@
       "local": {
         "nombre": "Caneros de los Mochis",
         "logo": "",
-        "marcador": "0",
+        "marcador": "3",
         "id_equipo": 675
       },
       "visitante": {
@@ -297,7 +297,7 @@
       "estado": "In Progress",
       "estado_norm": "in",
       "estado_codigo": "I",
-      "detalle": "Bottom 2nd",
+      "detalle": "Middle 4th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -324,7 +324,7 @@
       "estado": "In Progress",
       "estado_norm": "in",
       "estado_codigo": "I",
-      "detalle": "Bottom 2nd",
+      "detalle": "Bottom 4th",
       "transmision": [],
       "fuente": "MLB"
     },
