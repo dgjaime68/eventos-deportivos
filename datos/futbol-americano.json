@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "actualizado": "2026-12-16 17:55",
+  "actualizado": "2026-12-16 22:04",
   "deporte": "Fútbol americano",
   "total": 1,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Fresno State Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
-        "marcador": "0"
+        "marcador": "31"
       },
       "visitante": {
         "nombre": "South Alabama Jaguars",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-        "marcador": "0"
+        "marcador": "7"
       },
       "hora_utc": "2026-12-17T00:30Z",
       "hora_local": "2026-12-16 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "End of Period",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_END_PERIOD",
+      "detalle": "End of 3rd",
       "transmision": [
         "CBSSN"
       ],

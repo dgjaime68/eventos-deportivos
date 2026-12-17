@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "actualizado": "2026-12-16 17:55",
+  "actualizado": "2026-12-16 22:04",
   "deporte": "Fútbol",
   "total": 59,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Atlético Bucaramanga",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Independiente Santa Fe",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-17T00:30Z",
       "hora_local": "2026-12-16 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final Score - After Penalties",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL_PEN",
+      "detalle": "FT-Pens",
       "transmision": [],
       "fuente": "ESPN"
     },
