@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-17",
-  "actualizado": "2026-12-17 16:50",
+  "actualizado": "2026-12-17 20:15",
   "deporte": "Fútbol",
   "total": 119,
   "eventos": [
@@ -126,10 +126,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "88'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "ESPN+"
       ],
@@ -153,10 +153,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+3'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "ESPN Deportes",
         "ESPN+"
@@ -208,10 +208,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "88'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -235,10 +235,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+2'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -262,10 +262,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -289,10 +289,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+1'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -316,10 +316,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+2'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -343,10 +343,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -370,10 +370,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "89'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -397,10 +397,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -420,14 +420,14 @@
       "visitante": {
         "nombre": "KuPS Kuopio",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+2'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -451,10 +451,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+1'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -478,10 +478,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -505,10 +505,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "88'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -532,10 +532,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "87'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -555,14 +555,14 @@
       "visitante": {
         "nombre": "SC Freiburg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "marcador": "2"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "86'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -586,10 +586,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+1'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -613,10 +613,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+1'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "CBSSN",
         "Paramount+"
@@ -641,10 +641,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+1'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -668,10 +668,10 @@
       },
       "hora_utc": "2026-12-17T20:00Z",
       "hora_local": "2026-12-17 15:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "90'+1'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
