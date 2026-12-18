@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-18",
-  "actualizado": "2026-12-18 02:49",
+  "actualizado": "2026-12-18 09:43",
   "deporte": "Béisbol",
   "total": 34,
   "eventos": [
@@ -13,21 +13,21 @@
       "local": {
         "nombre": "Sydney Blue Sox",
         "logo": "",
-        "marcador": "0",
+        "marcador": "6",
         "id_equipo": 4069
       },
       "visitante": {
         "nombre": "Adelaide Giants",
         "logo": "",
-        "marcador": "0",
+        "marcador": "10",
         "id_equipo": 4064
       },
       "hora_utc": "2026-12-18T08:00:00Z",
       "hora_local": "2026-12-18 03:00",
-      "estado": "Warmup",
-      "estado_norm": "in",
-      "estado_codigo": "PW",
-      "detalle": "Top 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -40,21 +40,21 @@
       "local": {
         "nombre": "Perth Heat",
         "logo": "",
-        "marcador": "",
+        "marcador": "7",
         "id_equipo": 4068
       },
       "visitante": {
         "nombre": "Brisbane Bandits",
         "logo": "",
-        "marcador": "",
+        "marcador": "9",
         "id_equipo": 4065
       },
       "hora_utc": "2026-12-18T11:00:00Z",
       "hora_local": "2026-12-18 06:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },

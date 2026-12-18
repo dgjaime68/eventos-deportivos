@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-18",
-  "actualizado": "2026-12-18 02:49",
+  "actualizado": "2026-12-18 09:43",
   "zona_horaria": "America/Guayaquil",
   "total": 221,
   "eventos": [
@@ -13,21 +13,21 @@
       "local": {
         "nombre": "Sydney Blue Sox",
         "logo": "",
-        "marcador": "0",
+        "marcador": "6",
         "id_equipo": 4069
       },
       "visitante": {
         "nombre": "Adelaide Giants",
         "logo": "",
-        "marcador": "0",
+        "marcador": "10",
         "id_equipo": 4064
       },
       "hora_utc": "2026-12-18T08:00:00Z",
       "hora_local": "2026-12-18 03:00",
-      "estado": "Warmup",
-      "estado_norm": "in",
-      "estado_codigo": "PW",
-      "detalle": "Top 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -40,21 +40,21 @@
       "local": {
         "nombre": "Perth Heat",
         "logo": "",
-        "marcador": "",
+        "marcador": "7",
         "id_equipo": 4068
       },
       "visitante": {
         "nombre": "Brisbane Bandits",
         "logo": "",
-        "marcador": "",
+        "marcador": "9",
         "id_equipo": 4065
       },
       "hora_utc": "2026-12-18T11:00:00Z",
       "hora_local": "2026-12-18 06:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -67,19 +67,19 @@
       "local": {
         "nombre": "Al Khaleej",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Al Diriyah",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
-        "marcador": "0"
+        "marcador": "5"
       },
       "hora_utc": "2026-12-18T13:00Z",
       "hora_local": "2026-12-18 08:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "83'",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -92,19 +92,19 @@
       "local": {
         "nombre": "Chicago State Cougars",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
-        "marcador": "0"
+        "marcador": "22"
       },
       "visitante": {
         "nombre": "Eastern Washington Eagles",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
-        "marcador": "0"
+        "marcador": "37"
       },
       "hora_utc": "2026-12-18T14:00Z",
       "hora_local": "2026-12-18 09:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [],
       "fuente": "ESPN"
     },
