@@ -1,25 +1,25 @@
 {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "deportes": [
     {
       "deporte": "Fútbol",
       "archivo": "datos/futbol.json",
-      "total": 119
+      "total": 94
     },
     {
       "deporte": "Béisbol",
       "archivo": "datos/beisbol.json",
-      "total": 26
+      "total": 34
     },
     {
       "deporte": "Basquetbol",
       "archivo": "datos/basquetbol.json",
-      "total": 56
+      "total": 82
     },
     {
       "deporte": "Fútbol americano",
       "archivo": "datos/futbol-americano.json",
-      "total": 1
+      "total": 3
     },
     {
       "deporte": "Hockey",

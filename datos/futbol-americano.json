@@ -1,33 +1,90 @@
 {
-  "fecha": "2026-12-17",
-  "actualizado": "2026-12-17 20:15",
+  "fecha": "2026-12-18",
+  "actualizado": "2026-12-18 02:49",
   "deporte": "Fútbol americano",
-  "total": 1,
+  "total": 3,
   "eventos": [
     {
-      "id": "espn-nfl-401873124",
+      "id": "espn-college-football-401874405",
       "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+      "liga": "NCAA - Football",
+      "liga_id": "college-football",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png",
       "local": {
-        "nombre": "Los Angeles Chargers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+        "nombre": "Florida Atlantic Owls",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
         "marcador": "0"
       },
       "visitante": {
-        "nombre": "San Francisco 49ers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+        "nombre": "UConn Huskies",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-18T01:15Z",
-      "hora_local": "2026-12-17 20:15",
+      "hora_utc": "2026-12-18T16:00Z",
+      "hora_local": "2026-12-18 11:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
-        "Prime Video"
+        "ESPN",
+        "ERADM"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-college-football-401874406",
+      "deporte": "Fútbol americano",
+      "liga": "NCAA - Football",
+      "liga_id": "college-football",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png",
+      "local": {
+        "nombre": "Alabama Crimson Tide",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Cincinnati Bearcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-18T19:30Z",
+      "hora_local": "2026-12-18 14:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN",
+        "ERADM"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-college-football-401874295",
+      "deporte": "Fútbol americano",
+      "liga": "NCAA - Football",
+      "liga_id": "college-football",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png",
+      "local": {
+        "nombre": "BYU Cougars",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Indiana Hoosiers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-19T01:00Z",
+      "hora_local": "2026-12-18 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN",
+        "ERADM"
       ],
       "fuente": "ESPN"
     }
