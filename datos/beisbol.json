@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-18",
-  "actualizado": "2026-12-18 14:31",
+  "actualizado": "2026-12-18 18:23",
   "deporte": "Béisbol",
   "total": 34,
   "eventos": [
@@ -67,21 +67,21 @@
       "local": {
         "nombre": "Aguilas del Zulia",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 692
       },
       "visitante": {
         "nombre": "Navegantes del Magallanes",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 696
       },
       "hora_utc": "2026-12-18T23:00:00Z",
       "hora_local": "2026-12-18 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -94,21 +94,21 @@
       "local": {
         "nombre": "Cardenales de Lara",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 693
       },
       "visitante": {
         "nombre": "Bravos de Margarita",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 697
       },
       "hora_utc": "2026-12-18T23:00:00Z",
       "hora_local": "2026-12-18 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 2nd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -121,21 +121,21 @@
       "local": {
         "nombre": "Tiburones de La Guaira",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 698
       },
       "visitante": {
         "nombre": "Caribes de Anzoategui",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 694
       },
       "hora_utc": "2026-12-18T23:00:00Z",
       "hora_local": "2026-12-18 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "End 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -148,21 +148,21 @@
       "local": {
         "nombre": "Tigres de Aragua",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 699
       },
       "visitante": {
         "nombre": "Leones del Caracas",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 695
       },
       "hora_utc": "2026-12-18T23:00:00Z",
       "hora_local": "2026-12-18 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "End 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -175,21 +175,21 @@
       "local": {
         "nombre": "Toros del Este",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 668
       },
       "visitante": {
         "nombre": "Gigantes del Cibao",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 670
       },
       "hora_utc": "2026-12-18T23:15:00Z",
       "hora_local": "2026-12-18 18:15",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -202,21 +202,21 @@
       "local": {
         "nombre": "Leones del Escogido",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 671
       },
       "visitante": {
         "nombre": "Estrellas Orientales",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 669
       },
       "hora_utc": "2026-12-18T23:15:00Z",
       "hora_local": "2026-12-18 18:15",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -240,9 +240,9 @@
       },
       "hora_utc": "2026-12-18T23:15:00Z",
       "hora_local": "2026-12-18 18:15",
-      "estado": "Scheduled",
+      "estado": "Delayed Start",
       "estado_norm": "pre",
-      "estado_codigo": "S",
+      "estado_codigo": "PY",
       "detalle": "",
       "transmision": [],
       "fuente": "MLB"
@@ -283,20 +283,20 @@
       "local": {
         "nombre": "Leones de Ponce",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 689
       },
       "visitante": {
         "nombre": "Criollos de Caguas",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 686
       },
       "hora_utc": "2026-12-18T23:21:00Z",
       "hora_local": "2026-12-18 18:21",
-      "estado": "Scheduled",
+      "estado": "Pre-Game",
       "estado_norm": "pre",
-      "estado_codigo": "S",
+      "estado_codigo": "P",
       "detalle": "",
       "transmision": [],
       "fuente": "MLB"
@@ -310,20 +310,20 @@
       "local": {
         "nombre": "Senadores de San Juan",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 4087
       },
       "visitante": {
         "nombre": "Gigantes de Carolina",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 687
       },
       "hora_utc": "2026-12-18T23:21:00Z",
       "hora_local": "2026-12-18 18:21",
-      "estado": "Scheduled",
+      "estado": "Pre-Game",
       "estado_norm": "pre",
-      "estado_codigo": "S",
+      "estado_codigo": "P",
       "detalle": "",
       "transmision": [],
       "fuente": "MLB"
