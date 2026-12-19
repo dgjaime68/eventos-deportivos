@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-19",
-  "actualizado": "2026-12-19 14:33",
+  "actualizado": "2026-12-19 17:49",
   "deporte": "Fútbol americano",
   "total": 5,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Tennessee Volunteers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
-        "marcador": "10"
+        "marcador": "24"
       },
       "visitante": {
         "nombre": "Iowa Hawkeyes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
-        "marcador": "16"
+        "marcador": "25"
       },
       "hora_utc": "2026-12-19T17:00Z",
       "hora_local": "2026-12-19 12:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "4:49 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ABC",
         "ESPN",
@@ -42,7 +42,7 @@
       "local": {
         "nombre": "Texas Longhorns",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-        "marcador": "0"
+        "marcador": "24"
       },
       "visitante": {
         "nombre": "Boise State Broncos",
@@ -51,10 +51,10 @@
       },
       "hora_utc": "2026-12-19T20:30Z",
       "hora_local": "2026-12-19 15:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "11:45 - 3rd",
       "transmision": [
         "TNT",
         "ERADM"
@@ -70,19 +70,19 @@
       "local": {
         "nombre": "Philadelphia Eagles",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-        "marcador": "0"
+        "marcador": "10"
       },
       "visitante": {
         "nombre": "Seattle Seahawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-        "marcador": "0"
+        "marcador": "6"
       },
       "hora_utc": "2026-12-19T22:00Z",
       "hora_local": "2026-12-19 17:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "5:24 - 2nd",
       "transmision": [
         "Fox"
       ],

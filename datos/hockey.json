@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-19",
-  "actualizado": "2026-12-19 14:33",
+  "actualizado": "2026-12-19 17:49",
   "deporte": "Hockey",
   "total": 9,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "New Jersey Devils",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-        "marcador": "4"
+        "marcador": "5"
       },
       "visitante": {
         "nombre": "Boston Bruins",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-        "marcador": "1"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-19T17:00Z",
       "hora_local": "2026-12-19 12:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "4:08 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+",
         "MSGSN",
@@ -51,10 +51,10 @@
       },
       "hora_utc": "2026-12-19T18:00Z",
       "hora_local": "2026-12-19 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "4:25 - 2nd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Scripps Sports",
         "NHL Net"
@@ -70,19 +70,19 @@
       "local": {
         "nombre": "Edmonton Oilers",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Utah Mammoth",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-19T20:30Z",
       "hora_local": "2026-12-19 15:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "13:28 - 3rd",
       "transmision": [
         "ESPN+",
         "Utah 16",
