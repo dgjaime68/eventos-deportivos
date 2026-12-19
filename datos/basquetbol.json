@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-19",
-  "actualizado": "2026-12-19 05:29",
+  "actualizado": "2026-12-19 10:41",
   "deporte": "Basquetbol",
   "total": 170,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Chicago State Cougars",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
-        "marcador": "0"
+        "marcador": "54"
       },
       "visitante": {
         "nombre": "Cleveland State Vikings",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
-        "marcador": "0"
+        "marcador": "60"
       },
       "hora_utc": "2026-12-19T14:00Z",
       "hora_local": "2026-12-19 09:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "1:46 - 4th",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -3348,33 +3348,6 @@
       "fuente": "ESPN"
     },
     {
-      "id": "espn-mens-college-basketball-401911956",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "South Alabama Jaguars",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Old Dominion Monarchs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-19T21:30Z",
-      "hora_local": "2026-12-19 16:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
       "id": "espn-mens-college-basketball-401911952",
       "deporte": "Basquetbol",
       "liga": "NCAA Men's Basketball",
@@ -3683,6 +3656,33 @@
       "visitante": {
         "nombre": "Stephen F. Austin Lumberjacks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-19T22:30Z",
+      "hora_local": "2026-12-19 17:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911956",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "South Alabama Jaguars",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Old Dominion Monarchs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
         "marcador": "0"
       },
       "hora_utc": "2026-12-19T22:30Z",

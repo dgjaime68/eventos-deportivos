@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-19",
-  "actualizado": "2026-12-19 05:29",
+  "actualizado": "2026-12-19 10:41",
   "deporte": "Béisbol",
   "total": 35,
   "eventos": [
@@ -13,21 +13,21 @@
       "local": {
         "nombre": "Perth Heat",
         "logo": "",
-        "marcador": "0",
+        "marcador": "1",
         "id_equipo": 4068
       },
       "visitante": {
         "nombre": "Brisbane Bandits",
         "logo": "",
-        "marcador": "2",
+        "marcador": "5",
         "id_equipo": 4065
       },
       "hora_utc": "2026-12-19T10:00:00Z",
       "hora_local": "2026-12-19 05:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 2nd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -707,33 +707,6 @@
       "fuente": "MLB"
     },
     {
-      "id": "mlb-869881",
-      "deporte": "Béisbol",
-      "liga": "Liga Venezuela Beisbol Profesional",
-      "liga_id": "mlb-135",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Navegantes del Magallanes",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 696
-      },
-      "visitante": {
-        "nombre": "Caribes de Anzoategui",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 694
-      },
-      "hora_utc": "2026-12-20T21:00:00Z",
-      "hora_local": "2026-12-20 16:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
       "id": "mlb-869888",
       "deporte": "Béisbol",
       "liga": "Liga Venezuela Beisbol Profesional",
@@ -780,6 +753,33 @@
       },
       "hora_utc": "2026-12-20T21:21:00Z",
       "hora_local": "2026-12-20 16:21",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-869881",
+      "deporte": "Béisbol",
+      "liga": "Liga Venezuela Beisbol Profesional",
+      "liga_id": "mlb-135",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Navegantes del Magallanes",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 696
+      },
+      "visitante": {
+        "nombre": "Caribes de Anzoategui",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 694
+      },
+      "hora_utc": "2026-12-20T22:00:00Z",
+      "hora_local": "2026-12-20 17:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "S",
