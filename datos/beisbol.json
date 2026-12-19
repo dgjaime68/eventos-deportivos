@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-18",
-  "actualizado": "2026-12-18 18:23",
+  "actualizado": "2026-12-18 23:07",
   "deporte": "Béisbol",
   "total": 34,
   "eventos": [
@@ -67,21 +67,21 @@
       "local": {
         "nombre": "Aguilas del Zulia",
         "logo": "",
-        "marcador": "1",
+        "marcador": "14",
         "id_equipo": 692
       },
       "visitante": {
         "nombre": "Navegantes del Magallanes",
         "logo": "",
-        "marcador": "0",
+        "marcador": "7",
         "id_equipo": 696
       },
       "hora_utc": "2026-12-18T23:00:00Z",
       "hora_local": "2026-12-18 18:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Bottom 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -94,21 +94,21 @@
       "local": {
         "nombre": "Cardenales de Lara",
         "logo": "",
-        "marcador": "1",
+        "marcador": "9",
         "id_equipo": 693
       },
       "visitante": {
         "nombre": "Bravos de Margarita",
         "logo": "",
-        "marcador": "0",
+        "marcador": "3",
         "id_equipo": 697
       },
       "hora_utc": "2026-12-18T23:00:00Z",
       "hora_local": "2026-12-18 18:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 2nd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -121,21 +121,21 @@
       "local": {
         "nombre": "Tiburones de La Guaira",
         "logo": "",
-        "marcador": "1",
+        "marcador": "8",
         "id_equipo": 698
       },
       "visitante": {
         "nombre": "Caribes de Anzoategui",
         "logo": "",
-        "marcador": "0",
+        "marcador": "7",
         "id_equipo": 694
       },
       "hora_utc": "2026-12-18T23:00:00Z",
       "hora_local": "2026-12-18 18:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "End 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -148,21 +148,21 @@
       "local": {
         "nombre": "Tigres de Aragua",
         "logo": "",
-        "marcador": "0",
+        "marcador": "10",
         "id_equipo": 699
       },
       "visitante": {
         "nombre": "Leones del Caracas",
         "logo": "",
-        "marcador": "0",
+        "marcador": "13",
         "id_equipo": 695
       },
       "hora_utc": "2026-12-18T23:00:00Z",
       "hora_local": "2026-12-18 18:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "End 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -175,21 +175,21 @@
       "local": {
         "nombre": "Toros del Este",
         "logo": "",
-        "marcador": "0",
+        "marcador": "9",
         "id_equipo": 668
       },
       "visitante": {
         "nombre": "Gigantes del Cibao",
         "logo": "",
-        "marcador": "0",
+        "marcador": "5",
         "id_equipo": 670
       },
       "hora_utc": "2026-12-18T23:15:00Z",
       "hora_local": "2026-12-18 18:15",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -202,21 +202,21 @@
       "local": {
         "nombre": "Leones del Escogido",
         "logo": "",
-        "marcador": "0",
+        "marcador": "10",
         "id_equipo": 671
       },
       "visitante": {
         "nombre": "Estrellas Orientales",
         "logo": "",
-        "marcador": "0",
+        "marcador": "8",
         "id_equipo": 669
       },
       "hora_utc": "2026-12-18T23:15:00Z",
       "hora_local": "2026-12-18 18:15",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -229,21 +229,21 @@
       "local": {
         "nombre": "Aguilas Cibaenas",
         "logo": "",
-        "marcador": "",
+        "marcador": "7",
         "id_equipo": 667
       },
       "visitante": {
         "nombre": "Tigres del Licey",
         "logo": "",
-        "marcador": "",
+        "marcador": "5",
         "id_equipo": 672
       },
       "hora_utc": "2026-12-18T23:15:00Z",
       "hora_local": "2026-12-18 18:15",
-      "estado": "Delayed Start",
-      "estado_norm": "pre",
-      "estado_codigo": "PY",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -256,21 +256,21 @@
       "local": {
         "nombre": "Indios de Mayaguez",
         "logo": "",
-        "marcador": "",
+        "marcador": "8",
         "id_equipo": 688
       },
       "visitante": {
         "nombre": "Cangrejeros de Santurce",
         "logo": "",
-        "marcador": "",
+        "marcador": "6",
         "id_equipo": 685
       },
       "hora_utc": "2026-12-18T23:21:00Z",
       "hora_local": "2026-12-18 18:21",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -283,21 +283,21 @@
       "local": {
         "nombre": "Leones de Ponce",
         "logo": "",
-        "marcador": "0",
+        "marcador": "17",
         "id_equipo": 689
       },
       "visitante": {
         "nombre": "Criollos de Caguas",
         "logo": "",
-        "marcador": "0",
+        "marcador": "1",
         "id_equipo": 686
       },
       "hora_utc": "2026-12-18T23:21:00Z",
       "hora_local": "2026-12-18 18:21",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -310,21 +310,21 @@
       "local": {
         "nombre": "Senadores de San Juan",
         "logo": "",
-        "marcador": "0",
+        "marcador": "5",
         "id_equipo": 4087
       },
       "visitante": {
         "nombre": "Gigantes de Carolina",
         "logo": "",
-        "marcador": "0",
+        "marcador": "10",
         "id_equipo": 687
       },
       "hora_utc": "2026-12-18T23:21:00Z",
       "hora_local": "2026-12-18 18:21",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -337,20 +337,20 @@
       "local": {
         "nombre": "Charros de Jalisco",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 674
       },
       "visitante": {
         "nombre": "Naranjeros de Hermosillo",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 677
       },
       "hora_utc": "2026-12-19T01:30:00Z",
       "hora_local": "2026-12-18 20:30",
       "estado": "Scheduled",
       "estado_norm": "pre",
-      "estado_codigo": "S",
+      "estado_codigo": "MW",
       "detalle": "",
       "transmision": [],
       "fuente": "MLB"
@@ -364,21 +364,21 @@
       "local": {
         "nombre": "Venados de Mazatlan",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 679
       },
       "visitante": {
         "nombre": "Tomateros de Culiacan",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 678
       },
       "hora_utc": "2026-12-19T02:30:00Z",
       "hora_local": "2026-12-18 21:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "End 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -402,10 +402,10 @@
       },
       "hora_utc": "2026-12-19T02:30:00Z",
       "hora_local": "2026-12-18 21:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Postponed",
+      "estado_norm": "post",
+      "estado_codigo": "DR",
+      "detalle": "Postponed",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -418,21 +418,21 @@
       "local": {
         "nombre": "Mayos de Navojoa",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 676
       },
       "visitante": {
         "nombre": "Caneros de los Mochis",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 675
       },
       "hora_utc": "2026-12-19T03:00:00Z",
       "hora_local": "2026-12-18 22:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 4th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -445,21 +445,21 @@
       "local": {
         "nombre": "Aguilas de Mexicali",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 673
       },
       "visitante": {
         "nombre": "Algodoneros de Guasave",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 5482
       },
       "hora_utc": "2026-12-19T03:30:00Z",
       "hora_local": "2026-12-18 22:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 2nd",
       "transmision": [],
       "fuente": "MLB"
     },
