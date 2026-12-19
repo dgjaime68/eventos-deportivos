@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-19",
-  "actualizado": "2026-12-19 10:41",
+  "actualizado": "2026-12-19 14:33",
   "deporte": "Béisbol",
   "total": 35,
   "eventos": [
@@ -40,21 +40,21 @@
       "local": {
         "nombre": "Aguilas del Zulia",
         "logo": "",
-        "marcador": "",
+        "marcador": "3",
         "id_equipo": 692
       },
       "visitante": {
         "nombre": "Navegantes del Magallanes",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 696
       },
       "hora_utc": "2026-12-19T17:00:00Z",
       "hora_local": "2026-12-19 12:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 7th",
       "transmision": [],
       "fuente": "MLB"
     },
