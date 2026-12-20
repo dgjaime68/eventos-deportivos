@@ -1,902 +1,9 @@
 {
-  "fecha": "2026-12-19",
-  "actualizado": "2026-12-19 20:42",
+  "fecha": "2026-12-20",
+  "actualizado": "2026-12-20 02:40",
   "deporte": "Fútbol",
-  "total": 78,
+  "total": 51,
   "eventos": [
-    {
-      "id": "espn-fra.coupe_de_france-401937598",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "Les Ulis",
-        "logo": "",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "St-Ouen L'Aumone",
-        "logo": "",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-19T12:00Z",
-      "hora_local": "2026-12-19 07:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879203",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Brentford",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Newcastle United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "marcador": "4"
-      },
-      "hora_utc": "2026-12-19T12:30Z",
-      "hora_local": "2026-12-19 07:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "USA Net",
-        "Universo"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-esp.1-401882758",
-      "deporte": "Fútbol",
-      "liga": "Spanish LALIGA",
-      "liga_id": "esp.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "local": {
-        "nombre": "Sevilla",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "marcador": "4"
-      },
-      "visitante": {
-        "nombre": "Racing Santander",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-19T13:00Z",
-      "hora_local": "2026-12-19 08:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ita.1-401874973",
-      "deporte": "Fútbol",
-      "liga": "Italian Serie A",
-      "liga_id": "ita.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
-      "local": {
-        "nombre": "Sassuolo",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-        "marcador": "4"
-      },
-      "visitante": {
-        "nombre": "Parma",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T14:00Z",
-      "hora_local": "2026-12-19 09:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Paramount+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ger.1-401884698",
-      "deporte": "Fútbol",
-      "liga": "German Bundesliga",
-      "liga_id": "ger.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
-      "local": {
-        "nombre": "Bayer Leverkusen",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-        "marcador": "4"
-      },
-      "visitante": {
-        "nombre": "Eintracht Frankfurt",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T14:30Z",
-      "hora_local": "2026-12-19 09:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Fandango"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ger.1-401884696",
-      "deporte": "Fútbol",
-      "liga": "German Bundesliga",
-      "liga_id": "ger.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
-      "local": {
-        "nombre": "FC Augsburg",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-        "marcador": "3"
-      },
-      "visitante": {
-        "nombre": "SC Paderborn 07",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-19T14:30Z",
-      "hora_local": "2026-12-19 09:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Fandango"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ger.1-401884695",
-      "deporte": "Fútbol",
-      "liga": "German Bundesliga",
-      "liga_id": "ger.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
-      "local": {
-        "nombre": "Mainz",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "FC Cologne",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-19T14:30Z",
-      "hora_local": "2026-12-19 09:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Fandango"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ger.1-401884692",
-      "deporte": "Fútbol",
-      "liga": "German Bundesliga",
-      "liga_id": "ger.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
-      "local": {
-        "nombre": "SV Elversberg",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Hamburg SV",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T14:30Z",
-      "hora_local": "2026-12-19 09:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Fandango"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937594",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "ES Thaon",
-        "logo": "",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "US Quevilly",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7721.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T14:30Z",
-      "hora_local": "2026-12-19 09:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937595",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "FC Chambly",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11880.png",
-        "marcador": "4"
-      },
-      "visitante": {
-        "nombre": "Epinal",
-        "logo": "",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-19T14:30Z",
-      "hora_local": "2026-12-19 09:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937575",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "FC Limonest",
-        "logo": "",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Annecy",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18066.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T14:30Z",
-      "hora_local": "2026-12-19 09:30",
-      "estado": "Final Score - After Penalties",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL_PEN",
-      "detalle": "FT-Pens",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937561",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "Montpellier",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
-        "marcador": "4"
-      },
-      "visitante": {
-        "nombre": "La Tamponnaise",
-        "logo": "",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-19T14:30Z",
-      "hora_local": "2026-12-19 09:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937567",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "Saint-Pryvé Saint Hilaire",
-        "logo": "",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Orléans",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17483.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T14:30Z",
-      "hora_local": "2026-12-19 09:30",
-      "estado": "Final Score - After Penalties",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL_PEN",
-      "detalle": "FT-Pens",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401878740",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "AFC Bournemouth",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Coventry City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T15:00Z",
-      "hora_local": "2026-12-19 10:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Peacock"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879201",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Leeds United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-        "marcador": "3"
-      },
-      "visitante": {
-        "nombre": "Fulham",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-19T15:00Z",
-      "hora_local": "2026-12-19 10:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "USA Net",
-        "Universo"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879199",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Manchester City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "Hull City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T15:00Z",
-      "hora_local": "2026-12-19 10:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Peacock"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-esp.1-401882757",
-      "deporte": "Fútbol",
-      "liga": "Spanish LALIGA",
-      "liga_id": "esp.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "local": {
-        "nombre": "Valencia",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Espanyol",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-19T15:15Z",
-      "hora_local": "2026-12-19 10:15",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ned.1-401875511",
-      "deporte": "Fútbol",
-      "liga": "Dutch Eredivisie",
-      "liga_id": "ned.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
-      "local": {
-        "nombre": "Excelsior",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "AZ Alkmaar",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-        "marcador": "3"
-      },
-      "hora_utc": "2026-12-19T15:30Z",
-      "hora_local": "2026-12-19 10:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ita.1-401875044",
-      "deporte": "Fútbol",
-      "liga": "Italian Serie A",
-      "liga_id": "ita.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
-      "local": {
-        "nombre": "AC Milan",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Como",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T17:00Z",
-      "hora_local": "2026-12-19 12:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Paramount+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937572",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "Chateaubriant",
-        "logo": "",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Brest",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T17:00Z",
-      "hora_local": "2026-12-19 12:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937576",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "Lannion",
-        "logo": "",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Le Mans",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-19T17:00Z",
-      "hora_local": "2026-12-19 12:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937582",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "Racing Club de France",
-        "logo": "",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Le Havre AC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-19T17:00Z",
-      "hora_local": "2026-12-19 12:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937560",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "St Paul en Jarez",
-        "logo": "",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Troyes",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-        "marcador": "7"
-      },
-      "hora_utc": "2026-12-19T17:00Z",
-      "hora_local": "2026-12-19 12:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937564",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "Union Cosnoise",
-        "logo": "",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "AJ Auxerre",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-19T17:00Z",
-      "hora_local": "2026-12-19 12:00",
-      "estado": "Final Score - After Penalties",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL_PEN",
-      "detalle": "FT-Pens",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879200",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Liverpool",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "Tottenham Hotspur",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T17:30Z",
-      "hora_local": "2026-12-19 12:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "NBC",
-        "Tele"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-esp.1-401882760",
-      "deporte": "Fútbol",
-      "liga": "Spanish LALIGA",
-      "liga_id": "esp.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "local": {
-        "nombre": "Osasuna",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Villarreal",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-        "marcador": "3"
-      },
-      "hora_utc": "2026-12-19T17:30Z",
-      "hora_local": "2026-12-19 12:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ger.1-401884699",
-      "deporte": "Fútbol",
-      "liga": "German Bundesliga",
-      "liga_id": "ger.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
-      "local": {
-        "nombre": "RB Leipzig",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "Borussia Dortmund",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-19T17:30Z",
-      "hora_local": "2026-12-19 12:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "USA Net"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ned.1-401875508",
-      "deporte": "Fútbol",
-      "liga": "Dutch Eredivisie",
-      "liga_id": "ned.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
-      "local": {
-        "nombre": "Fortuna Sittard",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Sparta Rotterdam",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-19T17:45Z",
-      "hora_local": "2026-12-19 12:45",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-por.1-401885366",
-      "deporte": "Fútbol",
-      "liga": "Portuguese Primeira Liga",
-      "liga_id": "por.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
-      "local": {
-        "nombre": "Alverca",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Gil Vicente",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T18:00Z",
-      "hora_local": "2026-12-19 13:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ita.1-401874813",
-      "deporte": "Fútbol",
-      "liga": "Italian Serie A",
-      "liga_id": "ita.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
-      "local": {
-        "nombre": "AS Roma",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Juventus",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-        "marcador": "3"
-      },
-      "hora_utc": "2026-12-19T19:45Z",
-      "hora_local": "2026-12-19 14:45",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Paramount+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-esp.1-401882762",
-      "deporte": "Fútbol",
-      "liga": "Spanish LALIGA",
-      "liga_id": "esp.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "local": {
-        "nombre": "Barcelona",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-        "marcador": "3"
-      },
-      "visitante": {
-        "nombre": "Real Sociedad",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-19T20:00Z",
-      "hora_local": "2026-12-19 15:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ned.1-401875510",
-      "deporte": "Fútbol",
-      "liga": "Dutch Eredivisie",
-      "liga_id": "ned.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
-      "local": {
-        "nombre": "FC Utrecht",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Heerenveen",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-19T20:00Z",
-      "hora_local": "2026-12-19 15:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-fra.coupe_de_france-401937577",
-      "deporte": "Fútbol",
-      "liga": "Coupe de France",
-      "liga_id": "fra.coupe_de_france",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-      "local": {
-        "nombre": "Saint-Pierre Milizac",
-        "logo": "",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Paris Saint-Germain",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-        "marcador": "6"
-      },
-      "hora_utc": "2026-12-19T20:00Z",
-      "hora_local": "2026-12-19 15:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-por.1-401885364",
-      "deporte": "Fútbol",
-      "liga": "Portuguese Primeira Liga",
-      "liga_id": "por.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
-      "local": {
-        "nombre": "Arouca",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Casa Pia",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-19T20:30Z",
-      "hora_local": "2026-12-19 15:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
     {
       "id": "espn-ned.1-401875506",
       "deporte": "Fútbol",
@@ -2041,6 +1148,181 @@
       },
       "hora_utc": "2026-12-22T20:45Z",
       "hora_local": "2026-12-22 15:45",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401878737",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Aston Villa",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Leeds United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-26T12:30Z",
+      "hora_local": "2026-12-26 07:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401879197",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Everton",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Sunderland",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-26T15:00Z",
+      "hora_local": "2026-12-26 10:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401878734",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Fulham",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Brighton & Hove Albion",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-26T15:00Z",
+      "hora_local": "2026-12-26 10:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401879196",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Ipswich Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Brentford",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-26T15:00Z",
+      "hora_local": "2026-12-26 10:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401878731",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Tottenham Hotspur",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "AFC Bournemouth",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-26T15:00Z",
+      "hora_local": "2026-12-26 10:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401878733",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Hull City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Liverpool",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-26T17:30Z",
+      "hora_local": "2026-12-26 12:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401878732",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Newcastle United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Manchester City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-26T20:00Z",
+      "hora_local": "2026-12-26 15:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
