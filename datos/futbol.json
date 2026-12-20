@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-20",
-  "actualizado": "2026-12-20 02:40",
+  "actualizado": "2026-12-20 09:06",
   "deporte": "Fútbol",
   "total": 51,
   "eventos": [
@@ -13,7 +13,7 @@
       "local": {
         "nombre": "NEC Nijmegen",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "visitante": {
         "nombre": "ADO Den Haag",
@@ -22,10 +22,10 @@
       },
       "hora_utc": "2026-12-20T11:15Z",
       "hora_local": "2026-12-20 06:15",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -38,19 +38,19 @@
       "local": {
         "nombre": "Fiorentina",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Bologna",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-20T11:30Z",
       "hora_local": "2026-12-20 06:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -65,19 +65,19 @@
       "local": {
         "nombre": "Rayo Vallecano",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Málaga",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-20T13:00Z",
       "hora_local": "2026-12-20 08:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "46'",
       "transmision": [
         "ESPN Deportes",
         "ESPN+"
@@ -93,7 +93,7 @@
       "local": {
         "nombre": "Feyenoord Rotterdam",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "FC Twente",
@@ -102,10 +102,10 @@
       },
       "hora_utc": "2026-12-20T13:30Z",
       "hora_local": "2026-12-20 08:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "35'",
       "transmision": [
         "ESPN+"
       ],
@@ -129,10 +129,10 @@
       },
       "hora_utc": "2026-12-20T13:30Z",
       "hora_local": "2026-12-20 08:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "35'",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -150,14 +150,14 @@
       "visitante": {
         "nombre": "Marseille",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-20T13:45Z",
       "hora_local": "2026-12-20 08:45",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "22'",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -175,14 +175,14 @@
       "visitante": {
         "nombre": "AS Nancy Lorraine",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3267.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-20T13:45Z",
       "hora_local": "2026-12-20 08:45",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "22'",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -195,7 +195,7 @@
       "local": {
         "nombre": "Paris FC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Sochaux",
@@ -204,10 +204,10 @@
       },
       "hora_utc": "2026-12-20T13:45Z",
       "hora_local": "2026-12-20 08:45",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "22'",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -229,10 +229,10 @@
       },
       "hora_utc": "2026-12-20T13:45Z",
       "hora_local": "2026-12-20 08:45",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "22'",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -250,14 +250,14 @@
       "visitante": {
         "nombre": "Lille",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-20T13:45Z",
       "hora_local": "2026-12-20 08:45",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "22'",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -279,10 +279,10 @@
       },
       "hora_utc": "2026-12-20T14:00Z",
       "hora_local": "2026-12-20 09:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "6'",
       "transmision": [
         "USA Net",
         "Universo"
@@ -307,10 +307,10 @@
       },
       "hora_utc": "2026-12-20T14:00Z",
       "hora_local": "2026-12-20 09:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "7'",
       "transmision": [
         "Peacock"
       ],
@@ -334,10 +334,10 @@
       },
       "hora_utc": "2026-12-20T14:00Z",
       "hora_local": "2026-12-20 09:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "7'",
       "transmision": [
         "Peacock"
       ],
@@ -361,10 +361,10 @@
       },
       "hora_utc": "2026-12-20T14:00Z",
       "hora_local": "2026-12-20 09:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "5'",
       "transmision": [
         "Paramount+"
       ],
@@ -388,10 +388,10 @@
       },
       "hora_utc": "2026-12-20T14:00Z",
       "hora_local": "2026-12-20 09:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "5'",
       "transmision": [
         "Paramount+"
       ],
