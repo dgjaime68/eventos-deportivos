@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-20",
-  "actualizado": "2026-12-20 14:05",
+  "actualizado": "2026-12-20 18:06",
   "deporte": "Fútbol",
   "total": 51,
   "eventos": [
@@ -729,10 +729,10 @@
       },
       "hora_utc": "2026-12-20T17:30Z",
       "hora_local": "2026-12-20 12:30",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "78'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "ESPN Deportes",
         "ESPN+"
@@ -748,7 +748,7 @@
       "local": {
         "nombre": "Getafe",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Levante",
@@ -757,10 +757,10 @@
       },
       "hora_utc": "2026-12-20T17:30Z",
       "hora_local": "2026-12-20 12:30",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "75'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "ESPN+"
       ],
@@ -775,7 +775,7 @@
       "local": {
         "nombre": "Estrela",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Maritimo",
@@ -784,10 +784,10 @@
       },
       "hora_utc": "2026-12-20T18:00Z",
       "hora_local": "2026-12-20 13:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "HT",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -800,19 +800,19 @@
       "local": {
         "nombre": "Schalke 04",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-        "marcador": "1"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Borussia Mönchengladbach",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-20T18:30Z",
       "hora_local": "2026-12-20 13:30",
-      "estado": "First Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_FIRST_HALF",
-      "detalle": "36'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Fandango"
       ],
@@ -827,7 +827,7 @@
       "local": {
         "nombre": "PSV Eindhoven",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "PEC Zwolle",
@@ -836,10 +836,10 @@
       },
       "hora_utc": "2026-12-20T19:00Z",
       "hora_local": "2026-12-20 14:00",
-      "estado": "First Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_FIRST_HALF",
-      "detalle": "3'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "ESPN+"
       ],
@@ -854,19 +854,19 @@
       "local": {
         "nombre": "Atalanta",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Napoli",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-20T19:45Z",
       "hora_local": "2026-12-20 14:45",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Paramount+"
       ],
@@ -886,14 +886,14 @@
       "visitante": {
         "nombre": "Real Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-20T20:00Z",
       "hora_local": "2026-12-20 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "ESPN Deportes",
         "ESPN+"
@@ -909,7 +909,7 @@
       "local": {
         "nombre": "Lens",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Reipertswiller",
@@ -918,10 +918,10 @@
       },
       "hora_utc": "2026-12-20T20:00Z",
       "hora_local": "2026-12-20 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -934,19 +934,19 @@
       "local": {
         "nombre": "Santa Clara",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Vitória de Guimaraes",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-20T20:30Z",
       "hora_local": "2026-12-20 15:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
