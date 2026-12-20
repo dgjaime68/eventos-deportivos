@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-19",
-  "actualizado": "2026-12-19 17:49",
+  "actualizado": "2026-12-19 20:42",
   "deporte": "Hockey",
   "total": 9,
   "eventos": [
@@ -70,19 +70,19 @@
       "local": {
         "nombre": "Edmonton Oilers",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-        "marcador": "2"
+        "marcador": "3"
       },
       "visitante": {
         "nombre": "Utah Mammoth",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-        "marcador": "1"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-19T20:30Z",
       "hora_local": "2026-12-19 15:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "13:28 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final/OT",
       "transmision": [
         "ESPN+",
         "Utah 16",
@@ -99,19 +99,19 @@
       "local": {
         "nombre": "Toronto Maple Leafs",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Tampa Bay Lightning",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-20T00:00Z",
       "hora_local": "2026-12-19 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:21 - 2nd",
       "transmision": [
         "ESPN+",
         "The Spot - MTN"
@@ -127,19 +127,19 @@
       "local": {
         "nombre": "Washington Capitals",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "St. Louis Blues",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-20T00:00Z",
       "hora_local": "2026-12-19 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "End of 2nd",
       "transmision": [
         "ESPN+",
         "Blues App",
@@ -157,19 +157,19 @@
       "local": {
         "nombre": "Columbus Blue Jackets",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Los Angeles Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-20T00:00Z",
       "hora_local": "2026-12-19 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:23 - 2nd",
       "transmision": [
         "ESPN+",
         "ABTV",
@@ -186,19 +186,19 @@
       "local": {
         "nombre": "Minnesota Wild",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Montreal Canadiens",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-20T00:00Z",
       "hora_local": "2026-12-19 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "2:40 - 2nd",
       "transmision": [
         "ESPN+",
         "MINNHL"
@@ -214,19 +214,19 @@
       "local": {
         "nombre": "Winnipeg Jets",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "visitante": {
         "nombre": "Dallas Stars",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-20T00:00Z",
       "hora_local": "2026-12-19 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:31 - 2nd",
       "transmision": [
         "ESPN+",
         "Prime Video (Local)"
