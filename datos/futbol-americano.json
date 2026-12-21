@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-20",
-  "actualizado": "2026-12-20 18:06",
+  "actualizado": "2026-12-20 23:18",
   "deporte": "Fútbol americano",
   "total": 12,
   "eventos": [
@@ -229,19 +229,19 @@
       "local": {
         "nombre": "Arizona Cardinals",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-        "marcador": "0"
+        "marcador": "14"
       },
       "visitante": {
         "nombre": "New York Jets",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-        "marcador": "20"
+        "marcador": "35"
       },
       "hora_utc": "2026-12-20T21:05Z",
       "hora_local": "2026-12-20 16:05",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "7:57 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -256,19 +256,19 @@
       "local": {
         "nombre": "Las Vegas Raiders",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-        "marcador": "20"
+        "marcador": "30"
       },
       "visitante": {
         "nombre": "Denver Broncos",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-        "marcador": "17"
+        "marcador": "31"
       },
       "hora_utc": "2026-12-20T21:25Z",
       "hora_local": "2026-12-20 16:25",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "15:00 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "CBS"
       ],
@@ -283,19 +283,19 @@
       "local": {
         "nombre": "Los Angeles Rams",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-        "marcador": "10"
+        "marcador": "30"
       },
       "visitante": {
         "nombre": "Dallas Cowboys",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-        "marcador": "13"
+        "marcador": "23"
       },
       "hora_utc": "2026-12-20T21:25Z",
       "hora_local": "2026-12-20 16:25",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "9:24 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "CBS"
       ],
@@ -310,19 +310,19 @@
       "local": {
         "nombre": "Minnesota Vikings",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-        "marcador": "0"
+        "marcador": "24"
       },
       "visitante": {
         "nombre": "Detroit Lions",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-        "marcador": "0"
+        "marcador": "27"
       },
       "hora_utc": "2026-12-21T01:20Z",
       "hora_local": "2026-12-20 20:20",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "NBC"
       ],
