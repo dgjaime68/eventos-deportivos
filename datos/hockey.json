@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-21",
-  "actualizado": "2026-12-21 07:39",
+  "actualizado": "2026-12-21 16:28",
   "deporte": "Hockey",
   "total": 5,
   "eventos": [
@@ -18,18 +18,17 @@
       "visitante": {
         "nombre": "Washington Capitals",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-21T19:00Z",
       "hora_local": "2026-12-21 14:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "0:42 - 3rd",
       "transmision": [
         "ESPN+",
-        "NHL Net",
-        "MNMT"
+        "NHL Net"
       ],
       "fuente": "ESPN"
     },

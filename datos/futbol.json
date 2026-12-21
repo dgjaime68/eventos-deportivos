@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-21",
-  "actualizado": "2026-12-21 07:39",
+  "actualizado": "2026-12-21 16:28",
   "deporte": "Fútbol",
   "total": 19,
   "eventos": [
@@ -18,14 +18,14 @@
       "visitante": {
         "nombre": "Al Hilal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "hora_utc": "2026-12-21T14:45Z",
       "hora_local": "2026-12-21 09:45",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -38,19 +38,19 @@
       "local": {
         "nombre": "Al Ittihad",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "visitante": {
         "nombre": "Al Shabab",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "hora_utc": "2026-12-21T17:00Z",
       "hora_local": "2026-12-21 12:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -63,19 +63,19 @@
       "local": {
         "nombre": "Rio Ave",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Benfica",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-        "marcador": "0"
+        "marcador": "5"
       },
       "hora_utc": "2026-12-21T18:45Z",
       "hora_local": "2026-12-21 13:45",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -93,14 +93,14 @@
       "visitante": {
         "nombre": "Aston Villa",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-21T20:00Z",
       "hora_local": "2026-12-21 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "70'",
       "transmision": [
         "USA Net",
         "Universo"
@@ -116,19 +116,19 @@
       "local": {
         "nombre": "Athletic Club",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Real Betis",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-21T20:00Z",
       "hora_local": "2026-12-21 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "65'",
       "transmision": [
         "ESPN+"
       ],
@@ -143,19 +143,19 @@
       "local": {
         "nombre": "FC Famalicao",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "FC Porto",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-21T20:45Z",
       "hora_local": "2026-12-21 15:45",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "40'",
       "transmision": [],
       "fuente": "ESPN"
     },
