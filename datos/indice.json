@@ -1,30 +1,30 @@
 {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "deportes": [
     {
       "deporte": "Fútbol",
       "archivo": "datos/futbol.json",
-      "total": 51
+      "total": 19
     },
     {
       "deporte": "Béisbol",
       "archivo": "datos/beisbol.json",
-      "total": 32
+      "total": 29
     },
     {
       "deporte": "Basquetbol",
       "archivo": "datos/basquetbol.json",
-      "total": 128
+      "total": 129
     },
     {
       "deporte": "Fútbol americano",
       "archivo": "datos/futbol-americano.json",
-      "total": 12
+      "total": 3
     },
     {
       "deporte": "Hockey",
       "archivo": "datos/hockey.json",
-      "total": 9
+      "total": 5
     },
     {
       "deporte": "Box",
