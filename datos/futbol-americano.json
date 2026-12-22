@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-22",
-  "actualizado": "2026-12-22 06:02",
+  "actualizado": "2026-12-22 13:50",
   "deporte": "Fútbol americano",
   "total": 3,
   "eventos": [
@@ -22,10 +22,10 @@
       },
       "hora_utc": "2026-12-22T18:30Z",
       "hora_local": "2026-12-22 13:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "7:28 - 1st",
       "transmision": [
         "ESPN"
       ],

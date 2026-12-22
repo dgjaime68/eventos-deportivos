@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-22",
-  "actualizado": "2026-12-22 06:02",
+  "actualizado": "2026-12-22 13:50",
   "deporte": "Béisbol",
   "total": 24,
   "eventos": [
@@ -51,6 +51,33 @@
       },
       "hora_utc": "2026-12-22T20:26:00Z",
       "hora_local": "2026-12-22 15:26",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-851485",
+      "deporte": "Béisbol",
+      "liga": "Liga de Beisbol Dominicano",
+      "liga_id": "mlb-131",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Gigantes del Cibao",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 670
+      },
+      "visitante": {
+        "nombre": "Estrellas Orientales",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 669
+      },
+      "hora_utc": "2026-12-22T21:00:00Z",
+      "hora_local": "2026-12-22 16:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "S",
@@ -183,33 +210,6 @@
         "logo": "",
         "marcador": "",
         "id_equipo": 667
-      },
-      "hora_utc": "2026-12-22T23:15:00Z",
-      "hora_local": "2026-12-22 18:15",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-851485",
-      "deporte": "Béisbol",
-      "liga": "Liga de Beisbol Dominicano",
-      "liga_id": "mlb-131",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Gigantes del Cibao",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 670
-      },
-      "visitante": {
-        "nombre": "Estrellas Orientales",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 669
       },
       "hora_utc": "2026-12-22T23:15:00Z",
       "hora_local": "2026-12-22 18:15",
