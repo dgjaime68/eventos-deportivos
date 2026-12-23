@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-23",
-  "actualizado": "2026-12-23 14:28",
+  "actualizado": "2026-12-23 18:58",
   "deporte": "Fútbol americano",
   "total": 4,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Jacksonville State Gamecocks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
-        "marcador": "0"
+        "marcador": "25"
       },
       "visitante": {
         "nombre": "Louisiana Ragin' Cajuns",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
-        "marcador": "7"
+        "marcador": "31"
       },
       "hora_utc": "2026-12-23T19:00Z",
       "hora_local": "2026-12-23 14:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "3:58 - 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN"
       ],
@@ -40,7 +40,7 @@
       "local": {
         "nombre": "Air Force Falcons",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-        "marcador": "0"
+        "marcador": "31"
       },
       "visitante": {
         "nombre": "UTSA Roadrunners",
@@ -49,10 +49,10 @@
       },
       "hora_utc": "2026-12-23T22:30Z",
       "hora_local": "2026-12-23 17:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "0:15 - 2nd",
       "transmision": [
         "ESPN"
       ],

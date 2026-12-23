@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-23",
-  "actualizado": "2026-12-23 14:28",
+  "actualizado": "2026-12-23 18:58",
   "deporte": "Béisbol",
   "total": 8,
   "eventos": [
@@ -13,21 +13,21 @@
       "local": {
         "nombre": "Cangrejeros de Santurce",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 685
       },
       "visitante": {
         "nombre": "Criollos de Caguas",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 686
       },
       "hora_utc": "2026-12-23T23:21:00Z",
       "hora_local": "2026-12-23 18:21",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 2nd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -40,21 +40,21 @@
       "local": {
         "nombre": "Gigantes de Carolina",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 687
       },
       "visitante": {
         "nombre": "Leones de Ponce",
         "logo": "",
-        "marcador": "",
+        "marcador": "5",
         "id_equipo": 689
       },
       "hora_utc": "2026-12-23T23:21:00Z",
       "hora_local": "2026-12-23 18:21",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 2nd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -67,21 +67,21 @@
       "local": {
         "nombre": "Indios de Mayaguez",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 688
       },
       "visitante": {
         "nombre": "Senadores de San Juan",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 4087
       },
       "hora_utc": "2026-12-23T23:21:00Z",
       "hora_local": "2026-12-23 18:21",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 2nd",
       "transmision": [],
       "fuente": "MLB"
     },
