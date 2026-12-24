@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-24",
-  "actualizado": "2026-12-24 08:21",
+  "actualizado": "2026-12-24 14:48",
   "zona_horaria": "America/Guayaquil",
   "total": 34,
   "eventos": [
@@ -18,14 +18,14 @@
       "visitante": {
         "nombre": "Wyoming Cowboys",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
-        "marcador": "0"
+        "marcador": "7"
       },
       "hora_utc": "2026-12-24T19:30Z",
       "hora_local": "2026-12-24 14:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "10:23 - 1st",
       "transmision": [
         "ESPN"
       ],
