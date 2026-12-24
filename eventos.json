@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-24",
-  "actualizado": "2026-12-24 14:48",
+  "actualizado": "2026-12-24 18:56",
   "zona_horaria": "America/Guayaquil",
   "total": 34,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Tulane Green Wave",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
-        "marcador": "0"
+        "marcador": "26"
       },
       "visitante": {
         "nombre": "Wyoming Cowboys",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
-        "marcador": "7"
+        "marcador": "34"
       },
       "hora_utc": "2026-12-24T19:30Z",
       "hora_local": "2026-12-24 14:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "10:23 - 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN"
       ],
