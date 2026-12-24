@@ -1,218 +1,110 @@
 {
-  "fecha": "2026-12-23",
-  "actualizado": "2026-12-23 18:58",
+  "fecha": "2026-12-24",
+  "actualizado": "2026-12-24 00:50",
   "deporte": "Béisbol",
-  "total": 8,
+  "total": 4,
   "eventos": [
     {
-      "id": "mlb-871987",
-      "deporte": "Béisbol",
-      "liga": "Liga de Beisbol Profesional Roberto Clemente",
-      "liga_id": "mlb-133",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Cangrejeros de Santurce",
-        "logo": "",
-        "marcador": "1",
-        "id_equipo": 685
-      },
-      "visitante": {
-        "nombre": "Criollos de Caguas",
-        "logo": "",
-        "marcador": "1",
-        "id_equipo": 686
-      },
-      "hora_utc": "2026-12-23T23:21:00Z",
-      "hora_local": "2026-12-23 18:21",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 2nd",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-871982",
-      "deporte": "Béisbol",
-      "liga": "Liga de Beisbol Profesional Roberto Clemente",
-      "liga_id": "mlb-133",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Gigantes de Carolina",
-        "logo": "",
-        "marcador": "1",
-        "id_equipo": 687
-      },
-      "visitante": {
-        "nombre": "Leones de Ponce",
-        "logo": "",
-        "marcador": "5",
-        "id_equipo": 689
-      },
-      "hora_utc": "2026-12-23T23:21:00Z",
-      "hora_local": "2026-12-23 18:21",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Bottom 2nd",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-871990",
-      "deporte": "Béisbol",
-      "liga": "Liga de Beisbol Profesional Roberto Clemente",
-      "liga_id": "mlb-133",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Indios de Mayaguez",
-        "logo": "",
-        "marcador": "1",
-        "id_equipo": 688
-      },
-      "visitante": {
-        "nombre": "Senadores de San Juan",
-        "logo": "",
-        "marcador": "0",
-        "id_equipo": 4087
-      },
-      "hora_utc": "2026-12-23T23:21:00Z",
-      "hora_local": "2026-12-23 18:21",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Bottom 2nd",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-850264",
+      "id": "mlb-850260",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
       "liga_id": "mlb-132",
       "liga_logo": "",
       "local": {
-        "nombre": "Charros de Jalisco",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 674
-      },
-      "visitante": {
         "nombre": "Venados de Mazatlan",
         "logo": "",
         "marcador": "",
         "id_equipo": 679
       },
-      "hora_utc": "2026-12-24T01:30:00Z",
-      "hora_local": "2026-12-23 20:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-850269",
-      "deporte": "Béisbol",
-      "liga": "Liga Mexicana del Pacifico",
-      "liga_id": "mlb-132",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Tomateros de Culiacan",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 678
-      },
       "visitante": {
-        "nombre": "Jaguares de Nayarit",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 6483
-      },
-      "hora_utc": "2026-12-24T02:05:00Z",
-      "hora_local": "2026-12-23 21:05",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-850271",
-      "deporte": "Béisbol",
-      "liga": "Liga Mexicana del Pacifico",
-      "liga_id": "mlb-132",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Yaquis de Obregon",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 680
-      },
-      "visitante": {
-        "nombre": "Caneros de los Mochis",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 675
-      },
-      "hora_utc": "2026-12-24T02:10:00Z",
-      "hora_local": "2026-12-23 21:10",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-850259",
-      "deporte": "Béisbol",
-      "liga": "Liga Mexicana del Pacifico",
-      "liga_id": "mlb-132",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Naranjeros de Hermosillo",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 677
-      },
-      "visitante": {
-        "nombre": "Aguilas de Mexicali",
-        "logo": "",
-        "marcador": "",
-        "id_equipo": 673
-      },
-      "hora_utc": "2026-12-24T02:30:00Z",
-      "hora_local": "2026-12-23 21:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-850268",
-      "deporte": "Béisbol",
-      "liga": "Liga Mexicana del Pacifico",
-      "liga_id": "mlb-132",
-      "liga_logo": "",
-      "local": {
         "nombre": "Algodoneros de Guasave",
         "logo": "",
         "marcador": "",
         "id_equipo": 5482
       },
+      "hora_utc": "2026-12-26T00:00:00Z",
+      "hora_local": "2026-12-25 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-850256",
+      "deporte": "Béisbol",
+      "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Caneros de los Mochis",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 675
+      },
       "visitante": {
+        "nombre": "Tomateros de Culiacan",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 678
+      },
+      "hora_utc": "2026-12-26T01:00:00Z",
+      "hora_local": "2026-12-25 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-850267",
+      "deporte": "Béisbol",
+      "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Jaguares de Nayarit",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 6483
+      },
+      "visitante": {
+        "nombre": "Charros de Jalisco",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 674
+      },
+      "hora_utc": "2026-12-26T01:00:00Z",
+      "hora_local": "2026-12-25 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-850262",
+      "deporte": "Béisbol",
+      "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
+      "liga_logo": "",
+      "local": {
         "nombre": "Mayos de Navojoa",
         "logo": "",
         "marcador": "",
         "id_equipo": 676
       },
-      "hora_utc": "2026-12-24T02:30:00Z",
-      "hora_local": "2026-12-23 21:30",
+      "visitante": {
+        "nombre": "Naranjeros de Hermosillo",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 677
+      },
+      "hora_utc": "2026-12-26T02:00:00Z",
+      "hora_local": "2026-12-25 21:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "S",
