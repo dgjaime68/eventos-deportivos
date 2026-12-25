@@ -1,7 +1,150 @@
 {
-  "fecha": "2026-12-24",
-  "actualizado": "2026-12-24 18:56",
+  "fecha": "2026-12-25",
+  "actualizado": "2026-12-25 00:05",
   "deporte": "Basquetbol",
-  "total": 0,
-  "eventos": []
+  "total": 5,
+  "eventos": [
+    {
+      "id": "espn-nba-401909097",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "New York Knicks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "San Antonio Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-25T17:00Z",
+      "hora_local": "2026-12-25 12:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ABC",
+        "ESPN",
+        "ERADM"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401909098",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Boston Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Miami Heat",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-25T19:30Z",
+      "hora_local": "2026-12-25 14:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ABC",
+        "ESPN",
+        "ERADM"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401909099",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Los Angeles Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Philadelphia 76ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-25T22:00Z",
+      "hora_local": "2026-12-25 17:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ABC",
+        "ESPN"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401909100",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Minnesota Timberwolves",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Oklahoma City Thunder",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-26T01:00Z",
+      "hora_local": "2026-12-25 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ABC",
+        "ESPN"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401909101",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Golden State Warriors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Denver Nuggets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-26T03:30Z",
+      "hora_local": "2026-12-25 22:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ABC",
+        "ESPN"
+      ],
+      "fuente": "ESPN"
+    }
+  ]
 }
