@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-25",
-  "actualizado": "2026-12-25 14:35",
+  "actualizado": "2026-12-25 18:43",
   "deporte": "Basquetbol",
   "total": 5,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "New York Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "marcador": "80"
+        "marcador": "91"
       },
       "visitante": {
         "nombre": "San Antonio Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "marcador": "84"
+        "marcador": "93"
       },
       "hora_utc": "2026-12-25T17:00Z",
       "hora_local": "2026-12-25 12:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "1:03 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ABC",
         "ESPN",
@@ -42,19 +42,19 @@
       "local": {
         "nombre": "Boston Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "marcador": "0"
+        "marcador": "131"
       },
       "visitante": {
         "nombre": "Miami Heat",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "marcador": "0"
+        "marcador": "85"
       },
       "hora_utc": "2026-12-25T19:30Z",
       "hora_local": "2026-12-25 14:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ABC",
         "ESPN",
@@ -71,19 +71,19 @@
       "local": {
         "nombre": "Los Angeles Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "marcador": "0"
+        "marcador": "70"
       },
       "visitante": {
         "nombre": "Philadelphia 76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "marcador": "0"
+        "marcador": "66"
       },
       "hora_utc": "2026-12-25T22:00Z",
       "hora_local": "2026-12-25 17:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "9:01 - 3rd",
       "transmision": [
         "ABC",
         "ESPN"

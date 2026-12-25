@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-25",
-  "actualizado": "2026-12-25 14:35",
+  "actualizado": "2026-12-25 18:43",
   "deporte": "Fútbol americano",
   "total": 3,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Chicago Bears",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-        "marcador": "7"
+        "marcador": "21"
       },
       "visitante": {
         "nombre": "Green Bay Packers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-        "marcador": "10"
+        "marcador": "19"
       },
       "hora_utc": "2026-12-25T18:00Z",
       "hora_local": "2026-12-25 13:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "Halftime",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Netflix"
       ],
@@ -40,19 +40,19 @@
       "local": {
         "nombre": "Denver Broncos",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-        "marcador": "0"
+        "marcador": "9"
       },
       "visitante": {
         "nombre": "Buffalo Bills",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-        "marcador": "0"
+        "marcador": "10"
       },
       "hora_utc": "2026-12-25T21:30Z",
       "hora_local": "2026-12-25 16:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:18 - 3rd",
       "transmision": [
         "Netflix"
       ],

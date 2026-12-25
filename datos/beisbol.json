@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-25",
-  "actualizado": "2026-12-25 14:35",
+  "actualizado": "2026-12-25 18:43",
   "deporte": "Béisbol",
   "total": 19,
   "eventos": [
@@ -13,20 +13,20 @@
       "local": {
         "nombre": "Venados de Mazatlan",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 679
       },
       "visitante": {
         "nombre": "Algodoneros de Guasave",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 5482
       },
       "hora_utc": "2026-12-26T00:00:00Z",
       "hora_local": "2026-12-25 19:00",
-      "estado": "Scheduled",
+      "estado": "Pre-Game",
       "estado_norm": "pre",
-      "estado_codigo": "S",
+      "estado_codigo": "P",
       "detalle": "",
       "transmision": [],
       "fuente": "MLB"
@@ -103,8 +103,8 @@
         "marcador": "",
         "id_equipo": 677
       },
-      "hora_utc": "2026-12-26T02:00:00Z",
-      "hora_local": "2026-12-25 21:00",
+      "hora_utc": "2026-12-26T01:30:00Z",
+      "hora_local": "2026-12-25 20:30",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "S",
