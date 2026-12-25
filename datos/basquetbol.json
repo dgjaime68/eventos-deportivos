@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-25",
-  "actualizado": "2026-12-25 08:10",
+  "actualizado": "2026-12-25 14:35",
   "deporte": "Basquetbol",
   "total": 5,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "New York Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "marcador": "0"
+        "marcador": "80"
       },
       "visitante": {
         "nombre": "San Antonio Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "marcador": "0"
+        "marcador": "84"
       },
       "hora_utc": "2026-12-25T17:00Z",
       "hora_local": "2026-12-25 12:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "1:03 - 4th",
       "transmision": [
         "ABC",
         "ESPN",
