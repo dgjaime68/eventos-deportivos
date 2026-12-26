@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-25",
-  "actualizado": "2026-12-25 18:43",
+  "actualizado": "2026-12-25 23:50",
   "zona_horaria": "America/Guayaquil",
   "total": 57,
   "eventos": [
@@ -98,19 +98,19 @@
       "local": {
         "nombre": "Denver Broncos",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-        "marcador": "9"
+        "marcador": "20"
       },
       "visitante": {
         "nombre": "Buffalo Bills",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-        "marcador": "10"
+        "marcador": "24"
       },
       "hora_utc": "2026-12-25T21:30Z",
       "hora_local": "2026-12-25 16:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "3:18 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Netflix"
       ],
@@ -125,19 +125,19 @@
       "local": {
         "nombre": "Los Angeles Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "marcador": "70"
+        "marcador": "104"
       },
       "visitante": {
         "nombre": "Philadelphia 76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "marcador": "66"
+        "marcador": "126"
       },
       "hora_utc": "2026-12-25T22:00Z",
       "hora_local": "2026-12-25 17:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "9:01 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ABC",
         "ESPN"
@@ -153,21 +153,21 @@
       "local": {
         "nombre": "Venados de Mazatlan",
         "logo": "",
-        "marcador": "0",
+        "marcador": "7",
         "id_equipo": 679
       },
       "visitante": {
         "nombre": "Algodoneros de Guasave",
         "logo": "",
-        "marcador": "0",
+        "marcador": "2",
         "id_equipo": 5482
       },
       "hora_utc": "2026-12-26T00:00:00Z",
       "hora_local": "2026-12-25 19:00",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -180,21 +180,21 @@
       "local": {
         "nombre": "Caneros de los Mochis",
         "logo": "",
-        "marcador": "",
+        "marcador": "6",
         "id_equipo": 675
       },
       "visitante": {
         "nombre": "Tomateros de Culiacan",
         "logo": "",
-        "marcador": "",
+        "marcador": "6",
         "id_equipo": 678
       },
       "hora_utc": "2026-12-26T01:00:00Z",
       "hora_local": "2026-12-25 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "End 10th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -207,21 +207,21 @@
       "local": {
         "nombre": "Jaguares de Nayarit",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 6483
       },
       "visitante": {
         "nombre": "Charros de Jalisco",
         "logo": "",
-        "marcador": "",
+        "marcador": "4",
         "id_equipo": 674
       },
       "hora_utc": "2026-12-26T01:00:00Z",
       "hora_local": "2026-12-25 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -234,19 +234,19 @@
       "local": {
         "nombre": "Minnesota Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "marcador": "0"
+        "marcador": "107"
       },
       "visitante": {
         "nombre": "Oklahoma City Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "marcador": "0"
+        "marcador": "114"
       },
       "hora_utc": "2026-12-26T01:00Z",
       "hora_local": "2026-12-25 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ABC",
         "ESPN"
@@ -262,19 +262,19 @@
       "local": {
         "nombre": "Seattle Seahawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-        "marcador": "0"
+        "marcador": "20"
       },
       "visitante": {
         "nombre": "Los Angeles Rams",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-        "marcador": "0"
+        "marcador": "13"
       },
       "hora_utc": "2026-12-26T01:15Z",
       "hora_local": "2026-12-25 20:15",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -289,21 +289,21 @@
       "local": {
         "nombre": "Mayos de Navojoa",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 676
       },
       "visitante": {
         "nombre": "Naranjeros de Hermosillo",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 677
       },
       "hora_utc": "2026-12-26T01:30:00Z",
       "hora_local": "2026-12-25 20:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -316,19 +316,19 @@
       "local": {
         "nombre": "Golden State Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "marcador": "0"
+        "marcador": "59"
       },
       "visitante": {
         "nombre": "Denver Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-        "marcador": "0"
+        "marcador": "55"
       },
       "hora_utc": "2026-12-26T03:30Z",
       "hora_local": "2026-12-25 22:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "ABC",
         "ESPN"
