@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-26",
-  "actualizado": "2026-12-26 06:28",
+  "actualizado": "2026-12-26 12:24",
   "deporte": "Fútbol",
   "total": 34,
   "eventos": [
@@ -13,7 +13,7 @@
       "local": {
         "nombre": "Aston Villa",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Leeds United",
@@ -22,10 +22,10 @@
       },
       "hora_utc": "2026-12-26T12:30Z",
       "hora_local": "2026-12-26 07:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Universo",
         "USA Net"
@@ -46,14 +46,14 @@
       "visitante": {
         "nombre": "Sunderland",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-26T15:00Z",
       "hora_local": "2026-12-26 10:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "USA Net",
         "Universo"
@@ -74,14 +74,14 @@
       "visitante": {
         "nombre": "Brighton & Hove Albion",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "hora_utc": "2026-12-26T15:00Z",
       "hora_local": "2026-12-26 10:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Peacock"
       ],
@@ -105,10 +105,10 @@
       },
       "hora_utc": "2026-12-26T15:00Z",
       "hora_local": "2026-12-26 10:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Peacock"
       ],
@@ -123,7 +123,7 @@
       "local": {
         "nombre": "Tottenham Hotspur",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "AFC Bournemouth",
@@ -132,10 +132,10 @@
       },
       "hora_utc": "2026-12-26T15:00Z",
       "hora_local": "2026-12-26 10:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Peacock"
       ],

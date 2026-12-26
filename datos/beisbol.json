@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-26",
-  "actualizado": "2026-12-26 06:28",
+  "actualizado": "2026-12-26 12:24",
   "deporte": "Béisbol",
   "total": 33,
   "eventos": [
@@ -40,21 +40,21 @@
       "local": {
         "nombre": "Perth Heat",
         "logo": "",
-        "marcador": "1",
+        "marcador": "4",
         "id_equipo": 4068
       },
       "visitante": {
         "nombre": "Adelaide Giants",
         "logo": "",
-        "marcador": "7",
+        "marcador": "11",
         "id_equipo": 4064
       },
       "hora_utc": "2026-12-26T10:00:00Z",
       "hora_local": "2026-12-26 05:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 5th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
