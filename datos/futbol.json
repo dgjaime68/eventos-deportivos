@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-26",
-  "actualizado": "2026-12-26 12:24",
+  "actualizado": "2026-12-26 16:27",
   "deporte": "Fútbol",
   "total": 34,
   "eventos": [
@@ -150,19 +150,19 @@
       "local": {
         "nombre": "Hull City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Liverpool",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-26T17:30Z",
       "hora_local": "2026-12-26 12:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "NBC",
         "Universo",
@@ -179,19 +179,19 @@
       "local": {
         "nombre": "Newcastle United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Manchester City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-26T20:00Z",
       "hora_local": "2026-12-26 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "68'",
       "transmision": [
         "NBC",
         "Tele",
