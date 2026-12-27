@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-27",
-  "actualizado": "2026-12-27 10:54",
+  "actualizado": "2026-12-27 15:24",
   "deporte": "Hockey",
   "total": 7,
   "eventos": [
@@ -22,10 +22,10 @@
       },
       "hora_utc": "2026-12-27T20:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "10:42 - 1st",
       "transmision": [
         "ESPN+",
         "NBC Sports Phil",

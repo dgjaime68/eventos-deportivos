@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-27",
-  "actualizado": "2026-12-27 10:54",
+  "actualizado": "2026-12-27 15:24",
   "deporte": "Basquetbol",
   "total": 18,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Duquesne Dukes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
-        "marcador": "0"
+        "marcador": "64"
       },
       "visitante": {
         "nombre": "Cleary University Cougars",
         "logo": "https://a.espncdn.com/guid/ad886e65-a9d3-39df-8582-59e796abdf30/logos/default.png",
-        "marcador": "0"
+        "marcador": "62"
       },
       "hora_utc": "2026-12-27T19:00Z",
       "hora_local": "2026-12-27 14:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "12:32 - 2nd",
       "transmision": [
         "ESPN+"
       ],
@@ -40,19 +40,19 @@
       "local": {
         "nombre": "Saint Louis Billikens",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
-        "marcador": "0"
+        "marcador": "16"
       },
       "visitante": {
         "nombre": "Missouri Baptist Spartans",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2880.png",
-        "marcador": "0"
+        "marcador": "13"
       },
       "hora_utc": "2026-12-27T20:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "10:42 - 1st",
       "transmision": [
         "ESPN+"
       ],
@@ -67,19 +67,19 @@
       "local": {
         "nombre": "LSU Tigers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-        "marcador": "0"
+        "marcador": "26"
       },
       "visitante": {
         "nombre": "Alcorn State Lady Braves",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
-        "marcador": "0"
+        "marcador": "11"
       },
       "hora_utc": "2026-12-27T20:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "1:23 - 1st",
       "transmision": [
         "SECN+"
       ],
@@ -94,19 +94,19 @@
       "local": {
         "nombre": "Ole Miss Rebels",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-        "marcador": "0"
+        "marcador": "21"
       },
       "visitante": {
         "nombre": "Mississippi Valley State Devilettes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
-        "marcador": "0"
+        "marcador": "14"
       },
       "hora_utc": "2026-12-27T20:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "End of Period",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_END_PERIOD",
+      "detalle": "End of 1st",
       "transmision": [
         "SECN+"
       ],
