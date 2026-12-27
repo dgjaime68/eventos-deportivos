@@ -1,128 +1,284 @@
 {
-  "fecha": "2026-12-26",
-  "actualizado": "2026-12-26 20:13",
+  "fecha": "2026-12-27",
+  "actualizado": "2026-12-27 03:18",
   "deporte": "Basquetbol",
-  "total": 8,
+  "total": 18,
   "eventos": [
     {
-      "id": "espn-nba-401910187",
+      "id": "espn-mens-college-basketball-401925784",
       "deporte": "Basquetbol",
-      "liga": "National Basketball Association",
-      "liga_id": "nba",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
       "local": {
-        "nombre": "Washington Wizards",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "marcador": "123"
+        "nombre": "Duquesne Dukes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
+        "marcador": "0"
       },
       "visitante": {
-        "nombre": "Portland Trail Blazers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "marcador": "113"
+        "nombre": "Cleary University Cougars",
+        "logo": "https://a.espncdn.com/guid/ad886e65-a9d3-39df-8582-59e796abdf30/logos/default.png",
+        "marcador": "0"
       },
-      "hora_utc": "2026-12-26T18:00Z",
-      "hora_local": "2026-12-26 13:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
+      "hora_utc": "2026-12-27T19:00Z",
+      "hora_local": "2026-12-27 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
-        "NBA League Pass",
-        "KUNP 16",
-        "BlazerVision",
-        "MNMT"
+        "ESPN+"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nba-401910188",
+      "id": "espn-mens-college-basketball-401911260",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Saint Louis Billikens",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Missouri Baptist Spartans",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2880.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T20:00Z",
+      "hora_local": "2026-12-27 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401912976",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "LSU Tigers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Alcorn State Lady Braves",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T20:00Z",
+      "hora_local": "2026-12-27 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SECN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401923422",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Ole Miss Rebels",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Mississippi Valley State Devilettes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T20:00Z",
+      "hora_local": "2026-12-27 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SECN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910195",
       "deporte": "Basquetbol",
       "liga": "National Basketball Association",
       "liga_id": "nba",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "local": {
-        "nombre": "Atlanta Hawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "marcador": "107"
+        "nombre": "Houston Rockets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Oklahoma City Thunder",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T20:30Z",
+      "hora_local": "2026-12-27 15:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "KSBI",
+        "Thunder App"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401928799",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Sam Houston Bearkats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Our Lady of the Lake Saints",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T20:30Z",
+      "hora_local": "2026-12-27 15:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920083",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "George Mason Patriots",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "McDaniel Green Terror",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T21:00Z",
+      "hora_local": "2026-12-27 16:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910196",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Cleveland Cavaliers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Washington Wizards",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T23:00Z",
+      "hora_local": "2026-12-27 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "MNMT",
+        "DAZN CLE"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910197",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Miami Heat",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "marcador": "0"
       },
       "visitante": {
         "nombre": "Charlotte Hornets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-        "marcador": "111"
+        "marcador": "0"
       },
-      "hora_utc": "2026-12-26T20:30Z",
-      "hora_local": "2026-12-26 15:30",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
+      "hora_utc": "2026-12-27T23:00Z",
+      "hora_local": "2026-12-27 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "NBA League Pass"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nba-401910189",
+      "id": "espn-nba-401910198",
       "deporte": "Basquetbol",
       "liga": "National Basketball Association",
       "liga_id": "nba",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "local": {
-        "nombre": "Utah Jazz",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "marcador": "114"
+        "nombre": "New York Knicks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "marcador": "0"
       },
       "visitante": {
-        "nombre": "Indiana Pacers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "marcador": "118"
-      },
-      "hora_utc": "2026-12-26T22:00Z",
-      "hora_local": "2026-12-26 17:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "NBA League Pass",
-        "DAZN IND",
-        "KJZZ-TV",
-        "Jazz+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nba-401910190",
-      "deporte": "Basquetbol",
-      "liga": "National Basketball Association",
-      "liga_id": "nba",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "local": {
         "nombre": "Brooklyn Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "marcador": "98"
+        "marcador": "0"
       },
-      "visitante": {
-        "nombre": "New Orleans Pelicans",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "marcador": "91"
-      },
-      "hora_utc": "2026-12-26T23:00Z",
-      "hora_local": "2026-12-26 18:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "5:23 - 4th",
+      "hora_utc": "2026-12-27T23:00Z",
+      "hora_local": "2026-12-27 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "NBA League Pass",
-        "GCSEN",
-        "Pelicans.com",
         "DAZN (YES)"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nba-401910191",
+      "id": "espn-nba-401910199",
       "deporte": "Basquetbol",
       "liga": "National Basketball Association",
       "liga_id": "nba",
@@ -130,84 +286,169 @@
       "local": {
         "nombre": "Orlando Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "marcador": "43"
-      },
-      "visitante": {
-        "nombre": "Toronto Raptors",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "marcador": "53"
-      },
-      "hora_utc": "2026-12-27T00:00Z",
-      "hora_local": "2026-12-26 19:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "Halftime",
-      "transmision": [
-        "NBA League Pass"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nba-401910192",
-      "deporte": "Basquetbol",
-      "liga": "National Basketball Association",
-      "liga_id": "nba",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "local": {
-        "nombre": "Chicago Bulls",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "Detroit Pistons",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-27T01:00Z",
-      "hora_local": "2026-12-26 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "10:43 - 1st",
-      "transmision": [
-        "NBA League Pass"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nba-401910193",
-      "deporte": "Basquetbol",
-      "liga": "National Basketball Association",
-      "liga_id": "nba",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "local": {
-        "nombre": "Dallas Mavericks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "marcador": "6"
-      },
-      "visitante": {
-        "nombre": "Phoenix Suns",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-27T01:00Z",
-      "hora_local": "2026-12-26 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "9:36 - 1st",
+      "visitante": {
+        "nombre": "Milwaukee Bucks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T23:00Z",
+      "hora_local": "2026-12-27 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
-        "NBA TV",
-        "KFAA-TV",
-        "MavsTV",
-        "Suns Live",
-        "Arizona's Family CBS5"
+        "NBA League Pass",
+        "MyMi",
+        "Bucks App"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nba-401910194",
+      "id": "espn-nba-401910200",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Sacramento Kings",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Utah Jazz",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T23:00Z",
+      "hora_local": "2026-12-27 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "KJZZ-TV",
+        "Jazz+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910201",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Detroit Pistons",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Portland Trail Blazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-28T00:00Z",
+      "hora_local": "2026-12-27 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "BlazerVision"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910202",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "San Antonio Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Atlanta Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-28T00:00Z",
+      "hora_local": "2026-12-27 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "DAZN SAS"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910203",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Denver Nuggets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Indiana Pacers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-28T01:00Z",
+      "hora_local": "2026-12-27 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "DAZN IND"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910204",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Golden State Warriors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Minnesota Timberwolves",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-28T01:30Z",
+      "hora_local": "2026-12-27 20:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "DAZN MIN"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910205",
       "deporte": "Basquetbol",
       "liga": "National Basketball Association",
       "liga_id": "nba",
@@ -218,20 +459,49 @@
         "marcador": "0"
       },
       "visitante": {
-        "nombre": "Memphis Grizzlies",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "nombre": "Philadelphia 76ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-27T03:30Z",
-      "hora_local": "2026-12-26 22:30",
+      "hora_utc": "2026-12-28T02:00Z",
+      "hora_local": "2026-12-27 21:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
         "NBA League Pass",
-        "DAZN MEM",
         "ClipperVision"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910206",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Los Angeles Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Memphis Grizzlies",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-28T02:00Z",
+      "hora_local": "2026-12-27 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA TV",
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +",
+        "DAZN MEM"
       ],
       "fuente": "ESPN"
     }

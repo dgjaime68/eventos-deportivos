@@ -1,60 +1,146 @@
 {
-  "fecha": "2026-12-26",
-  "actualizado": "2026-12-26 20:13",
+  "fecha": "2026-12-27",
+  "actualizado": "2026-12-27 03:18",
   "deporte": "Hockey",
-  "total": 11,
+  "total": 7,
   "eventos": [
     {
-      "id": "espn-nhl-401892994",
+      "id": "espn-nhl-401893005",
       "deporte": "Hockey",
       "liga": "National Hockey League",
       "liga_id": "nhl",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
       "local": {
-        "nombre": "Florida Panthers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-        "marcador": "4"
+        "nombre": "Chicago Blackhawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+        "marcador": "0"
       },
       "visitante": {
-        "nombre": "Tampa Bay Lightning",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
-        "marcador": "1"
+        "nombre": "Philadelphia Flyers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+        "marcador": "0"
       },
-      "hora_utc": "2026-12-26T23:00Z",
-      "hora_local": "2026-12-26 18:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "14:19 - 3rd",
+      "hora_utc": "2026-12-27T20:00Z",
+      "hora_local": "2026-12-27 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "ESPN+",
-        "Scripps Sports",
-        "The Spot - MTN"
+        "NBC Sports Phil",
+        "CHSN"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nhl-401892995",
+      "id": "espn-nhl-401893007",
       "deporte": "Hockey",
       "liga": "National Hockey League",
       "liga_id": "nhl",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
       "local": {
-        "nombre": "Boston Bruins",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-        "marcador": "2"
+        "nombre": "St. Louis Blues",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+        "marcador": "0"
       },
       "visitante": {
-        "nombre": "New York Islanders",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-        "marcador": "1"
+        "nombre": "New York Rangers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+        "marcador": "0"
       },
-      "hora_utc": "2026-12-27T00:00Z",
-      "hora_local": "2026-12-26 19:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "17:03 - 2nd",
+      "hora_utc": "2026-12-27T22:00Z",
+      "hora_local": "2026-12-27 17:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "MSG2",
+        "Blues App",
+        "BN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893006",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Columbus Blue Jackets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Edmonton Oilers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-27T23:00Z",
+      "hora_local": "2026-12-27 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "CBJNHL"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893008",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Montreal Canadiens",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Dallas Stars",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-28T00:00Z",
+      "hora_local": "2026-12-27 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "Prime Video (Local)"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893009",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "New Jersey Devils",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Boston Bruins",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-28T00:00Z",
+      "hora_local": "2026-12-27 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "ESPN+",
         "MSGSN",
@@ -63,259 +149,60 @@
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nhl-401892996",
+      "id": "espn-nhl-401893010",
       "deporte": "Hockey",
       "liga": "National Hockey League",
       "liga_id": "nhl",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
       "local": {
-        "nombre": "Buffalo Sabres",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "New Jersey Devils",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-27T00:00Z",
-      "hora_local": "2026-12-26 19:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "10:48 - 2nd",
-      "transmision": [
-        "ESPN+",
-        "MSG",
-        "MSGB"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nhl-401892997",
-      "deporte": "Hockey",
-      "liga": "National Hockey League",
-      "liga_id": "nhl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-      "local": {
-        "nombre": "Montreal Canadiens",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Toronto Maple Leafs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-27T00:00Z",
-      "hora_local": "2026-12-26 19:00",
-      "estado": "End of Period",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_END_PERIOD",
-      "detalle": "End of 1st",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nhl-401892999",
-      "deporte": "Hockey",
-      "liga": "National Hockey League",
-      "liga_id": "nhl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-      "local": {
-        "nombre": "Carolina Hurricanes",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Pittsburgh Penguins",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-27T00:00Z",
-      "hora_local": "2026-12-26 19:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "12:30 - 2nd",
-      "transmision": [
-        "ESPN+",
-        "CARNHL",
-        "WRAL-TV"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nhl-401893000",
-      "deporte": "Hockey",
-      "liga": "National Hockey League",
-      "liga_id": "nhl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-      "local": {
-        "nombre": "Nashville Predators",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+        "nombre": "New York Islanders",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
         "marcador": "0"
       },
       "visitante": {
-        "nombre": "Detroit Red Wings",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+        "nombre": "Ottawa Senators",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-27T00:00Z",
-      "hora_local": "2026-12-26 19:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "12:31 - 2nd",
-      "transmision": [
-        "ESPN+",
-        "Scripps Sports",
-        "DSN"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nhl-401893001",
-      "deporte": "Hockey",
-      "liga": "National Hockey League",
-      "liga_id": "nhl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-      "local": {
-        "nombre": "Minnesota Wild",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Winnipeg Jets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-27T00:00Z",
-      "hora_local": "2026-12-26 19:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "20:00 - 2nd",
-      "transmision": [
-        "ESPN+",
-        "MINNHL"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nhl-401892998",
-      "deporte": "Hockey",
-      "liga": "National Hockey League",
-      "liga_id": "nhl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-      "local": {
-        "nombre": "Washington Capitals",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Columbus Blue Jackets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-27T01:00Z",
-      "hora_local": "2026-12-26 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "17:21 - 1st",
-      "transmision": [
-        "ESPN+",
-        "CBJNHL",
-        "MNMT"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nhl-401893002",
-      "deporte": "Hockey",
-      "liga": "National Hockey League",
-      "liga_id": "nhl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-      "local": {
-        "nombre": "Calgary Flames",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Vancouver Canucks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-27T03:00Z",
-      "hora_local": "2026-12-26 22:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nhl-401893003",
-      "deporte": "Hockey",
-      "liga": "National Hockey League",
-      "liga_id": "nhl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-      "local": {
-        "nombre": "Los Angeles Kings",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Utah Mammoth",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-27T03:00Z",
-      "hora_local": "2026-12-26 22:00",
+      "hora_utc": "2026-12-28T00:00Z",
+      "hora_local": "2026-12-27 19:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
         "ESPN+",
-        "Utah 16",
-        "Mammoth+",
-        "ABTV"
+        "MSG2"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nhl-401893004",
+      "id": "espn-nhl-401893011",
       "deporte": "Hockey",
       "liga": "National Hockey League",
       "liga_id": "nhl",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
       "local": {
-        "nombre": "San Jose Sharks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+        "nombre": "Anaheim Ducks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
         "marcador": "0"
       },
       "visitante": {
-        "nombre": "Vegas Golden Knights",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+        "nombre": "Colorado Avalanche",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-27T03:00Z",
-      "hora_local": "2026-12-26 22:00",
+      "hora_utc": "2026-12-28T01:00Z",
+      "hora_local": "2026-12-27 20:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
         "ESPN+",
-        "NBC Sports BA",
-        "Scripps Sports"
+        "KTTV",
+        "Prime Video (Local)",
+        "Altitude 2 Sports"
       ],
       "fuente": "ESPN"
     }
