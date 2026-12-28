@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-27",
-  "actualizado": "2026-12-27 15:24",
+  "actualizado": "2026-12-27 19:39",
   "deporte": "Béisbol",
   "total": 29,
   "eventos": [
@@ -94,21 +94,21 @@
       "local": {
         "nombre": "Caribes de Anzoategui",
         "logo": "",
-        "marcador": "0",
+        "marcador": "4",
         "id_equipo": 694
       },
       "visitante": {
         "nombre": "Bravos de Margarita",
         "logo": "",
-        "marcador": "0",
+        "marcador": "3",
         "id_equipo": 697
       },
       "hora_utc": "2026-12-27T20:00:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 2nd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -121,21 +121,21 @@
       "local": {
         "nombre": "Caribes de Anzoategui",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 694
       },
       "visitante": {
         "nombre": "Bravos de Margarita",
         "logo": "",
-        "marcador": "",
+        "marcador": "3",
         "id_equipo": 697
       },
       "hora_utc": "2026-12-27T20:05:00Z",
       "hora_local": "2026-12-27 15:05",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 7th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -148,21 +148,21 @@
       "local": {
         "nombre": "Criollos de Caguas",
         "logo": "",
-        "marcador": "0",
+        "marcador": "3",
         "id_equipo": 686
       },
       "visitante": {
         "nombre": "Gigantes de Carolina",
         "logo": "",
-        "marcador": "0",
+        "marcador": "1",
         "id_equipo": 687
       },
       "hora_utc": "2026-12-27T20:21:00Z",
       "hora_local": "2026-12-27 15:21",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -175,21 +175,21 @@
       "local": {
         "nombre": "Indios de Mayaguez",
         "logo": "",
-        "marcador": "0",
+        "marcador": "2",
         "id_equipo": 688
       },
       "visitante": {
         "nombre": "Leones de Ponce",
         "logo": "",
-        "marcador": "0",
+        "marcador": "2",
         "id_equipo": 689
       },
       "hora_utc": "2026-12-27T20:21:00Z",
       "hora_local": "2026-12-27 15:21",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Delayed",
+      "estado_norm": "in",
+      "estado_codigo": "IR",
+      "detalle": "Bottom 4th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -202,21 +202,21 @@
       "local": {
         "nombre": "Senadores de San Juan",
         "logo": "",
-        "marcador": "0",
+        "marcador": "5",
         "id_equipo": 4087
       },
       "visitante": {
         "nombre": "Cangrejeros de Santurce",
         "logo": "",
-        "marcador": "0",
+        "marcador": "4",
         "id_equipo": 685
       },
       "hora_utc": "2026-12-27T20:21:00Z",
       "hora_local": "2026-12-27 15:21",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -229,21 +229,21 @@
       "local": {
         "nombre": "Estrellas Orientales",
         "logo": "",
-        "marcador": "0",
+        "marcador": "5",
         "id_equipo": 669
       },
       "visitante": {
         "nombre": "Aguilas Cibaenas",
         "logo": "",
-        "marcador": "0",
+        "marcador": "1",
         "id_equipo": 667
       },
       "hora_utc": "2026-12-27T21:00:00Z",
       "hora_local": "2026-12-27 16:00",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -256,21 +256,21 @@
       "local": {
         "nombre": "Tigres del Licey",
         "logo": "",
-        "marcador": "0",
+        "marcador": "3",
         "id_equipo": 672
       },
       "visitante": {
         "nombre": "Leones del Escogido",
         "logo": "",
-        "marcador": "0",
+        "marcador": "7",
         "id_equipo": 671
       },
       "hora_utc": "2026-12-27T21:00:00Z",
       "hora_local": "2026-12-27 16:00",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 10th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -283,21 +283,21 @@
       "local": {
         "nombre": "Aguilas del Zulia",
         "logo": "",
-        "marcador": "0",
+        "marcador": "5",
         "id_equipo": 692
       },
       "visitante": {
         "nombre": "Leones del Caracas",
         "logo": "",
-        "marcador": "0",
+        "marcador": "2",
         "id_equipo": 695
       },
       "hora_utc": "2026-12-27T21:30:00Z",
       "hora_local": "2026-12-27 16:30",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 8th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -310,21 +310,21 @@
       "local": {
         "nombre": "Cardenales de Lara",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 693
       },
       "visitante": {
         "nombre": "Tiburones de La Guaira",
         "logo": "",
-        "marcador": "",
+        "marcador": "6",
         "id_equipo": 698
       },
       "hora_utc": "2026-12-27T21:30:00Z",
       "hora_local": "2026-12-27 16:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 9th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -337,21 +337,21 @@
       "local": {
         "nombre": "Navegantes del Magallanes",
         "logo": "",
-        "marcador": "0",
+        "marcador": "1",
         "id_equipo": 696
       },
       "visitante": {
         "nombre": "Tigres de Aragua",
         "logo": "",
-        "marcador": "0",
+        "marcador": "15",
         "id_equipo": 699
       },
       "hora_utc": "2026-12-27T21:30:00Z",
       "hora_local": "2026-12-27 16:30",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 9th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -364,21 +364,21 @@
       "local": {
         "nombre": "Aguilas de Mexicali",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 673
       },
       "visitante": {
         "nombre": "Yaquis de Obregon",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 680
       },
       "hora_utc": "2026-12-27T23:00:00Z",
       "hora_local": "2026-12-27 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Middle 6th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -391,21 +391,21 @@
       "local": {
         "nombre": "Mayos de Navojoa",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 676
       },
       "visitante": {
         "nombre": "Naranjeros de Hermosillo",
         "logo": "",
-        "marcador": "",
+        "marcador": "6",
         "id_equipo": 677
       },
       "hora_utc": "2026-12-28T00:00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 2nd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -418,21 +418,21 @@
       "local": {
         "nombre": "Caneros de los Mochis",
         "logo": "",
-        "marcador": "",
+        "marcador": "3",
         "id_equipo": 675
       },
       "visitante": {
         "nombre": "Tomateros de Culiacan",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 678
       },
       "hora_utc": "2026-12-28T00:00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Middle 3rd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -445,21 +445,21 @@
       "local": {
         "nombre": "Venados de Mazatlan",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 679
       },
       "visitante": {
         "nombre": "Algodoneros de Guasave",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 5482
       },
       "hora_utc": "2026-12-28T00:00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 3rd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -472,21 +472,21 @@
       "local": {
         "nombre": "Jaguares de Nayarit",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 6483
       },
       "visitante": {
         "nombre": "Charros de Jalisco",
         "logo": "",
-        "marcador": "",
+        "marcador": "4",
         "id_equipo": 674
       },
       "hora_utc": "2026-12-28T00:00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 2nd",
       "transmision": [],
       "fuente": "MLB"
     },

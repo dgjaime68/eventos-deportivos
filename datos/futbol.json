@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-27",
-  "actualizado": "2026-12-27 15:24",
+  "actualizado": "2026-12-27 19:39",
   "deporte": "Fútbol",
   "total": 52,
   "eventos": [
@@ -94,19 +94,19 @@
       "local": {
         "nombre": "Crystal Palace",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-27T19:00Z",
       "hora_local": "2026-12-27 14:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "68'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "NBC",
         "Tele"
@@ -396,7 +396,9 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "Peacock"
+      ],
       "fuente": "ESPN"
     },
     {
@@ -421,7 +423,9 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "Peacock"
+      ],
       "fuente": "ESPN"
     },
     {
@@ -446,7 +450,9 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "Peacock"
+      ],
       "fuente": "ESPN"
     },
     {
@@ -471,7 +477,10 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "USA Net",
+        "Universo"
+      ],
       "fuente": "ESPN"
     },
     {
@@ -496,7 +505,9 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "Peacock"
+      ],
       "fuente": "ESPN"
     },
     {

@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-27",
-  "actualizado": "2026-12-27 15:24",
+  "actualizado": "2026-12-27 19:39",
   "zona_horaria": "America/Guayaquil",
   "total": 115,
   "eventos": [
@@ -180,14 +180,14 @@
       "visitante": {
         "nombre": "Tampa Bay Buccaneers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-        "marcador": "23"
+        "marcador": "26"
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "13:48 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "CBS"
       ],
@@ -202,19 +202,19 @@
       "local": {
         "nombre": "Miami Dolphins",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-        "marcador": "10"
+        "marcador": "20"
       },
       "visitante": {
         "nombre": "Los Angeles Chargers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-        "marcador": "19"
+        "marcador": "22"
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "12:47 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -229,7 +229,7 @@
       "local": {
         "nombre": "New Orleans Saints",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-        "marcador": "31"
+        "marcador": "41"
       },
       "visitante": {
         "nombre": "Arizona Cardinals",
@@ -238,10 +238,10 @@
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "15:00 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -256,7 +256,7 @@
       "local": {
         "nombre": "New York Jets",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-        "marcador": "31"
+        "marcador": "34"
       },
       "visitante": {
         "nombre": "New England Patriots",
@@ -265,10 +265,10 @@
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "15:00 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "CBS"
       ],
@@ -283,19 +283,19 @@
       "local": {
         "nombre": "Pittsburgh Steelers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-        "marcador": "0"
+        "marcador": "6"
       },
       "visitante": {
         "nombre": "Carolina Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-        "marcador": "10"
+        "marcador": "16"
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "0:10 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -310,19 +310,19 @@
       "local": {
         "nombre": "Baltimore Ravens",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-        "marcador": "20"
+        "marcador": "23"
       },
       "visitante": {
         "nombre": "Cleveland Browns",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-        "marcador": "6"
+        "marcador": "20"
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "11:53 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final/OT",
       "transmision": [
         "CBS"
       ],
@@ -337,19 +337,19 @@
       "local": {
         "nombre": "Duquesne Dukes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
-        "marcador": "64"
+        "marcador": "100"
       },
       "visitante": {
         "nombre": "Cleary University Cougars",
         "logo": "https://a.espncdn.com/guid/ad886e65-a9d3-39df-8582-59e796abdf30/logos/default.png",
-        "marcador": "62"
+        "marcador": "77"
       },
       "hora_utc": "2026-12-27T19:00Z",
       "hora_local": "2026-12-27 14:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "12:32 - 2nd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -364,19 +364,19 @@
       "local": {
         "nombre": "Crystal Palace",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-27T19:00Z",
       "hora_local": "2026-12-27 14:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "68'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "NBC",
         "Tele"
@@ -392,21 +392,21 @@
       "local": {
         "nombre": "Caribes de Anzoategui",
         "logo": "",
-        "marcador": "0",
+        "marcador": "4",
         "id_equipo": 694
       },
       "visitante": {
         "nombre": "Bravos de Margarita",
         "logo": "",
-        "marcador": "0",
+        "marcador": "3",
         "id_equipo": 697
       },
       "hora_utc": "2026-12-27T20:00:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 2nd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -419,19 +419,19 @@
       "local": {
         "nombre": "Saint Louis Billikens",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
-        "marcador": "16"
+        "marcador": "104"
       },
       "visitante": {
         "nombre": "Missouri Baptist Spartans",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2880.png",
-        "marcador": "13"
+        "marcador": "62"
       },
       "hora_utc": "2026-12-27T20:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "10:42 - 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -446,19 +446,19 @@
       "local": {
         "nombre": "LSU Tigers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-        "marcador": "26"
+        "marcador": "125"
       },
       "visitante": {
         "nombre": "Alcorn State Lady Braves",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
-        "marcador": "11"
+        "marcador": "37"
       },
       "hora_utc": "2026-12-27T20:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "1:23 - 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "SECN+"
       ],
@@ -473,19 +473,19 @@
       "local": {
         "nombre": "Ole Miss Rebels",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-        "marcador": "21"
+        "marcador": "94"
       },
       "visitante": {
         "nombre": "Mississippi Valley State Devilettes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
-        "marcador": "14"
+        "marcador": "51"
       },
       "hora_utc": "2026-12-27T20:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "End of Period",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_END_PERIOD",
-      "detalle": "End of 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "SECN+"
       ],
@@ -500,19 +500,19 @@
       "local": {
         "nombre": "Chicago Blackhawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "visitante": {
         "nombre": "Philadelphia Flyers",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-27T20:00Z",
       "hora_local": "2026-12-27 15:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "10:42 - 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+",
         "NBC Sports Phil",
@@ -529,21 +529,21 @@
       "local": {
         "nombre": "Caribes de Anzoategui",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 694
       },
       "visitante": {
         "nombre": "Bravos de Margarita",
         "logo": "",
-        "marcador": "",
+        "marcador": "3",
         "id_equipo": 697
       },
       "hora_utc": "2026-12-27T20:05:00Z",
       "hora_local": "2026-12-27 15:05",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 7th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -556,21 +556,21 @@
       "local": {
         "nombre": "Criollos de Caguas",
         "logo": "",
-        "marcador": "0",
+        "marcador": "3",
         "id_equipo": 686
       },
       "visitante": {
         "nombre": "Gigantes de Carolina",
         "logo": "",
-        "marcador": "0",
+        "marcador": "1",
         "id_equipo": 687
       },
       "hora_utc": "2026-12-27T20:21:00Z",
       "hora_local": "2026-12-27 15:21",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Top 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -583,21 +583,21 @@
       "local": {
         "nombre": "Indios de Mayaguez",
         "logo": "",
-        "marcador": "0",
+        "marcador": "2",
         "id_equipo": 688
       },
       "visitante": {
         "nombre": "Leones de Ponce",
         "logo": "",
-        "marcador": "0",
+        "marcador": "2",
         "id_equipo": 689
       },
       "hora_utc": "2026-12-27T20:21:00Z",
       "hora_local": "2026-12-27 15:21",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Delayed",
+      "estado_norm": "in",
+      "estado_codigo": "IR",
+      "detalle": "Bottom 4th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -610,21 +610,21 @@
       "local": {
         "nombre": "Senadores de San Juan",
         "logo": "",
-        "marcador": "0",
+        "marcador": "5",
         "id_equipo": 4087
       },
       "visitante": {
         "nombre": "Cangrejeros de Santurce",
         "logo": "",
-        "marcador": "0",
+        "marcador": "4",
         "id_equipo": 685
       },
       "hora_utc": "2026-12-27T20:21:00Z",
       "hora_local": "2026-12-27 15:21",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -637,19 +637,19 @@
       "local": {
         "nombre": "Houston Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "marcador": "0"
+        "marcador": "102"
       },
       "visitante": {
         "nombre": "Oklahoma City Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "marcador": "0"
+        "marcador": "119"
       },
       "hora_utc": "2026-12-27T20:30Z",
       "hora_local": "2026-12-27 15:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "NBA League Pass",
         "KSBI",
@@ -666,19 +666,19 @@
       "local": {
         "nombre": "Sam Houston Bearkats",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
-        "marcador": "0"
+        "marcador": "94"
       },
       "visitante": {
         "nombre": "Our Lady of the Lake Saints",
         "logo": "",
-        "marcador": "0"
+        "marcador": "70"
       },
       "hora_utc": "2026-12-27T20:30Z",
       "hora_local": "2026-12-27 15:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -691,21 +691,21 @@
       "local": {
         "nombre": "Estrellas Orientales",
         "logo": "",
-        "marcador": "0",
+        "marcador": "5",
         "id_equipo": 669
       },
       "visitante": {
         "nombre": "Aguilas Cibaenas",
         "logo": "",
-        "marcador": "0",
+        "marcador": "1",
         "id_equipo": 667
       },
       "hora_utc": "2026-12-27T21:00:00Z",
       "hora_local": "2026-12-27 16:00",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -718,21 +718,21 @@
       "local": {
         "nombre": "Tigres del Licey",
         "logo": "",
-        "marcador": "0",
+        "marcador": "3",
         "id_equipo": 672
       },
       "visitante": {
         "nombre": "Leones del Escogido",
         "logo": "",
-        "marcador": "0",
+        "marcador": "7",
         "id_equipo": 671
       },
       "hora_utc": "2026-12-27T21:00:00Z",
       "hora_local": "2026-12-27 16:00",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 10th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -745,19 +745,19 @@
       "local": {
         "nombre": "George Mason Patriots",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
-        "marcador": "0"
+        "marcador": "93"
       },
       "visitante": {
         "nombre": "McDaniel Green Terror",
         "logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png",
-        "marcador": "0"
+        "marcador": "33"
       },
       "hora_utc": "2026-12-27T21:00Z",
       "hora_local": "2026-12-27 16:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -772,19 +772,19 @@
       "local": {
         "nombre": "Las Vegas Raiders",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-        "marcador": "0"
+        "marcador": "16"
       },
       "visitante": {
         "nombre": "Tennessee Titans",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
-        "marcador": "0"
+        "marcador": "10"
       },
       "hora_utc": "2026-12-27T21:05Z",
       "hora_local": "2026-12-27 16:05",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -799,19 +799,19 @@
       "local": {
         "nombre": "Kansas City Chiefs",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-        "marcador": "0"
+        "marcador": "20"
       },
       "visitante": {
         "nombre": "San Francisco 49ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-        "marcador": "0"
+        "marcador": "9"
       },
       "hora_utc": "2026-12-27T21:25Z",
       "hora_local": "2026-12-27 16:25",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "CBS"
       ],
@@ -826,21 +826,21 @@
       "local": {
         "nombre": "Aguilas del Zulia",
         "logo": "",
-        "marcador": "0",
+        "marcador": "5",
         "id_equipo": 692
       },
       "visitante": {
         "nombre": "Leones del Caracas",
         "logo": "",
-        "marcador": "0",
+        "marcador": "2",
         "id_equipo": 695
       },
       "hora_utc": "2026-12-27T21:30:00Z",
       "hora_local": "2026-12-27 16:30",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 8th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -853,21 +853,21 @@
       "local": {
         "nombre": "Cardenales de Lara",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 693
       },
       "visitante": {
         "nombre": "Tiburones de La Guaira",
         "logo": "",
-        "marcador": "",
+        "marcador": "6",
         "id_equipo": 698
       },
       "hora_utc": "2026-12-27T21:30:00Z",
       "hora_local": "2026-12-27 16:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 9th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -880,21 +880,21 @@
       "local": {
         "nombre": "Navegantes del Magallanes",
         "logo": "",
-        "marcador": "0",
+        "marcador": "1",
         "id_equipo": 696
       },
       "visitante": {
         "nombre": "Tigres de Aragua",
         "logo": "",
-        "marcador": "0",
+        "marcador": "15",
         "id_equipo": 699
       },
       "hora_utc": "2026-12-27T21:30:00Z",
       "hora_local": "2026-12-27 16:30",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 9th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -907,19 +907,19 @@
       "local": {
         "nombre": "St. Louis Blues",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "New York Rangers",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-27T22:00Z",
       "hora_local": "2026-12-27 17:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "1:23 - 3rd",
       "transmision": [
         "ESPN+",
         "MSG2",
@@ -937,21 +937,21 @@
       "local": {
         "nombre": "Aguilas de Mexicali",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 673
       },
       "visitante": {
         "nombre": "Yaquis de Obregon",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 680
       },
       "hora_utc": "2026-12-27T23:00:00Z",
       "hora_local": "2026-12-27 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Middle 6th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -964,19 +964,19 @@
       "local": {
         "nombre": "Cleveland Cavaliers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "marcador": "0"
+        "marcador": "79"
       },
       "visitante": {
         "nombre": "Washington Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "marcador": "0"
+        "marcador": "63"
       },
       "hora_utc": "2026-12-27T23:00Z",
       "hora_local": "2026-12-27 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:33 - 3rd",
       "transmision": [
         "NBA League Pass",
         "MNMT",
@@ -993,19 +993,19 @@
       "local": {
         "nombre": "Miami Heat",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "marcador": "0"
+        "marcador": "82"
       },
       "visitante": {
         "nombre": "Charlotte Hornets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-        "marcador": "0"
+        "marcador": "85"
       },
       "hora_utc": "2026-12-27T23:00Z",
       "hora_local": "2026-12-27 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:28 - 3rd",
       "transmision": [
         "NBA League Pass"
       ],
@@ -1020,19 +1020,19 @@
       "local": {
         "nombre": "New York Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "marcador": "0"
+        "marcador": "66"
       },
       "visitante": {
         "nombre": "Brooklyn Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "marcador": "0"
+        "marcador": "67"
       },
       "hora_utc": "2026-12-27T23:00Z",
       "hora_local": "2026-12-27 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "8:00 - 3rd",
       "transmision": [
         "NBA League Pass",
         "DAZN (YES)"
@@ -1048,19 +1048,19 @@
       "local": {
         "nombre": "Orlando Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "marcador": "0"
+        "marcador": "74"
       },
       "visitante": {
         "nombre": "Milwaukee Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-        "marcador": "0"
+        "marcador": "55"
       },
       "hora_utc": "2026-12-27T23:00Z",
       "hora_local": "2026-12-27 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "5:47 - 3rd",
       "transmision": [
         "NBA League Pass",
         "MyMi",
@@ -1077,19 +1077,19 @@
       "local": {
         "nombre": "Sacramento Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "marcador": "0"
+        "marcador": "84"
       },
       "visitante": {
         "nombre": "Utah Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "marcador": "0"
+        "marcador": "88"
       },
       "hora_utc": "2026-12-27T23:00Z",
       "hora_local": "2026-12-27 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:47 - 3rd",
       "transmision": [
         "NBA League Pass",
         "KJZZ-TV",
@@ -1106,19 +1106,19 @@
       "local": {
         "nombre": "Columbus Blue Jackets",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Edmonton Oilers",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-27T23:00Z",
       "hora_local": "2026-12-27 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "End of Period",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_END_PERIOD",
+      "detalle": "End of 2nd",
       "transmision": [
         "ESPN+",
         "CBJNHL"
@@ -1134,21 +1134,21 @@
       "local": {
         "nombre": "Mayos de Navojoa",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 676
       },
       "visitante": {
         "nombre": "Naranjeros de Hermosillo",
         "logo": "",
-        "marcador": "",
+        "marcador": "6",
         "id_equipo": 677
       },
       "hora_utc": "2026-12-28T00:00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 2nd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -1161,21 +1161,21 @@
       "local": {
         "nombre": "Caneros de los Mochis",
         "logo": "",
-        "marcador": "",
+        "marcador": "3",
         "id_equipo": 675
       },
       "visitante": {
         "nombre": "Tomateros de Culiacan",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 678
       },
       "hora_utc": "2026-12-28T00:00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Middle 3rd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -1188,21 +1188,21 @@
       "local": {
         "nombre": "Venados de Mazatlan",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 679
       },
       "visitante": {
         "nombre": "Algodoneros de Guasave",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 5482
       },
       "hora_utc": "2026-12-28T00:00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 3rd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -1215,21 +1215,21 @@
       "local": {
         "nombre": "Jaguares de Nayarit",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 6483
       },
       "visitante": {
         "nombre": "Charros de Jalisco",
         "logo": "",
-        "marcador": "",
+        "marcador": "4",
         "id_equipo": 674
       },
       "hora_utc": "2026-12-28T00:00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 2nd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -1242,19 +1242,19 @@
       "local": {
         "nombre": "Detroit Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "marcador": "0"
+        "marcador": "34"
       },
       "visitante": {
         "nombre": "Portland Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "marcador": "0"
+        "marcador": "14"
       },
       "hora_utc": "2026-12-28T00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "End of Period",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_END_PERIOD",
+      "detalle": "End of 1st",
       "transmision": [
         "NBA League Pass",
         "BlazerVision"
@@ -1270,19 +1270,19 @@
       "local": {
         "nombre": "San Antonio Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "marcador": "0"
+        "marcador": "32"
       },
       "visitante": {
         "nombre": "Atlanta Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "marcador": "0"
+        "marcador": "25"
       },
       "hora_utc": "2026-12-28T00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "9:30 - 2nd",
       "transmision": [
         "NBA League Pass",
         "DAZN SAS"
@@ -1298,19 +1298,19 @@
       "local": {
         "nombre": "Montreal Canadiens",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Dallas Stars",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-28T00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:58 - 1st",
       "transmision": [
         "ESPN+",
         "Prime Video (Local)"
@@ -1326,19 +1326,19 @@
       "local": {
         "nombre": "New Jersey Devils",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Boston Bruins",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-28T00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:43 - 1st",
       "transmision": [
         "ESPN+",
         "MSGSN",
@@ -1360,14 +1360,14 @@
       "visitante": {
         "nombre": "Ottawa Senators",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-28T00:00Z",
       "hora_local": "2026-12-27 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:45 - 1st",
       "transmision": [
         "ESPN+",
         "MSG2"
@@ -2125,7 +2125,9 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "Peacock"
+      ],
       "fuente": "ESPN"
     },
     {
@@ -2150,7 +2152,9 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "Peacock"
+      ],
       "fuente": "ESPN"
     },
     {
@@ -2175,7 +2179,9 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "Peacock"
+      ],
       "fuente": "ESPN"
     },
     {
@@ -2200,7 +2206,10 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "USA Net",
+        "Universo"
+      ],
       "fuente": "ESPN"
     },
     {
@@ -2225,7 +2234,9 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "Peacock"
+      ],
       "fuente": "ESPN"
     },
     {

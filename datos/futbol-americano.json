@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-27",
-  "actualizado": "2026-12-27 15:24",
+  "actualizado": "2026-12-27 19:39",
   "deporte": "Fútbol americano",
   "total": 9,
   "eventos": [
@@ -18,14 +18,14 @@
       "visitante": {
         "nombre": "Tampa Bay Buccaneers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-        "marcador": "23"
+        "marcador": "26"
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "13:48 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "CBS"
       ],
@@ -40,19 +40,19 @@
       "local": {
         "nombre": "Miami Dolphins",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-        "marcador": "10"
+        "marcador": "20"
       },
       "visitante": {
         "nombre": "Los Angeles Chargers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-        "marcador": "19"
+        "marcador": "22"
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "12:47 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -67,7 +67,7 @@
       "local": {
         "nombre": "New Orleans Saints",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-        "marcador": "31"
+        "marcador": "41"
       },
       "visitante": {
         "nombre": "Arizona Cardinals",
@@ -76,10 +76,10 @@
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "15:00 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -94,7 +94,7 @@
       "local": {
         "nombre": "New York Jets",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-        "marcador": "31"
+        "marcador": "34"
       },
       "visitante": {
         "nombre": "New England Patriots",
@@ -103,10 +103,10 @@
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "15:00 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "CBS"
       ],
@@ -121,19 +121,19 @@
       "local": {
         "nombre": "Pittsburgh Steelers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-        "marcador": "0"
+        "marcador": "6"
       },
       "visitante": {
         "nombre": "Carolina Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-        "marcador": "10"
+        "marcador": "16"
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "0:10 - 3rd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -148,19 +148,19 @@
       "local": {
         "nombre": "Baltimore Ravens",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-        "marcador": "20"
+        "marcador": "23"
       },
       "visitante": {
         "nombre": "Cleveland Browns",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-        "marcador": "6"
+        "marcador": "20"
       },
       "hora_utc": "2026-12-27T18:00Z",
       "hora_local": "2026-12-27 13:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "11:53 - 4th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final/OT",
       "transmision": [
         "CBS"
       ],
@@ -175,19 +175,19 @@
       "local": {
         "nombre": "Las Vegas Raiders",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-        "marcador": "0"
+        "marcador": "16"
       },
       "visitante": {
         "nombre": "Tennessee Titans",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
-        "marcador": "0"
+        "marcador": "10"
       },
       "hora_utc": "2026-12-27T21:05Z",
       "hora_local": "2026-12-27 16:05",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Fox"
       ],
@@ -202,19 +202,19 @@
       "local": {
         "nombre": "Kansas City Chiefs",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-        "marcador": "0"
+        "marcador": "20"
       },
       "visitante": {
         "nombre": "San Francisco 49ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-        "marcador": "0"
+        "marcador": "9"
       },
       "hora_utc": "2026-12-27T21:25Z",
       "hora_local": "2026-12-27 16:25",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "CBS"
       ],
