@@ -1,8 +1,8 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "2026-12-28 02:47",
+  "actualizado": "2026-12-28 13:39",
   "deporte": "Béisbol",
-  "total": 23,
+  "total": 24,
   "eventos": [
     {
       "id": "mlb-851246",
@@ -294,6 +294,33 @@
       },
       "hora_utc": "2026-12-29T02:30:00Z",
       "hora_local": "2026-12-28 21:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-876322",
+      "deporte": "Béisbol",
+      "liga": "Liga Venezuela Beisbol Profesional",
+      "liga_id": "mlb-135",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Tiburones de La Guaira",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 698
+      },
+      "visitante": {
+        "nombre": "Navegantes del Magallanes",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 696
+      },
+      "hora_utc": "2026-12-29T23:00:00Z",
+      "hora_local": "2026-12-29 18:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "S",

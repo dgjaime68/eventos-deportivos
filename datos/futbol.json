@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "actualizado": "2026-12-28 02:47",
+  "actualizado": "2026-12-28 13:39",
   "deporte": "Fútbol",
   "total": 66,
   "eventos": [
@@ -22,10 +22,10 @@
       },
       "hora_utc": "2026-12-28T18:00Z",
       "hora_local": "2026-12-28 13:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "First Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_FIRST_HALF",
+      "detalle": "40'",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -1063,7 +1063,6 @@
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
-        "ESPN Deportes",
         "ESPN+"
       ],
       "fuente": "ESPN"
@@ -1118,6 +1117,7 @@
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "fuente": "ESPN"
