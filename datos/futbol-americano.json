@@ -1,249 +1,88 @@
 {
-  "fecha": "2026-12-27",
-  "actualizado": "2026-12-27 19:39",
+  "fecha": "2026-12-28",
+  "actualizado": "2026-12-28 02:47",
   "deporte": "Fútbol americano",
-  "total": 9,
+  "total": 3,
   "eventos": [
     {
-      "id": "espn-nfl-401873146",
+      "id": "espn-college-football-401874423",
       "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+      "liga": "NCAA - Football",
+      "liga_id": "college-football",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png",
       "local": {
-        "nombre": "Atlanta Falcons",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
-        "marcador": "9"
-      },
-      "visitante": {
-        "nombre": "Tampa Bay Buccaneers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-        "marcador": "26"
-      },
-      "hora_utc": "2026-12-27T18:00Z",
-      "hora_local": "2026-12-27 13:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "CBS"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nfl-401873150",
-      "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-      "local": {
-        "nombre": "Miami Dolphins",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-        "marcador": "20"
-      },
-      "visitante": {
-        "nombre": "Los Angeles Chargers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-        "marcador": "22"
-      },
-      "hora_utc": "2026-12-27T18:00Z",
-      "hora_local": "2026-12-27 13:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "Fox"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nfl-401873148",
-      "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-      "local": {
-        "nombre": "New Orleans Saints",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-        "marcador": "41"
-      },
-      "visitante": {
-        "nombre": "Arizona Cardinals",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-        "marcador": "16"
-      },
-      "hora_utc": "2026-12-27T18:00Z",
-      "hora_local": "2026-12-27 13:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "Fox"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nfl-401873151",
-      "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-      "local": {
-        "nombre": "New York Jets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-        "marcador": "34"
-      },
-      "visitante": {
-        "nombre": "New England Patriots",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-27T18:00Z",
-      "hora_local": "2026-12-27 13:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "CBS"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nfl-401873144",
-      "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-      "local": {
-        "nombre": "Pittsburgh Steelers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-        "marcador": "6"
-      },
-      "visitante": {
-        "nombre": "Carolina Panthers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-        "marcador": "16"
-      },
-      "hora_utc": "2026-12-27T18:00Z",
-      "hora_local": "2026-12-27 13:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "Fox"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nfl-401873149",
-      "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-      "local": {
-        "nombre": "Baltimore Ravens",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-        "marcador": "23"
-      },
-      "visitante": {
-        "nombre": "Cleveland Browns",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-        "marcador": "20"
-      },
-      "hora_utc": "2026-12-27T18:00Z",
-      "hora_local": "2026-12-27 13:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final/OT",
-      "transmision": [
-        "CBS"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nfl-401873152",
-      "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-      "local": {
-        "nombre": "Las Vegas Raiders",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-        "marcador": "16"
-      },
-      "visitante": {
-        "nombre": "Tennessee Titans",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
-        "marcador": "10"
-      },
-      "hora_utc": "2026-12-27T21:05Z",
-      "hora_local": "2026-12-27 16:05",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "Fox"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nfl-401873153",
-      "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-      "local": {
-        "nombre": "Kansas City Chiefs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-        "marcador": "20"
-      },
-      "visitante": {
-        "nombre": "San Francisco 49ers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-        "marcador": "9"
-      },
-      "hora_utc": "2026-12-27T21:25Z",
-      "hora_local": "2026-12-27 16:25",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "CBS"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nfl-401873154",
-      "deporte": "Fútbol americano",
-      "liga": "National Football League",
-      "liga_id": "nfl",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-      "local": {
-        "nombre": "Dallas Cowboys",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+        "nombre": "Virginia Tech Hokies",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
         "marcador": "0"
       },
       "visitante": {
-        "nombre": "Jacksonville Jaguars",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+        "nombre": "Army Black Knights",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-28T01:20Z",
-      "hora_local": "2026-12-27 20:20",
+      "hora_utc": "2026-12-28T19:00Z",
+      "hora_local": "2026-12-28 14:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
-        "NBC"
+        "ESPN"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-college-football-401915453",
+      "deporte": "Fútbol americano",
+      "liga": "NCAA - Football",
+      "liga_id": "college-football",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png",
+      "local": {
+        "nombre": "Arizona Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Duke Blue Devils",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-28T22:00Z",
+      "hora_local": "2026-12-28 17:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "CW"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nfl-401873155",
+      "deporte": "Fútbol americano",
+      "liga": "National Football League",
+      "liga_id": "nfl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+      "local": {
+        "nombre": "Detroit Lions",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "New York Giants",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T01:15Z",
+      "hora_local": "2026-12-28 20:15",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN",
+        "ABC"
       ],
       "fuente": "ESPN"
     }
