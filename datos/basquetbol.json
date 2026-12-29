@@ -1,1891 +1,81 @@
 {
-  "fecha": "2026-12-28",
-  "actualizado": "2026-12-28 21:12",
+  "fecha": "2026-12-29",
+  "actualizado": "2026-12-29 05:29",
   "deporte": "Basquetbol",
-  "total": 72,
+  "total": 128,
   "eventos": [
     {
-      "id": "espn-mens-college-basketball-401926823",
+      "id": "espn-mens-college-basketball-401918095",
       "deporte": "Basquetbol",
       "liga": "NCAA Men's Basketball",
       "liga_id": "mens-college-basketball",
       "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Drexel Dragons",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png",
-        "marcador": "121"
-      },
-      "visitante": {
-        "nombre": "Cairn Highlanders",
-        "logo": "",
-        "marcador": "48"
-      },
-      "hora_utc": "2026-12-28T17:00Z",
-      "hora_local": "2026-12-28 12:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "FloSports"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401919767",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Fairleigh Dickinson Knights",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
-        "marcador": "89"
-      },
-      "visitante": {
-        "nombre": "Manhattanville Valiants",
-        "logo": "",
-        "marcador": "46"
-      },
-      "hora_utc": "2026-12-28T17:00Z",
-      "hora_local": "2026-12-28 12:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "NEC Front Row"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401918429",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "West Georgia Wolves",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
-        "marcador": "81"
-      },
-      "visitante": {
-        "nombre": "Auburn Montgomery Senators",
-        "logo": "",
-        "marcador": "51"
-      },
-      "hora_utc": "2026-12-28T17:00Z",
-      "hora_local": "2026-12-28 12:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401923267",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Florida Atlantic Owls",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
-        "marcador": "109"
-      },
-      "visitante": {
-        "nombre": "St. Thomas (FL) Bobcats",
-        "logo": "",
-        "marcador": "61"
-      },
-      "hora_utc": "2026-12-28T18:00Z",
-      "hora_local": "2026-12-28 13:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401928284",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Bowling Green Falcons",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png",
-        "marcador": "59"
-      },
-      "visitante": {
-        "nombre": "Fresno State Bulldogs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
-        "marcador": "64"
-      },
-      "hora_utc": "2026-12-28T18:00Z",
-      "hora_local": "2026-12-28 13:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401927356",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "North Carolina Central Eagles",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png",
-        "marcador": "98"
-      },
-      "visitante": {
-        "nombre": "Truett McConnell Bears",
-        "logo": "",
-        "marcador": "65"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401922216",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Florida Gulf Coast Eagles",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png",
-        "marcador": "78"
-      },
-      "visitante": {
-        "nombre": "Florida Tech Panthers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/53.png",
-        "marcador": "55"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401920884",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Jacksonville Dolphins",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png",
-        "marcador": "102"
-      },
-      "visitante": {
-        "nombre": "Fort Lauderdale Eagles",
-        "logo": "https://a.espncdn.com/guid/8e032aec-b45a-32c8-a385-d20192d535b2/logos/default.png",
-        "marcador": "60"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401911269",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "St. Bonaventure Bonnies",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/179.png",
-        "marcador": "88"
-      },
-      "visitante": {
-        "nombre": "Roberts Wesleyan Redhawks",
-        "logo": "",
-        "marcador": "41"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401922289",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "South Carolina Upstate Spartans",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Virginia Lynchburg Dragons",
-        "logo": "https://a.espncdn.com/guid/8f1a710b-059e-e163-011f-4accd52cd3dc/logos/default.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Postponed",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_POSTPONED",
-      "detalle": "Postponed",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401916023",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Virginia Tech Hokies",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
-        "marcador": "88"
-      },
-      "visitante": {
-        "nombre": "Charleston Cougars",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/232.png",
-        "marcador": "52"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ACCNX"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401929348",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Old Dominion Monarchs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
-        "marcador": "69"
-      },
-      "visitante": {
-        "nombre": "Morgan State Lady Bears",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2415.png",
-        "marcador": "53"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401929306",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "IU Indianapolis Jaguars",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/85.png",
-        "marcador": "69"
-      },
-      "visitante": {
-        "nombre": "Grace (IN) Lancers",
-        "logo": "",
-        "marcador": "26"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401918735",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "St. Thomas Tommies",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
-        "marcador": "98"
-      },
-      "visitante": {
-        "nombre": "Wisconsin Superior Yellowjackets",
-        "logo": "",
-        "marcador": "33"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "Summit League Network",
-        "Midco Sports Plus"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401918550",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Abilene Christian Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
-        "marcador": "115"
-      },
-      "visitante": {
-        "nombre": "Nelson (TX) Lions",
-        "logo": "",
-        "marcador": "47"
-      },
-      "hora_utc": "2026-12-28T19:00Z",
-      "hora_local": "2026-12-28 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401913796",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Drexel Dragons",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png",
-        "marcador": "69"
-      },
-      "visitante": {
-        "nombre": "NJIT Highlanders",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png",
-        "marcador": "47"
-      },
-      "hora_utc": "2026-12-28T19:30Z",
-      "hora_local": "2026-12-28 14:30",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "FloSports"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401928393",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Grambling Tigers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-        "marcador": "77"
-      },
-      "visitante": {
-        "nombre": "College of Biblical Studies Ambassadors",
-        "logo": "",
-        "marcador": "70"
-      },
-      "hora_utc": "2026-12-28T20:00Z",
-      "hora_local": "2026-12-28 15:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401928363",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Southern Jaguars",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
-        "marcador": "89"
-      },
-      "visitante": {
-        "nombre": "Southern New Orleans Knights",
-        "logo": "",
-        "marcador": "67"
-      },
-      "hora_utc": "2026-12-28T20:00Z",
-      "hora_local": "2026-12-28 15:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "SWAC TV"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401925716",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Winthrop Eagles",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
-        "marcador": "104"
-      },
-      "visitante": {
-        "nombre": "Morris Hornets",
-        "logo": "",
-        "marcador": "84"
-      },
-      "hora_utc": "2026-12-28T20:00Z",
-      "hora_local": "2026-12-28 15:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401929061",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Kentucky Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-        "marcador": "81"
-      },
-      "visitante": {
-        "nombre": "Kent State Golden Flashes",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
-        "marcador": "42"
-      },
-      "hora_utc": "2026-12-28T20:00Z",
-      "hora_local": "2026-12-28 15:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401912987",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Georgia Lady Bulldogs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-        "marcador": "82"
-      },
-      "visitante": {
-        "nombre": "Georgia Southern Eagles",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
-        "marcador": "44"
-      },
-      "hora_utc": "2026-12-28T20:00Z",
-      "hora_local": "2026-12-28 15:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401921398",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Dartmouth Big Green",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
-        "marcador": "48"
-      },
-      "visitante": {
-        "nombre": "Vermont Catamounts",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
-        "marcador": "81"
-      },
-      "hora_utc": "2026-12-28T21:00Z",
-      "hora_local": "2026-12-28 16:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401918562",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Mississippi State Bulldogs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
-        "marcador": "85"
-      },
-      "visitante": {
-        "nombre": "Jackson State Lady Tigers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
-        "marcador": "44"
-      },
-      "hora_utc": "2026-12-28T21:00Z",
-      "hora_local": "2026-12-28 16:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401913783",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "New Hampshire Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",
-        "marcador": "58"
-      },
-      "visitante": {
-        "nombre": "Stonehill Skyhawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png",
-        "marcador": "56"
-      },
-      "hora_utc": "2026-12-28T21:00Z",
-      "hora_local": "2026-12-28 16:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401926866",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "UNC Wilmington Seahawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/350.png",
-        "marcador": "101"
-      },
-      "visitante": {
-        "nombre": "Columbia (SC) Fighting Koalas",
-        "logo": "",
-        "marcador": "54"
-      },
-      "hora_utc": "2026-12-28T22:00Z",
-      "hora_local": "2026-12-28 17:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "FloSports"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401922053",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Longwood Lancers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png",
-        "marcador": "109"
-      },
-      "visitante": {
-        "nombre": "Lynchburg Hornets",
-        "logo": "",
-        "marcador": "49"
-      },
-      "hora_utc": "2026-12-28T22:00Z",
-      "hora_local": "2026-12-28 17:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401917590",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Portland Pilots",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2501.png",
-        "marcador": "119"
-      },
-      "visitante": {
-        "nombre": "Evergreen State Geoducks",
-        "logo": "",
-        "marcador": "78"
-      },
-      "hora_utc": "2026-12-28T22:00Z",
-      "hora_local": "2026-12-28 17:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401911388",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Old Dominion Monarchs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
-        "marcador": "84"
-      },
-      "visitante": {
-        "nombre": "Charleston Southern Buccaneers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png",
-        "marcador": "83"
-      },
-      "hora_utc": "2026-12-28T22:00Z",
-      "hora_local": "2026-12-28 17:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401927945",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Monmouth Hawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
-        "marcador": "103"
-      },
-      "visitante": {
-        "nombre": "Cheyney (PA) Wolves",
-        "logo": "",
-        "marcador": "66"
-      },
-      "hora_utc": "2026-12-28T22:00Z",
-      "hora_local": "2026-12-28 17:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "FloSports"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401927026",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Florida Gulf Coast Eagles",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png",
-        "marcador": "115"
-      },
-      "visitante": {
-        "nombre": "New College Mighty Banyans",
-        "logo": "",
-        "marcador": "27"
-      },
-      "hora_utc": "2026-12-28T22:00Z",
-      "hora_local": "2026-12-28 17:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401915990",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Stanford Cardinal",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
-        "marcador": "52"
-      },
-      "visitante": {
-        "nombre": "Cal Poly Mustangs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/13.png",
-        "marcador": "39"
-      },
-      "hora_utc": "2026-12-28T22:00Z",
-      "hora_local": "2026-12-28 17:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ACCNX"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401926861",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Towson Tigers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png",
-        "marcador": "72"
-      },
-      "visitante": {
-        "nombre": "Johns Hopkins Blue Jays",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/118.png",
-        "marcador": "68"
-      },
-      "hora_utc": "2026-12-28T23:00Z",
-      "hora_local": "2026-12-28 18:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "FloSports"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401911502",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "South Carolina Gamecocks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-        "marcador": "107"
-      },
-      "visitante": {
-        "nombre": "Gardner-Webb Runnin' Bulldogs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
-        "marcador": "38"
-      },
-      "hora_utc": "2026-12-28T23:00Z",
-      "hora_local": "2026-12-28 18:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401918268",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Duke Blue Devils",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-        "marcador": "74"
-      },
-      "visitante": {
-        "nombre": "Syracuse Orange",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-        "marcador": "55"
-      },
-      "hora_utc": "2026-12-28T23:00Z",
-      "hora_local": "2026-12-28 18:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ACC Network"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401926105",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Jacksonville Dolphins",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png",
-        "marcador": "100"
-      },
-      "visitante": {
-        "nombre": "Fort Lauderdale Eagles",
-        "logo": "https://a.espncdn.com/guid/0bd9b0b7-944f-3d32-a73b-0e988aff0be6/logos/default.png",
-        "marcador": "37"
-      },
-      "hora_utc": "2026-12-28T23:00Z",
-      "hora_local": "2026-12-28 18:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401916014",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Virginia Cavaliers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-        "marcador": "80"
-      },
-      "visitante": {
-        "nombre": "Norfolk State Spartans",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
-        "marcador": "41"
-      },
-      "hora_utc": "2026-12-28T23:00Z",
-      "hora_local": "2026-12-28 18:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ACCNX"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401921041",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Ole Miss Rebels",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-        "marcador": "94"
-      },
-      "visitante": {
-        "nombre": "Jackson State Tigers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
-        "marcador": "49"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401911400",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Kentucky Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-        "marcador": "73"
-      },
-      "visitante": {
-        "nombre": "Gardner-Webb Runnin' Bulldogs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
-        "marcador": "60"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "SEC Network"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401930569",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "South Alabama Jaguars",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-        "marcador": "100"
-      },
-      "visitante": {
-        "nombre": "Mobile Rams",
-        "logo": "",
-        "marcador": "51"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401929454",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "James Madison Dukes",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-        "marcador": "111"
-      },
-      "visitante": {
-        "nombre": "Notre Dame (MD) Gators",
-        "logo": "",
-        "marcador": "47"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401928350",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Presbyterian Blue Hose",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2506.png",
-        "marcador": "84"
-      },
-      "visitante": {
-        "nombre": "Columbia International Rams",
-        "logo": "",
-        "marcador": "53"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401920421",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "High Point Panthers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
-        "marcador": "121"
-      },
-      "visitante": {
-        "nombre": "Pfeiffer Falcons",
-        "logo": "",
-        "marcador": "58"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401929022",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Cleveland State Vikings",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
-        "marcador": "108"
-      },
-      "visitante": {
-        "nombre": "Defiance Yellow Jackets",
-        "logo": "",
-        "marcador": "56"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401913910",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "West Florida Argonauts",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
-        "marcador": "68"
-      },
-      "visitante": {
-        "nombre": "UT Arlington Mavericks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
-        "marcador": "56"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "End of Period",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_END_PERIOD",
-      "detalle": "End of 4th",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401918269",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Pittsburgh Panthers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-        "marcador": "78"
-      },
-      "visitante": {
-        "nombre": "Notre Dame Fighting Irish",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-        "marcador": "95"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ACCNX"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401928220",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Auburn Tigers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-        "marcador": "79"
-      },
-      "visitante": {
-        "nombre": "South Alabama Jaguars",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-        "marcador": "61"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401920321",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "SE Louisiana Lady Lions",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
-        "marcador": "95"
-      },
-      "visitante": {
-        "nombre": "Louisiana Christian Wildcats",
-        "logo": "",
-        "marcador": "42"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401915893",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
       "local": {
         "nombre": "Clemson Tigers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-        "marcador": "71"
-      },
-      "visitante": {
-        "nombre": "Kennesaw State Owls",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
-        "marcador": "52"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ACCNX"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401913734",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Miami Hurricanes",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "marcador": "75"
-      },
-      "visitante": {
-        "nombre": "Bethune-Cookman Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png",
-        "marcador": "36"
-      },
-      "hora_utc": "2026-12-29T00:00Z",
-      "hora_local": "2026-12-28 19:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
-      "transmision": [
-        "ACCNX"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nba-401910207",
-      "deporte": "Basquetbol",
-      "liga": "National Basketball Association",
-      "liga_id": "nba",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "local": {
-        "nombre": "Toronto Raptors",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "marcador": "78"
-      },
-      "visitante": {
-        "nombre": "New Orleans Pelicans",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "marcador": "56"
-      },
-      "hora_utc": "2026-12-29T00:30Z",
-      "hora_local": "2026-12-28 19:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "5:58 - 3rd",
-      "transmision": [
-        "NBA League Pass",
-        "GCSEN",
-        "Pelicans.com"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401921138",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Texas Tech Red Raiders",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-        "marcador": "85"
-      },
-      "visitante": {
-        "nombre": "Mississippi Valley State Delta Devils",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
-        "marcador": "51"
-      },
-      "hora_utc": "2026-12-29T00:30Z",
-      "hora_local": "2026-12-28 19:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "2:58 - 2nd",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401928803",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Western Kentucky Hilltoppers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png",
-        "marcador": "87"
-      },
-      "visitante": {
-        "nombre": "Bethel (TN) Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2064.png",
-        "marcador": "64"
-      },
-      "hora_utc": "2026-12-29T00:30Z",
-      "hora_local": "2026-12-28 19:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "3:19 - 2nd",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401917946",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Central Arkansas Bears",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png",
-        "marcador": "71"
-      },
-      "visitante": {
-        "nombre": "Stetson Hatters",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
-        "marcador": "64"
-      },
-      "hora_utc": "2026-12-29T00:30Z",
-      "hora_local": "2026-12-28 19:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "6:36 - 2nd",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401906799",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Mississippi State Bulldogs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
-        "marcador": "69"
-      },
-      "visitante": {
-        "nombre": "Campbell Fighting Camels",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
-        "marcador": "55"
-      },
-      "hora_utc": "2026-12-29T00:30Z",
-      "hora_local": "2026-12-28 19:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "6:57 - 2nd",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401918839",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Vanderbilt Commodores",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-        "marcador": "92"
-      },
-      "visitante": {
-        "nombre": "Little Rock Trojans",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png",
-        "marcador": "44"
-      },
-      "hora_utc": "2026-12-29T00:30Z",
-      "hora_local": "2026-12-28 19:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "4:07 - 4th",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401918654",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Arkansas Razorbacks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
-        "marcador": "62"
-      },
-      "visitante": {
-        "nombre": "UL Monroe Warhawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
-        "marcador": "58"
-      },
-      "hora_utc": "2026-12-29T00:30Z",
-      "hora_local": "2026-12-28 19:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "9:58 - 4th",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nba-401910208",
-      "deporte": "Basquetbol",
-      "liga": "National Basketball Association",
-      "liga_id": "nba",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "local": {
-        "nombre": "Boston Celtics",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "marcador": "57"
-      },
-      "visitante": {
-        "nombre": "Cleveland Cavaliers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "marcador": "52"
-      },
-      "hora_utc": "2026-12-29T01:00Z",
-      "hora_local": "2026-12-28 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "1:03 - 2nd",
-      "transmision": [
-        "NBC"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401921814",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "LSU Tigers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-        "marcador": "54"
-      },
-      "visitante": {
-        "nombre": "Washington State Cougars",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
-        "marcador": "39"
-      },
-      "hora_utc": "2026-12-29T01:00Z",
-      "hora_local": "2026-12-28 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "14:52 - 2nd",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401927870",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Northern Arizona Lumberjacks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
-        "marcador": "47"
-      },
-      "visitante": {
-        "nombre": "Benedictine Mesa Redhawks",
-        "logo": "",
-        "marcador": "27"
-      },
-      "hora_utc": "2026-12-29T01:00Z",
-      "hora_local": "2026-12-28 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "15:15 - 2nd",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401923398",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Southern Indiana Screaming Eagles",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
-        "marcador": "52"
-      },
-      "visitante": {
-        "nombre": "Brescia Bearcats",
-        "logo": "",
-        "marcador": "31"
-      },
-      "hora_utc": "2026-12-29T01:00Z",
-      "hora_local": "2026-12-28 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "15:46 - 2nd",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401922258",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Tarleton State Texans",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png",
-        "marcador": "43"
-      },
-      "visitante": {
-        "nombre": "West Florida Argonauts",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
-        "marcador": "40"
-      },
-      "hora_utc": "2026-12-29T01:00Z",
-      "hora_local": "2026-12-28 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "15:11 - 2nd",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401917959",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Austin Peay Governors",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
-        "marcador": "47"
-      },
-      "visitante": {
-        "nombre": "UT Southern Firehawks",
-        "logo": "",
-        "marcador": "31"
-      },
-      "hora_utc": "2026-12-29T01:00Z",
-      "hora_local": "2026-12-28 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "18:18 - 2nd",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401906814",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Oklahoma Sooners",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
-        "marcador": "45"
-      },
-      "visitante": {
-        "nombre": "UL Monroe Warhawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
-        "marcador": "30"
-      },
-      "hora_utc": "2026-12-29T01:00Z",
-      "hora_local": "2026-12-28 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "16:19 - 2nd",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401913926",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Texas Longhorns",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-        "marcador": "44"
-      },
-      "visitante": {
-        "nombre": "Harvard Crimson",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
-        "marcador": "28"
-      },
-      "hora_utc": "2026-12-29T01:00Z",
-      "hora_local": "2026-12-28 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "9:11 - 3rd",
-      "transmision": [
-        "SECN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401906101",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "North Carolina Tar Heels",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-        "marcador": "61"
-      },
-      "visitante": {
-        "nombre": "UNC Wilmington Seahawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/350.png",
-        "marcador": "30"
-      },
-      "hora_utc": "2026-12-29T01:00Z",
-      "hora_local": "2026-12-28 20:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "4:45 - 3rd",
-      "transmision": [
-        "ACC Network"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-nba-401910209",
-      "deporte": "Basquetbol",
-      "liga": "National Basketball Association",
-      "liga_id": "nba",
-      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "local": {
-        "nombre": "Phoenix Suns",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "marcador": "6"
-      },
-      "visitante": {
-        "nombre": "Golden State Warriors",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-29T02:00Z",
-      "hora_local": "2026-12-28 21:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "10:12 - 1st",
-      "transmision": [
-        "NBA League Pass",
-        "Arizona's Family CBS5",
-        "Suns Live",
-        "KPHE",
-        "KPHO"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401909749",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Arizona Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-        "marcador": "25"
-      },
-      "visitante": {
-        "nombre": "Incarnate Word Cardinals",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
-        "marcador": "6"
-      },
-      "hora_utc": "2026-12-29T02:00Z",
-      "hora_local": "2026-12-28 21:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "13:54 - 1st",
-      "transmision": [
-        "truTV"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401922027",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Idaho State Bengals",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/304.png",
-        "marcador": "15"
-      },
-      "visitante": {
-        "nombre": "Northwest Indian RedHawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3218.png",
-        "marcador": "7"
-      },
-      "hora_utc": "2026-12-29T02:00Z",
-      "hora_local": "2026-12-28 21:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "14:27 - 1st",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401911530",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "UC Davis Aggies",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/302.png",
-        "marcador": "12"
-      },
-      "visitante": {
-        "nombre": "Pacific Union Pioneers",
-        "logo": "",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-29T02:00Z",
-      "hora_local": "2026-12-28 21:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "15:31 - 1st",
-      "transmision": [
-        "MW+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401924726",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Washington Huskies",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
         "marcador": "0"
       },
       "visitante": {
-        "nombre": "Cornell Big Red",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+        "nombre": "Virginia Cavaliers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-29T03:00Z",
-      "hora_local": "2026-12-28 22:00",
+      "hora_utc": "2026-12-29T17:00Z",
+      "hora_local": "2026-12-29 12:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN2"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401929153",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Ohio Bobcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Ohio Wesleyan Battling Bishops",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2980.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T17:00Z",
+      "hora_local": "2026-12-29 12:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401921856",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Illinois Fighting Illini",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Iowa Hawkeyes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T18:00Z",
+      "hora_local": "2026-12-29 13:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
@@ -1896,23 +86,23 @@
       "fuente": "ESPN"
     },
     {
-      "id": "espn-womens-college-basketball-401917772",
+      "id": "espn-womens-college-basketball-401929168",
       "deporte": "Basquetbol",
       "liga": "NCAA Women's Basketball",
       "liga_id": "womens-college-basketball",
       "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
       "local": {
-        "nombre": "Santa Clara Broncos",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+        "nombre": "Central Michigan Chippewas",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
         "marcador": "0"
       },
       "visitante": {
-        "nombre": "Dominican (CA) Penguins",
+        "nombre": "IU Wesleyan Wildcats",
         "logo": "",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-29T03:00Z",
-      "hora_local": "2026-12-28 22:00",
+      "hora_utc": "2026-12-29T18:00Z",
+      "hora_local": "2026-12-29 13:00",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
@@ -1923,30 +113,3353 @@
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nba-401910210",
+      "id": "espn-womens-college-basketball-401918617",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Alabama State Lady Hornets",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Rust Bearcats",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T18:00Z",
+      "hora_local": "2026-12-29 13:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401925102",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Houston Cougars",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Texas A&M-Corpus Christi Islanders",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/357.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401923451",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "UMass Lowell River Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Emerson Lions",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401922295",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "UNC Asheville Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Spartanburg Methodist Pioneers",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920911",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Delaware Blue Hens",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Georgian Court Lions",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920875",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "NJIT Highlanders",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Saint Elizabeth Eagles",
+        "logo": "https://a.espncdn.com/guid/b0dfdb6c-d80c-30dc-b20c-d13e6de9828b/logos/default.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920361",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Bryant Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Harvard Crimson",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401919855",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Dartmouth Big Green",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Stonehill Skyhawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401919046",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Oklahoma State Cowboys",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Houston Christian Huskies",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2277.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401930572",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Delaware State Hornets",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Notre Dame (MD) Gators",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "MEAC Network"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401927971",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "North Carolina A&T Aggies",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Lander Senators",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "FloSports"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401927929",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Elon Phoenix",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "North Carolina Wesleyan Battling Bishops",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/286.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "FloSports"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401919882",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Chicago State Cougars",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Howard Bison",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401918526",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Stetson Hatters",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Central Arkansas Sugar Bears",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401916105",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Marist Red Foxes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Mount St. Mary's Mountaineers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T19:00Z",
+      "hora_local": "2026-12-29 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401928847",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Ohio Bobcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Bryant & Stratton (OH) Bobcats",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T20:00Z",
+      "hora_local": "2026-12-29 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401922062",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Wisconsin Badgers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "USC Trojans",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T20:00Z",
+      "hora_local": "2026-12-29 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "Peacock"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401928027",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Sam Houston Bearkats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "UNT Dallas Trailblazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/123546.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T20:00Z",
+      "hora_local": "2026-12-29 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401923345",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Texas Southern Tigers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Southern Arkansas Muleriders",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2568.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T20:00Z",
+      "hora_local": "2026-12-29 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SWAC TV"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401922383",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Valparaiso Beacons",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Indiana State Sycamores",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/282.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T20:00Z",
+      "hora_local": "2026-12-29 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401919903",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Fairleigh Dickinson Knights",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Bloomfield Deacons",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T20:00Z",
+      "hora_local": "2026-12-29 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401919632",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Towson Tigers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Maryland Eastern Shore Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2379.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T20:00Z",
+      "hora_local": "2026-12-29 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "FloSports"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911068",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Central Michigan Chippewas",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Michigan Dearborn Wolves",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T20:30Z",
+      "hora_local": "2026-12-29 15:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401929416",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Texas Southern Tigers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Texas A&M-San Antonio Jaguars",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T22:00Z",
+      "hora_local": "2026-12-29 17:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SWAC TV"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401921752",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Cincinnati Bearcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Bethune-Cookman Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T22:00Z",
+      "hora_local": "2026-12-29 17:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401906778",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Florida Gators",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Long Island University Sharks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SEC Network"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401926137",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Rutgers Scarlet Knights",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Delaware State Hornets",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "Peacock"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401921824",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "South Carolina Gamecocks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "South Carolina State Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SECN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401921092",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "UMBC Retrievers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2378.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Coppin State Eagles",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401918093",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Florida State Seminoles",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Syracuse Orange",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ACC Network"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911318",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Brown Bears",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Maine Black Bears",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911285",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Binghamton Bearcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Marywood Pacers",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911065",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Bowling Green Falcons",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Aquinas Saints",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401921857",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Michigan Wolverines",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Michigan State Spartans",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "FS1"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401921859",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Penn State Lady Lions",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Purdue Boilermakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "B1G+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401919947",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Mercyhurst Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Allegheny Gators",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2018.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NEC Front Row"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401915698",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Saint Peter's Peacocks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2612.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Manhattan Jaspers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401915676",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Iona Gaels",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Merrimack Warriors",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401915648",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Siena Saints",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Fairfield Stags",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401914499",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Buffalo Bulls",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Cornell Big Red",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401914120",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Chattanooga Mocs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Samford Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401914119",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Western Carolina Catamounts",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Mercer Bears",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:00Z",
+      "hora_local": "2026-12-29 18:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401925070",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Nicholls Colonels",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2447.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "College of Biblical Studies Ambassadors",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:30Z",
+      "hora_local": "2026-12-29 18:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401923321",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "UAlbany Great Danes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Columbia Lions",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:30Z",
+      "hora_local": "2026-12-29 18:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401916302",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Maryland Terrapins",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Radford Highlanders",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:30Z",
+      "hora_local": "2026-12-29 18:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "BTN"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401921858",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Ohio State Buckeyes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Oregon Ducks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:30Z",
+      "hora_local": "2026-12-29 18:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "B1G+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401929170",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Eastern Michigan Eagles",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Davenport Panthers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3092.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:30Z",
+      "hora_local": "2026-12-29 18:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401916218",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Quinnipiac Bobcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Rider Broncs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-29T23:30Z",
+      "hora_local": "2026-12-29 18:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910211",
       "deporte": "Basquetbol",
       "liga": "National Basketball Association",
       "liga_id": "nba",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "local": {
-        "nombre": "Denver Nuggets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "nombre": "Atlanta Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
         "marcador": "0"
       },
       "visitante": {
-        "nombre": "Minnesota Timberwolves",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "nombre": "Chicago Bulls",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-29T03:30Z",
-      "hora_local": "2026-12-28 22:30",
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910212",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Charlotte Hornets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Orlando Magic",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910213",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Indiana Pacers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "LA Clippers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "ClipperVision",
+        "DAZN IND"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401913534",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Illinois Fighting Illini",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Seattle U Redhawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "B1G+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401906859",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Tennessee Volunteers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Norfolk State Spartans",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SECN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401928844",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Miami (OH) RedHawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Union Commonwealth (KY) Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2841.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401928839",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Villanova Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Fairleigh Dickinson Knights",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "truTV"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401926831",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Hofstra Pride",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2275.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Molloy Lions",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "FloSports"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401925753",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Central Connecticut Blue Devils",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Elms Blazers",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NEC Front Row"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401924916",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "UNLV Rebels",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Westminster (UT) Griffins",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "MW+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401924864",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Rider Broncs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Quinnipiac Bobcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401924767",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Fairfield Stags",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Siena Saints",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401922524",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Belmont Bruins",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Northern Iowa Panthers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401922521",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Indiana State Sycamores",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/282.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Drake Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401921196",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Merrimack Warriors",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Iona Gaels",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920929",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Mount St. Mary's Mountaineers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Marist Red Foxes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920700",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Vermont Catamounts",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Western New England Golden Bears",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401919792",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Le Moyne Dolphins",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "SUNY ESF Mighty Oaks",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NEC Front Row"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911066",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Ball State Cardinals",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "East West Phantoms",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401909758",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Baylor Bears",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Mississippi Valley State Delta Devils",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401906790",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Georgia Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "North Florida Ospreys",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2454.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SECN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401929197",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Toledo Rockets",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Saginaw Valley State Cardinals",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/129.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401927490",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Alabama A&M Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Allen Yellow Jackets",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2019.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SWAC TV"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401922384",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Southern Illinois Salukis",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/79.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Murray State Racers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401922061",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Indiana Hoosiers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Rutgers Scarlet Knights",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "B1G+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401919330",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Columbia Lions",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Oregon State Beavers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401918674",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Louisiana Ragin' Cajuns",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Dillard Blue Devils",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401918442",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "North Florida Ospreys",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2454.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Tarleton State Texans",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401914118",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "UNC Greensboro Spartans",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2430.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Furman Paladins",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/231.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401914117",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "East Tennessee State Buccaneers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Tennessee Tech Golden Eagles",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:00Z",
+      "hora_local": "2026-12-29 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401925082",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Stephen F. Austin Lumberjacks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Northwestern State Demons",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:30Z",
+      "hora_local": "2026-12-29 19:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911479",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "San José State Spartans",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Lincoln (CA) Oaklanders",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:30Z",
+      "hora_local": "2026-12-29 19:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "MW+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401929018",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Western Kentucky Lady Toppers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Arkansas Tech Wonder Boys",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2033.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:30Z",
+      "hora_local": "2026-12-29 19:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401922361",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Illinois State Redbirds",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Belmont Bruins",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T00:30Z",
+      "hora_local": "2026-12-29 19:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910214",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Dallas Mavericks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Miami Heat",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBC"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910215",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Memphis Grizzlies",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "San Antonio Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "DAZN SAS",
+        "DAZN MEM"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910216",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Oklahoma City Thunder",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Milwaukee Bucks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "MyMi",
+        "Bucks App",
+        "KSBI",
+        "Thunder App"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401906875",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Texas Longhorns",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "East Texas A&M Lions",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SECN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401921190",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Michigan State Spartans",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Pennsylvania Quakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "FS1"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401921830",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Vanderbilt Commodores",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Alcorn State Braves",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SEC Network"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401909795",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Kansas Jayhawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "LSU New Orleans Privateers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN2"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401918094",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Miami Hurricanes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "NC State Wolfpack",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ACC Network"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920815",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Texas A&M Aggies",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Prairie View A&M Panthers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SECN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401925111",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Arkansas Razorbacks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "UT Rio Grande Valley Vaqueros",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SECN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401922523",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Murray State Racers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "UIC Flames",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/82.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401922522",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Evansville Purple Aces",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Illinois State Redbirds",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401919743",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Northwestern Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Chicago State Cougars",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBCSN"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401919055",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "TCU Horned Frogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Oral Roberts Golden Eagles",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/198.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401917593",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Santa Clara Broncos",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Dominican (CA) Penguins",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401916312",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Minnesota Golden Gophers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "UTSA Roadrunners",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "B1G+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911355",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Grand Canyon Lopes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Justice Lions",
+        "logo": "https://a.espncdn.com/guid/593f7eb2-a40e-34c5-9f07-a4e8d4da61b7/logos/default.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "MW+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401909806",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Kansas State Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Omaha Mavericks",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401909782",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Iowa State Cyclones",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "New Hampshire Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "CBSSN"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401909770",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Colorado Buffaloes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Denver Pioneers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401922063",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Nebraska Cornhuskers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Washington Huskies",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "B1G+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401922382",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "UIC Flames",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/82.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Evansville Purple Aces",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:00Z",
+      "hora_local": "2026-12-29 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920805",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Auburn Tigers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Morgan State Bears",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2415.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:30Z",
+      "hora_local": "2026-12-29 20:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SECN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920731",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Iowa Hawkeyes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "South Dakota Coyotes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T01:30Z",
+      "hora_local": "2026-12-29 20:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "BTN"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401917592",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Utah State Aggies",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Pacific Tigers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/279.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T02:00Z",
+      "hora_local": "2026-12-29 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "YouTube"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401944365",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "New Mexico Lobos",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Northern New Mexico Eagles",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3141.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T02:00Z",
+      "hora_local": "2026-12-29 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "MW+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401929618",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "UTEP Miners",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "New Mexico Highlands Cowboys",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2424.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T02:00Z",
+      "hora_local": "2026-12-29 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "MW+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401929183",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "UC Irvine Anteaters",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Fresno State Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T02:00Z",
+      "hora_local": "2026-12-29 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401925019",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Boise State Broncos",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Lamar Cardinals",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T02:00Z",
+      "hora_local": "2026-12-29 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "YouTube"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401922525",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Bradley Braves",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Valparaiso Beacons",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T02:00Z",
+      "hora_local": "2026-12-29 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920958",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Arizona State Sun Devils",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Southern Illinois Salukis",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/79.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T02:00Z",
+      "hora_local": "2026-12-29 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401928543",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "San Diego State Aztecs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Point Loma Nazarene Sea Lions",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T02:00Z",
+      "hora_local": "2026-12-29 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "YouTube"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910217",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Portland Trail Blazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Brooklyn Nets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:00Z",
+      "hora_local": "2026-12-29 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass",
+        "DAZN (YES)",
+        "KUNP 16",
+        "BlazerVision"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910218",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Sacramento Kings",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Philadelphia 76ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:00Z",
+      "hora_local": "2026-12-29 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NBA League Pass"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401926140",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "UCLA Bruins",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "San Diego State Aztecs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:00Z",
+      "hora_local": "2026-12-29 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "FS1"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401921070",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "San Francisco Dons",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2539.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Yale Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:00Z",
+      "hora_local": "2026-12-29 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401917594",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Loyola Marymount Lions",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Pepperdine Waves",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2492.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:00Z",
+      "hora_local": "2026-12-29 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401917591",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Saint Mary's Gaels",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2608.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Princeton Tigers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:00Z",
+      "hora_local": "2026-12-29 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911464",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Nevada Wolf Pack",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "South Dakota State Jackrabbits",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:00Z",
+      "hora_local": "2026-12-29 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "MW+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911344",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Utah Utes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Air Force Falcons",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:00Z",
+      "hora_local": "2026-12-29 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN2"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401906768",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Alabama Crimson Tide",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Samford Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:00Z",
+      "hora_local": "2026-12-29 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "SEC Network"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nba-401910219",
+      "deporte": "Basquetbol",
+      "liga": "National Basketball Association",
+      "liga_id": "nba",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "local": {
+        "nombre": "Los Angeles Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Houston Rockets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T03:30Z",
+      "hora_local": "2026-12-29 22:30",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
         "NBC",
-        "DAZN MIN"
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
       ],
       "fuente": "ESPN"
     }
