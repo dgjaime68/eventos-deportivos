@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "2026-12-29 13:33",
+  "actualizado": "2026-12-29 19:09",
   "deporte": "Fútbol americano",
   "total": 3,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "South Carolina Gamecocks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-        "marcador": "0"
+        "marcador": "35"
       },
       "visitante": {
         "nombre": "East Carolina Pirates",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-        "marcador": "0"
+        "marcador": "27"
       },
       "hora_utc": "2026-12-29T19:00Z",
       "hora_local": "2026-12-29 14:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN"
       ],
@@ -40,19 +40,19 @@
       "local": {
         "nombre": "Clemson Tigers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-        "marcador": "0"
+        "marcador": "7"
       },
       "visitante": {
         "nombre": "Oklahoma State Cowboys",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-        "marcador": "0"
+        "marcador": "24"
       },
       "hora_utc": "2026-12-29T22:30Z",
       "hora_local": "2026-12-29 17:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "0:20 - 2nd",
       "transmision": [
         "ESPN",
         "ERADM"

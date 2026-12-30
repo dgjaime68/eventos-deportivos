@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "2026-12-29 13:33",
+  "actualizado": "2026-12-29 19:09",
   "deporte": "Hockey",
   "total": 11,
   "eventos": [
@@ -22,10 +22,10 @@
       },
       "hora_utc": "2026-12-30T00:00Z",
       "hora_local": "2026-12-29 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "19:27 - 1st",
       "transmision": [
         "ESPN+",
         "CBJNHL"
@@ -50,10 +50,10 @@
       },
       "hora_utc": "2026-12-30T00:00Z",
       "hora_local": "2026-12-29 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "19:07 - 1st",
       "transmision": [
         "ESPN+",
         "Prime Video (Local)"
@@ -78,10 +78,10 @@
       },
       "hora_utc": "2026-12-30T00:00Z",
       "hora_local": "2026-12-29 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "20:00 - 1st",
       "transmision": [
         "ESPN+",
         "Scripps Sports",
@@ -107,10 +107,10 @@
       },
       "hora_utc": "2026-12-30T00:00Z",
       "hora_local": "2026-12-29 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "19:23 - 1st",
       "transmision": [
         "ESPN+",
         "MSG",
@@ -136,10 +136,10 @@
       },
       "hora_utc": "2026-12-30T00:00Z",
       "hora_local": "2026-12-29 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "19:00 - 1st",
       "transmision": [
         "ESPN+",
         "CARNHL"
