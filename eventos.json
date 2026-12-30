@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "2026-12-30 02:39",
+  "actualizado": "2026-12-30 10:49",
   "zona_horaria": "America/Guayaquil",
   "total": 205,
   "eventos": [
@@ -450,6 +450,33 @@
       },
       "visitante": {
         "nombre": "SUNY New Paltz Hawks",
+        "logo": "",
+        "marcador": "0"
+      },
+      "hora_utc": "2026-12-30T19:00Z",
+      "hora_local": "2026-12-30 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "NEC Front Row"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401919920",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Le Moyne Dolphins",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Marywood Pacers",
         "logo": "",
         "marcador": "0"
       },
@@ -1463,33 +1490,6 @@
       "detalle": "",
       "transmision": [
         "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401919920",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Le Moyne Dolphins",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Marywood Pacers",
-        "logo": "",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-30T23:00Z",
-      "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "NEC Front Row"
       ],
       "fuente": "ESPN"
     },
@@ -2625,7 +2625,7 @@
       },
       "visitante": {
         "nombre": "Covenant Fighting Scots",
-        "logo": "",
+        "logo": "https://a.espncdn.com/guid/a47efcb8-ce34-bf70-d352-9e0b05342221/logos/default.png",
         "marcador": "0"
       },
       "hora_utc": "2026-12-31T00:30Z",
