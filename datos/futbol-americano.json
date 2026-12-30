@@ -1,58 +1,58 @@
 {
-  "fecha": "2026-12-29",
-  "actualizado": "2026-12-29 19:09",
+  "fecha": "2026-12-30",
+  "actualizado": "2026-12-30 02:39",
   "deporte": "Fútbol americano",
   "total": 3,
   "eventos": [
     {
-      "id": "espn-college-football-401874424",
+      "id": "espn-college-football-401874427",
       "deporte": "Fútbol americano",
       "liga": "NCAA - Football",
       "liga_id": "college-football",
       "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png",
       "local": {
-        "nombre": "South Carolina Gamecocks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-        "marcador": "35"
+        "nombre": "Auburn Tigers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+        "marcador": "0"
       },
       "visitante": {
-        "nombre": "East Carolina Pirates",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-        "marcador": "27"
+        "nombre": "Louisville Cardinals",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+        "marcador": "0"
       },
-      "hora_utc": "2026-12-29T19:00Z",
-      "hora_local": "2026-12-29 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
+      "hora_utc": "2026-12-30T16:30Z",
+      "hora_local": "2026-12-30 11:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "ESPN"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-college-football-401874425",
+      "id": "espn-college-football-401874428",
       "deporte": "Fútbol americano",
       "liga": "NCAA - Football",
       "liga_id": "college-football",
       "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png",
       "local": {
-        "nombre": "Clemson Tigers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-        "marcador": "7"
+        "nombre": "Kentucky Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+        "marcador": "0"
       },
       "visitante": {
-        "nombre": "Oklahoma State Cowboys",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-        "marcador": "24"
+        "nombre": "Penn State Nittany Lions",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+        "marcador": "0"
       },
-      "hora_utc": "2026-12-29T22:30Z",
-      "hora_local": "2026-12-29 17:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "0:20 - 2nd",
+      "hora_utc": "2026-12-30T20:00Z",
+      "hora_local": "2026-12-30 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "ESPN",
         "ERADM"
@@ -60,29 +60,29 @@
       "fuente": "ESPN"
     },
     {
-      "id": "espn-college-football-401874426",
+      "id": "espn-college-football-401874299",
       "deporte": "Fútbol americano",
       "liga": "NCAA - Football",
       "liga_id": "college-football",
       "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png",
       "local": {
-        "nombre": "Oregon Ducks",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+        "nombre": "Utah Utes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
         "marcador": "0"
       },
       "visitante": {
-        "nombre": "Houston Cougars",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+        "nombre": "Miami Hurricanes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
         "marcador": "0"
       },
-      "hora_utc": "2026-12-30T02:00Z",
-      "hora_local": "2026-12-29 21:00",
+      "hora_utc": "2026-12-31T00:30Z",
+      "hora_local": "2026-12-30 19:30",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
-        "ESPN",
+        "TNT",
         "ERADM"
       ],
       "fuente": "ESPN"
