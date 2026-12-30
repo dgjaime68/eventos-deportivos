@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "2026-12-30 10:49",
+  "actualizado": "2026-12-30 16:50",
   "deporte": "Béisbol",
   "total": 11,
   "eventos": [
@@ -13,21 +13,21 @@
       "local": {
         "nombre": "Indios de Mayaguez",
         "logo": "",
-        "marcador": "",
+        "marcador": "11",
         "id_equipo": 688
       },
       "visitante": {
         "nombre": "Senadores de San Juan",
         "logo": "",
-        "marcador": "",
+        "marcador": "6",
         "id_equipo": 4087
       },
       "hora_utc": "2026-12-30T18:00:00Z",
       "hora_local": "2026-12-30 13:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -105,9 +105,9 @@
       },
       "hora_utc": "2026-12-30T23:30:00Z",
       "hora_local": "2026-12-30 18:30",
-      "estado": "Scheduled",
+      "estado": "Pre-Game",
       "estado_norm": "pre",
-      "estado_codigo": "S",
+      "estado_codigo": "P",
       "detalle": "",
       "transmision": [],
       "fuente": "MLB"

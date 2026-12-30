@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "2026-12-30 10:49",
+  "actualizado": "2026-12-30 16:50",
   "deporte": "Hockey",
   "total": 5,
   "eventos": [
@@ -22,14 +22,13 @@
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "End of Period",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_END_PERIOD",
+      "detalle": "End of 1st",
       "transmision": [
         "ESPN+",
-        "MSGSN",
-        "MNMT"
+        "MSGSN"
       ],
       "fuente": "ESPN"
     },

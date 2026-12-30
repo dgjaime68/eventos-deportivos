@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "2026-12-30 10:49",
+  "actualizado": "2026-12-30 16:50",
   "deporte": "Fútbol",
   "total": 69,
   "eventos": [
@@ -13,19 +13,19 @@
       "local": {
         "nombre": "Coventry City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Brentford",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-30T19:30Z",
       "hora_local": "2026-12-30 14:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Peacock"
       ],
@@ -45,14 +45,14 @@
       "visitante": {
         "nombre": "AFC Bournemouth",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-30T19:30Z",
       "hora_local": "2026-12-30 14:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Peacock"
       ],
@@ -67,19 +67,19 @@
       "local": {
         "nombre": "Fulham",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-30T19:30Z",
       "hora_local": "2026-12-30 14:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Peacock"
       ],
@@ -94,7 +94,7 @@
       "local": {
         "nombre": "Manchester United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Sunderland",
@@ -103,10 +103,10 @@
       },
       "hora_utc": "2026-12-30T19:30Z",
       "hora_local": "2026-12-30 14:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Peacock"
       ],
@@ -121,19 +121,19 @@
       "local": {
         "nombre": "Newcastle United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Nottingham Forest",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-30T19:30Z",
       "hora_local": "2026-12-30 14:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Peacock"
       ],
@@ -148,19 +148,19 @@
       "local": {
         "nombre": "Aston Villa",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Liverpool",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-30T20:15Z",
       "hora_local": "2026-12-30 15:15",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "70'",
       "transmision": [
         "USA Net",
         "Universo"
@@ -181,14 +181,14 @@
       "visitante": {
         "nombre": "Chelsea",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-30T20:15Z",
       "hora_local": "2026-12-30 15:15",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "78'",
       "transmision": [
         "Peacock"
       ],
@@ -203,19 +203,19 @@
       "local": {
         "nombre": "Estoril",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Alverca",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "hora_utc": "2026-12-30T20:15Z",
       "hora_local": "2026-12-30 15:15",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Second Half",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_SECOND_HALF",
+      "detalle": "75'",
       "transmision": [],
       "fuente": "ESPN"
     },
