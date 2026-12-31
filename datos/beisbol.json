@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "2026-12-31 05:16",
+  "actualizado": "2026-12-31 13:26",
   "deporte": "Béisbol",
   "total": 4,
   "eventos": [
@@ -24,10 +24,10 @@
       },
       "hora_utc": "2026-12-31T08:00:00Z",
       "hora_local": "2026-12-31 03:00",
-      "estado": "Delayed",
-      "estado_norm": "in",
-      "estado_codigo": "IR",
-      "detalle": "Top 7th",
+      "estado": "Completed Early",
+      "estado_norm": "post",
+      "estado_codigo": "FO",
+      "detalle": "Completed Early",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -51,10 +51,10 @@
       },
       "hora_utc": "2026-12-31T08:30:00Z",
       "hora_local": "2026-12-31 03:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "I",
-      "detalle": "Middle 7th",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
