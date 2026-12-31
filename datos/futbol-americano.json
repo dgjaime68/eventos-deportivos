@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "2026-12-30 16:50",
+  "actualizado": "2026-12-30 21:13",
   "deporte": "Fútbol americano",
   "total": 3,
   "eventos": [
@@ -45,14 +45,14 @@
       "visitante": {
         "nombre": "Penn State Nittany Lions",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-        "marcador": "14"
+        "marcador": "27"
       },
       "hora_utc": "2026-12-30T20:00Z",
       "hora_local": "2026-12-30 15:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "Halftime",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN",
         "ERADM"
@@ -68,19 +68,19 @@
       "local": {
         "nombre": "Utah Utes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-        "marcador": "0"
+        "marcador": "7"
       },
       "visitante": {
         "nombre": "Miami Hurricanes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "marcador": "0"
+        "marcador": "10"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "TNT",
         "ERADM"

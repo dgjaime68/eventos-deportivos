@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "actualizado": "2026-12-30 16:50",
+  "actualizado": "2026-12-30 21:13",
   "zona_horaria": "America/Guayaquil",
   "total": 205,
   "eventos": [
@@ -721,14 +721,14 @@
       "visitante": {
         "nombre": "Penn State Nittany Lions",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-        "marcador": "14"
+        "marcador": "27"
       },
       "hora_utc": "2026-12-30T20:00Z",
       "hora_local": "2026-12-30 15:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "Halftime",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN",
         "ERADM"
@@ -749,14 +749,14 @@
       "visitante": {
         "nombre": "Liverpool",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "marcador": "2"
+        "marcador": "5"
       },
       "hora_utc": "2026-12-30T20:15Z",
       "hora_local": "2026-12-30 15:15",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "70'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "USA Net",
         "Universo"
@@ -777,14 +777,14 @@
       "visitante": {
         "nombre": "Chelsea",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "marcador": "2"
+        "marcador": "4"
       },
       "hora_utc": "2026-12-30T20:15Z",
       "hora_local": "2026-12-30 15:15",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "78'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [
         "Peacock"
       ],
@@ -808,10 +808,10 @@
       },
       "hora_utc": "2026-12-30T20:15Z",
       "hora_local": "2026-12-30 15:15",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "75'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -824,19 +824,19 @@
       "local": {
         "nombre": "Ohio State Buckeyes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-        "marcador": "46"
+        "marcador": "94"
       },
       "visitante": {
         "nombre": "Oregon Ducks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-        "marcador": "44"
+        "marcador": "76"
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "0:36 - 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "BTN"
       ],
@@ -851,19 +851,19 @@
       "local": {
         "nombre": "Navy Midshipmen",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
-        "marcador": "33"
+        "marcador": "69"
       },
       "visitante": {
         "nombre": "Lafayette Leopards",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
-        "marcador": "30"
+        "marcador": "67"
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "Halftime",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+",
         "Patriot League TV"
@@ -879,19 +879,19 @@
       "local": {
         "nombre": "DePaul Blue Demons",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
-        "marcador": "26"
+        "marcador": "73"
       },
       "visitante": {
         "nombre": "Seton Hall Pirates",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
-        "marcador": "19"
+        "marcador": "64"
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "0:23 - 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "truTV"
       ],
@@ -906,19 +906,19 @@
       "local": {
         "nombre": "North Carolina Tar Heels",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-        "marcador": "41"
+        "marcador": "79"
       },
       "visitante": {
         "nombre": "California Golden Bears",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
-        "marcador": "28"
+        "marcador": "62"
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "1:35 - 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ACC Network"
       ],
@@ -933,19 +933,19 @@
       "local": {
         "nombre": "Maryland Terrapins",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
-        "marcador": "36"
+        "marcador": "84"
       },
       "visitante": {
         "nombre": "Minnesota Golden Gophers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-        "marcador": "32"
+        "marcador": "81"
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "Halftime",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "B1G+"
       ],
@@ -960,19 +960,19 @@
       "local": {
         "nombre": "Florida A&M Rattlers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
-        "marcador": "58"
+        "marcador": "104"
       },
       "visitante": {
         "nombre": "Fort Lauderdale Eagles",
         "logo": "https://a.espncdn.com/guid/0bd9b0b7-944f-3d32-a73b-0e988aff0be6/logos/default.png",
-        "marcador": "6"
+        "marcador": "24"
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "Halftime",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "SWAC TV"
       ],
@@ -987,19 +987,19 @@
       "local": {
         "nombre": "Western Illinois Leathernecks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
-        "marcador": "26"
+        "marcador": "100"
       },
       "visitante": {
         "nombre": "Culver Stockton Wildcats",
         "logo": "",
-        "marcador": "18"
+        "marcador": "57"
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "5:58 - 2nd",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1014,19 +1014,19 @@
       "local": {
         "nombre": "Utah Utes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-        "marcador": "37"
+        "marcador": "89"
       },
       "visitante": {
         "nombre": "Houston Cougars",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-        "marcador": "38"
+        "marcador": "82"
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "Halftime",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_HALFTIME",
-      "detalle": "Halftime",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final/OT",
       "transmision": [
         "ESPN+"
       ],
@@ -1041,19 +1041,19 @@
       "local": {
         "nombre": "New York Islanders",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Washington Capitals",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "hora_utc": "2026-12-30T21:00Z",
       "hora_local": "2026-12-30 16:00",
-      "estado": "End of Period",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_END_PERIOD",
-      "detalle": "End of 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+",
         "MSGSN"
@@ -1069,19 +1069,19 @@
       "local": {
         "nombre": "Lehigh Mountain Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2329.png",
-        "marcador": "16"
+        "marcador": "68"
       },
       "visitante": {
         "nombre": "American University Eagles",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
-        "marcador": "11"
+        "marcador": "78"
       },
       "hora_utc": "2026-12-30T21:30Z",
       "hora_local": "2026-12-30 16:30",
-      "estado": "In Progress",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_IN_PROGRESS",
-      "detalle": "11:20 - 1st",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1096,50 +1096,23 @@
       "local": {
         "nombre": "Yale Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
-        "marcador": "0"
+        "marcador": "68"
       },
       "visitante": {
         "nombre": "New Haven Chargers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
-        "marcador": "0"
+        "marcador": "58"
       },
       "hora_utc": "2026-12-30T22:00Z",
       "hora_local": "2026-12-30 17:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
       "fuente": "ESPN"
-    },
-    {
-      "id": "mlb-871986",
-      "deporte": "Béisbol",
-      "liga": "Liga de Beisbol Profesional Roberto Clemente",
-      "liga_id": "mlb-133",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Indios de Mayaguez",
-        "logo": "",
-        "marcador": "2",
-        "id_equipo": 688
-      },
-      "visitante": {
-        "nombre": "Leones de Ponce",
-        "logo": "",
-        "marcador": "2",
-        "id_equipo": 689
-      },
-      "hora_utc": "2026-12-30T22:21:00Z",
-      "hora_local": "2026-12-30 17:21",
-      "estado": "Suspended",
-      "estado_norm": "in",
-      "estado_codigo": "UR",
-      "detalle": "Bottom 4th",
-      "transmision": [],
-      "fuente": "MLB"
     },
     {
       "id": "espn-mens-college-basketball-401920581",
@@ -1150,19 +1123,19 @@
       "local": {
         "nombre": "Providence Friars",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
-        "marcador": "0"
+        "marcador": "79"
       },
       "visitante": {
         "nombre": "St. John's Red Storm",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
-        "marcador": "0"
+        "marcador": "58"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "FS1"
       ],
@@ -1177,19 +1150,19 @@
       "local": {
         "nombre": "Purdue Boilermakers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-        "marcador": "0"
+        "marcador": "81"
       },
       "visitante": {
         "nombre": "USC Trojans",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-        "marcador": "0"
+        "marcador": "76"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "BTN"
       ],
@@ -1204,19 +1177,19 @@
       "local": {
         "nombre": "Youngstown State Penguins",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png",
-        "marcador": "0"
+        "marcador": "74"
       },
       "visitante": {
         "nombre": "Northern Illinois Huskies",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
-        "marcador": "0"
+        "marcador": "77"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN2"
       ],
@@ -1231,19 +1204,19 @@
       "local": {
         "nombre": "Wofford Terriers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
-        "marcador": "0"
+        "marcador": "79"
       },
       "visitante": {
         "nombre": "Tennessee Tech Golden Eagles",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
-        "marcador": "0"
+        "marcador": "81"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1258,19 +1231,19 @@
       "local": {
         "nombre": "VMI Keydets",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2678.png",
-        "marcador": "0"
+        "marcador": "78"
       },
       "visitante": {
         "nombre": "Furman Paladins",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/231.png",
-        "marcador": "0"
+        "marcador": "83"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1285,19 +1258,19 @@
       "local": {
         "nombre": "Mercer Bears",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
-        "marcador": "0"
+        "marcador": "80"
       },
       "visitante": {
         "nombre": "East Tennessee State Buccaneers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
-        "marcador": "0"
+        "marcador": "82"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1312,19 +1285,19 @@
       "local": {
         "nombre": "Massachusetts Minutemen",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
-        "marcador": "0"
+        "marcador": "70"
       },
       "visitante": {
         "nombre": "Akron Zips",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png",
-        "marcador": "0"
+        "marcador": "81"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1339,19 +1312,19 @@
       "local": {
         "nombre": "VCU Rams",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png",
-        "marcador": "0"
+        "marcador": "62"
       },
       "visitante": {
         "nombre": "St. Bonaventure Bonnies",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/179.png",
-        "marcador": "0"
+        "marcador": "53"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1366,19 +1339,19 @@
       "local": {
         "nombre": "Rhode Island Rams",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
-        "marcador": "0"
+        "marcador": "59"
       },
       "visitante": {
         "nombre": "Fordham Rams",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png",
-        "marcador": "0"
+        "marcador": "55"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1393,19 +1366,19 @@
       "local": {
         "nombre": "Richmond Spiders",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png",
-        "marcador": "0"
+        "marcador": "63"
       },
       "visitante": {
         "nombre": "Duquesne Dukes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
-        "marcador": "0"
+        "marcador": "68"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1420,19 +1393,19 @@
       "local": {
         "nombre": "East Carolina Pirates",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-        "marcador": "0"
+        "marcador": "39"
       },
       "visitante": {
         "nombre": "Rice Owls",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png",
-        "marcador": "0"
+        "marcador": "56"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1447,19 +1420,19 @@
       "local": {
         "nombre": "Winthrop Eagles",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
-        "marcador": "0"
+        "marcador": "66"
       },
       "visitante": {
         "nombre": "High Point Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
-        "marcador": "0"
+        "marcador": "63"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1474,19 +1447,19 @@
       "local": {
         "nombre": "Butler Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png",
-        "marcador": "0"
+        "marcador": "96"
       },
       "visitante": {
         "nombre": "St. John's Red Storm",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
-        "marcador": "0"
+        "marcador": "93"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final/OT",
       "transmision": [
         "ESPN+"
       ],
@@ -1501,19 +1474,19 @@
       "local": {
         "nombre": "Boston University Terriers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png",
-        "marcador": "0"
+        "marcador": "69"
       },
       "visitante": {
         "nombre": "Loyola Maryland Greyhounds",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
-        "marcador": "0"
+        "marcador": "63"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+",
         "Patriot League TV"
@@ -1529,19 +1502,19 @@
       "local": {
         "nombre": "Army Black Knights",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-        "marcador": "0"
+        "marcador": "62"
       },
       "visitante": {
         "nombre": "Holy Cross Crusaders",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
-        "marcador": "0"
+        "marcador": "47"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+",
         "Patriot League TV"
@@ -1557,19 +1530,19 @@
       "local": {
         "nombre": "SIU Edwardsville Cougars",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
-        "marcador": "0"
+        "marcador": "64"
       },
       "visitante": {
         "nombre": "Lindenwood Lions",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
-        "marcador": "0"
+        "marcador": "68"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1584,25 +1557,52 @@
       "local": {
         "nombre": "North Dakota State Bison",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
-        "marcador": "0"
+        "marcador": "82"
       },
       "visitante": {
         "nombre": "Dordt Defenders",
         "logo": "",
-        "marcador": "0"
+        "marcador": "67"
       },
       "hora_utc": "2026-12-30T23:00Z",
       "hora_local": "2026-12-30 18:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "WDAY",
         "Summit League Network",
         "Midco Sports Plus"
       ],
       "fuente": "ESPN"
+    },
+    {
+      "id": "mlb-871986",
+      "deporte": "Béisbol",
+      "liga": "Liga de Beisbol Profesional Roberto Clemente",
+      "liga_id": "mlb-133",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Indios de Mayaguez",
+        "logo": "",
+        "marcador": "5",
+        "id_equipo": 688
+      },
+      "visitante": {
+        "nombre": "Leones de Ponce",
+        "logo": "",
+        "marcador": "3",
+        "id_equipo": 689
+      },
+      "hora_utc": "2026-12-30T23:21:00Z",
+      "hora_local": "2026-12-30 18:21",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
+      "transmision": [],
+      "fuente": "MLB"
     },
     {
       "id": "mlb-876315",
@@ -1613,21 +1613,21 @@
       "local": {
         "nombre": "Aguilas Cibaenas",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 667
       },
       "visitante": {
         "nombre": "Leones del Escogido",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 671
       },
       "hora_utc": "2026-12-30T23:30:00Z",
       "hora_local": "2026-12-30 18:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Bottom 8th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -1640,21 +1640,21 @@
       "local": {
         "nombre": "Tigres del Licey",
         "logo": "",
-        "marcador": "",
+        "marcador": "3",
         "id_equipo": 672
       },
       "visitante": {
         "nombre": "Estrellas Orientales",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 669
       },
       "hora_utc": "2026-12-30T23:30:00Z",
       "hora_local": "2026-12-30 18:30",
-      "estado": "Pre-Game",
-      "estado_norm": "pre",
-      "estado_codigo": "P",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 7th",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -1667,19 +1667,19 @@
       "local": {
         "nombre": "La Salle Explorers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
-        "marcador": "0"
+        "marcador": "47"
       },
       "visitante": {
         "nombre": "George Washington Revolutionaries",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
-        "marcador": "0"
+        "marcador": "57"
       },
       "hora_utc": "2026-12-30T23:30Z",
       "hora_local": "2026-12-30 18:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1694,19 +1694,19 @@
       "local": {
         "nombre": "Ball State Cardinals",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png",
-        "marcador": "0"
+        "marcador": "67"
       },
       "visitante": {
         "nombre": "Fresno State Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
-        "marcador": "0"
+        "marcador": "58"
       },
       "hora_utc": "2026-12-30T23:30Z",
       "hora_local": "2026-12-30 18:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1721,19 +1721,19 @@
       "local": {
         "nombre": "South Carolina Upstate Spartans",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
-        "marcador": "0"
+        "marcador": "50"
       },
       "visitante": {
         "nombre": "UNC Asheville Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
-        "marcador": "0"
+        "marcador": "56"
       },
       "hora_utc": "2026-12-30T23:30Z",
       "hora_local": "2026-12-30 18:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1748,19 +1748,19 @@
       "local": {
         "nombre": "Cincinnati Bearcats",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
-        "marcador": "0"
+        "marcador": "77"
       },
       "visitante": {
         "nombre": "UCF Knights",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-        "marcador": "0"
+        "marcador": "53"
       },
       "hora_utc": "2026-12-30T23:30Z",
       "hora_local": "2026-12-30 18:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1775,19 +1775,19 @@
       "local": {
         "nombre": "UT Martin Skyhawks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
-        "marcador": "0"
+        "marcador": "79"
       },
       "visitante": {
         "nombre": "Morehead State Eagles",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
-        "marcador": "0"
+        "marcador": "67"
       },
       "hora_utc": "2026-12-30T23:30Z",
       "hora_local": "2026-12-30 18:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1802,19 +1802,19 @@
       "local": {
         "nombre": "Kansas City Roos",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png",
-        "marcador": "0"
+        "marcador": "112"
       },
       "visitante": {
         "nombre": "Saint Mary (KS) Spires",
         "logo": "",
-        "marcador": "0"
+        "marcador": "42"
       },
       "hora_utc": "2026-12-30T23:30Z",
       "hora_local": "2026-12-30 18:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Summit League Network",
         "Midco Sports Plus"
@@ -1830,19 +1830,19 @@
       "local": {
         "nombre": "Detroit Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "marcador": "0"
+        "marcador": "95"
       },
       "visitante": {
         "nombre": "New Orleans Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "marcador": "0"
+        "marcador": "80"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "7:39 - 4th",
       "transmision": [
         "NBA League Pass",
         "GCSEN",
@@ -1859,19 +1859,19 @@
       "local": {
         "nombre": "Florida A&M Rattlers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
-        "marcador": "0"
+        "marcador": "74"
       },
       "visitante": {
         "nombre": "Thomas Night Hawks",
         "logo": "",
-        "marcador": "0"
+        "marcador": "84"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "SWAC TV"
       ],
@@ -1886,19 +1886,19 @@
       "local": {
         "nombre": "Fordham Rams",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png",
-        "marcador": "0"
+        "marcador": "83"
       },
       "visitante": {
         "nombre": "Saint Louis Billikens",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
-        "marcador": "0"
+        "marcador": "71"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "1:35 - 2nd",
       "transmision": [
         "ESPN+"
       ],
@@ -1913,19 +1913,19 @@
       "local": {
         "nombre": "George Mason Patriots",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
-        "marcador": "0"
+        "marcador": "87"
       },
       "visitante": {
         "nombre": "Richmond Spiders",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png",
-        "marcador": "0"
+        "marcador": "74"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1940,19 +1940,19 @@
       "local": {
         "nombre": "Saint Joseph's Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
-        "marcador": "0"
+        "marcador": "75"
       },
       "visitante": {
         "nombre": "Rhode Island Rams",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
-        "marcador": "0"
+        "marcador": "62"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -1967,49 +1967,22 @@
       "local": {
         "nombre": "Dayton Flyers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
-        "marcador": "0"
+        "marcador": "81"
       },
       "visitante": {
         "nombre": "La Salle Explorers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
-        "marcador": "0"
+        "marcador": "66"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+",
         "Spectrum News 1"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401927334",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Duquesne Dukes",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Davidson Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-31T00:00Z",
-      "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPN+"
       ],
       "fuente": "ESPN"
     },
@@ -2022,75 +1995,21 @@
       "local": {
         "nombre": "Alabama State Hornets",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
-        "marcador": "0"
+        "marcador": "72"
       },
       "visitante": {
         "nombre": "Talladega Tornadoes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2625.png",
-        "marcador": "0"
+        "marcador": "70"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "SWAC TV"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401920780",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Bucknell Bison",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Colgate Raiders",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-31T00:00Z",
-      "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401919219",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "Purdue Fort Wayne Mastodons",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2870.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Robert Morris Colonials",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-31T00:00Z",
-      "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPN+"
       ],
       "fuente": "ESPN"
     },
@@ -2103,19 +2022,19 @@
       "local": {
         "nombre": "Cleveland State Vikings",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
-        "marcador": "0"
+        "marcador": "66"
       },
       "visitante": {
         "nombre": "Wright State Raiders",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2750.png",
-        "marcador": "0"
+        "marcador": "100"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -2130,19 +2049,100 @@
       "local": {
         "nombre": "Northern Kentucky Norse",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/94.png",
-        "marcador": "0"
+        "marcador": "78"
       },
       "visitante": {
         "nombre": "IU Indianapolis Jaguars",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/85.png",
-        "marcador": "0"
+        "marcador": "79"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401927334",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Duquesne Dukes",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
+        "marcador": "57"
+      },
+      "visitante": {
+        "nombre": "Davidson Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png",
+        "marcador": "85"
+      },
+      "hora_utc": "2026-12-31T00:00Z",
+      "hora_local": "2026-12-30 19:00",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401920780",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Bucknell Bison",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
+        "marcador": "45"
+      },
+      "visitante": {
+        "nombre": "Colgate Raiders",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png",
+        "marcador": "68"
+      },
+      "hora_utc": "2026-12-31T00:00Z",
+      "hora_local": "2026-12-30 19:00",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401919219",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "Purdue Fort Wayne Mastodons",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2870.png",
+        "marcador": "59"
+      },
+      "visitante": {
+        "nombre": "Robert Morris Colonials",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
+        "marcador": "65"
+      },
+      "hora_utc": "2026-12-31T00:00Z",
+      "hora_local": "2026-12-30 19:00",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -2157,19 +2157,19 @@
       "local": {
         "nombre": "Detroit Mercy Titans",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2174.png",
-        "marcador": "0"
+        "marcador": "80"
       },
       "visitante": {
         "nombre": "Milwaukee Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png",
-        "marcador": "0"
+        "marcador": "86"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -2184,19 +2184,19 @@
       "local": {
         "nombre": "Oakland Golden Grizzlies",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2473.png",
-        "marcador": "0"
+        "marcador": "72"
       },
       "visitante": {
         "nombre": "Green Bay Phoenix",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png",
-        "marcador": "0"
+        "marcador": "57"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -2211,19 +2211,19 @@
       "local": {
         "nombre": "UNC Greensboro Spartans",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2430.png",
-        "marcador": "0"
+        "marcador": "77"
       },
       "visitante": {
         "nombre": "The Citadel Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2643.png",
-        "marcador": "0"
+        "marcador": "69"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -2238,46 +2238,19 @@
       "local": {
         "nombre": "West Virginia Mountaineers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-        "marcador": "0"
+        "marcador": "77"
       },
       "visitante": {
         "nombre": "Kansas Jayhawks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
-        "marcador": "0"
+        "marcador": "68"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401928879",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Davidson Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Loyola Chicago Ramblers",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-31T00:00Z",
-      "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -2292,73 +2265,19 @@
       "local": {
         "nombre": "Florida Atlantic Owls",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
-        "marcador": "0"
+        "marcador": "48"
       },
       "visitante": {
         "nombre": "UTSA Roadrunners",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-        "marcador": "0"
+        "marcador": "59"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401923830",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Radford Highlanders",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Gardner-Webb Runnin' Bulldogs",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-31T00:00Z",
-      "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401923027",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Villanova Wildcats",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Georgetown Hoyas",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-31T00:00Z",
-      "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "0:00 - 4th",
       "transmision": [
         "ESPN+"
       ],
@@ -2373,19 +2292,127 @@
       "local": {
         "nombre": "Baylor Bears",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
-        "marcador": "0"
+        "marcador": "68"
       },
       "visitante": {
         "nombre": "Texas Tech Lady Raiders",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-        "marcador": "0"
+        "marcador": "46"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401912083",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Troy Trojans",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+        "marcador": "80"
+      },
+      "visitante": {
+        "nombre": "Marshall Thundering Herd",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+        "marcador": "73"
+      },
+      "hora_utc": "2026-12-31T00:00Z",
+      "hora_local": "2026-12-30 19:00",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401928879",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Davidson Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png",
+        "marcador": "83"
+      },
+      "visitante": {
+        "nombre": "Loyola Chicago Ramblers",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
+        "marcador": "57"
+      },
+      "hora_utc": "2026-12-31T00:00Z",
+      "hora_local": "2026-12-30 19:00",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401923830",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Radford Highlanders",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+        "marcador": "85"
+      },
+      "visitante": {
+        "nombre": "Gardner-Webb Runnin' Bulldogs",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
+        "marcador": "51"
+      },
+      "hora_utc": "2026-12-31T00:00Z",
+      "hora_local": "2026-12-30 19:00",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-womens-college-basketball-401923027",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Women's Basketball",
+      "liga_id": "womens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+      "local": {
+        "nombre": "Villanova Wildcats",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
+        "marcador": "75"
+      },
+      "visitante": {
+        "nombre": "Georgetown Hoyas",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
+        "marcador": "70"
+      },
+      "hora_utc": "2026-12-31T00:00Z",
+      "hora_local": "2026-12-30 19:00",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -2400,19 +2427,19 @@
       "local": {
         "nombre": "Oklahoma State Cowgirls",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-        "marcador": "0"
+        "marcador": "89"
       },
       "visitante": {
         "nombre": "Arizona Wildcats",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-        "marcador": "0"
+        "marcador": "74"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -2427,19 +2454,19 @@
       "local": {
         "nombre": "Bradley Braves",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
-        "marcador": "0"
+        "marcador": "46"
       },
       "visitante": {
         "nombre": "Drake Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png",
-        "marcador": "0"
+        "marcador": "53"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "ESPN+"
       ],
@@ -2454,49 +2481,22 @@
       "local": {
         "nombre": "North Dakota Fighting Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
-        "marcador": "0"
+        "marcador": "97"
       },
       "visitante": {
         "nombre": "Buena Vista Beavers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/63.png",
-        "marcador": "0"
+        "marcador": "47"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FINAL",
+      "detalle": "Final",
       "transmision": [
         "Summit League Network",
         "Midco Sports Plus"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-womens-college-basketball-401912083",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Women's Basketball",
-      "liga_id": "womens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-      "local": {
-        "nombre": "Troy Trojans",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Marshall Thundering Herd",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-31T00:00Z",
-      "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPN+"
       ],
       "fuente": "ESPN"
     },
@@ -2509,19 +2509,19 @@
       "local": {
         "nombre": "Florida Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "visitante": {
         "nombre": "Buffalo Sabres",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-        "marcador": "0"
+        "marcador": "3"
       },
       "hora_utc": "2026-12-31T00:00Z",
       "hora_local": "2026-12-30 19:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "13:56 - 3rd",
       "transmision": [
         "ESPN+",
         "MSGB",
@@ -2538,19 +2538,19 @@
       "local": {
         "nombre": "Toronto Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "marcador": "0"
+        "marcador": "73"
       },
       "visitante": {
         "nombre": "Washington Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "marcador": "0"
+        "marcador": "64"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "8:18 - 3rd",
       "transmision": [
         "NBA TV",
         "MNMT"
@@ -2566,19 +2566,19 @@
       "local": {
         "nombre": "Georgia Tech Yellow Jackets",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
-        "marcador": "0"
+        "marcador": "46"
       },
       "visitante": {
         "nombre": "Duke Blue Devils",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-        "marcador": "0"
+        "marcador": "63"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "7:57 - 2nd",
       "transmision": [
         "ESPN"
       ],
@@ -2593,19 +2593,19 @@
       "local": {
         "nombre": "UAB Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-        "marcador": "0"
+        "marcador": "75"
       },
       "visitante": {
         "nombre": "Tulane Green Wave",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
-        "marcador": "0"
+        "marcador": "73"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:49 - 2nd",
       "transmision": [
         "ESPN+"
       ],
@@ -2620,19 +2620,19 @@
       "local": {
         "nombre": "Samford Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
-        "marcador": "0"
+        "marcador": "100"
       },
       "visitante": {
         "nombre": "Covenant Fighting Scots",
         "logo": "https://a.espncdn.com/guid/a47efcb8-ce34-bf70-d352-9e0b05342221/logos/default.png",
-        "marcador": "0"
+        "marcador": "65"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:10 - 2nd",
       "transmision": [
         "ESPN+"
       ],
@@ -2647,19 +2647,19 @@
       "local": {
         "nombre": "Iowa State Cyclones",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
-        "marcador": "0"
+        "marcador": "61"
       },
       "visitante": {
         "nombre": "TCU Horned Frogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
-        "marcador": "0"
+        "marcador": "67"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "0:11 - 4th",
       "transmision": [
         "ESPN+"
       ],
@@ -2674,19 +2674,19 @@
       "local": {
         "nombre": "Tulane Green Wave",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
-        "marcador": "0"
+        "marcador": "63"
       },
       "visitante": {
         "nombre": "Wichita State Shockers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
-        "marcador": "0"
+        "marcador": "39"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:50 - 4th",
       "transmision": [
         "ESPN+"
       ],
@@ -2701,19 +2701,19 @@
       "local": {
         "nombre": "North Texas Mean Green",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
-        "marcador": "0"
+        "marcador": "42"
       },
       "visitante": {
         "nombre": "South Florida Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
-        "marcador": "0"
+        "marcador": "70"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "5:40 - 4th",
       "transmision": [
         "ESPN+"
       ],
@@ -2728,19 +2728,19 @@
       "local": {
         "nombre": "Omaha Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
-        "marcador": "0"
+        "marcador": "61"
       },
       "visitante": {
         "nombre": "Mount Marty Lancers",
         "logo": "",
-        "marcador": "0"
+        "marcador": "54"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:52 - 4th",
       "transmision": [
         "Summit League Network",
         "Midco Sports Plus"
@@ -2756,19 +2756,19 @@
       "local": {
         "nombre": "Utah Utes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-        "marcador": "0"
+        "marcador": "7"
       },
       "visitante": {
         "nombre": "Miami Hurricanes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "marcador": "0"
+        "marcador": "10"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "TNT",
         "ERADM"
@@ -2784,19 +2784,19 @@
       "local": {
         "nombre": "Boston Bruins",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-        "marcador": "0"
+        "marcador": "1"
       },
       "visitante": {
         "nombre": "Edmonton Oilers",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-31T00:30Z",
       "hora_local": "2026-12-30 19:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:22 - 2nd",
       "transmision": [
         "ESPN+",
         "NESN"
@@ -2812,19 +2812,19 @@
       "local": {
         "nombre": "Chicago Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "marcador": "0"
+        "marcador": "51"
       },
       "visitante": {
         "nombre": "Boston Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "marcador": "0"
+        "marcador": "57"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "NBA League Pass"
       ],
@@ -2839,19 +2839,19 @@
       "local": {
         "nombre": "Tulsa Golden Hurricane",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
-        "marcador": "0"
+        "marcador": "48"
       },
       "visitante": {
         "nombre": "South Florida Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
-        "marcador": "0"
+        "marcador": "39"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "ESPN2"
       ],
@@ -2866,19 +2866,19 @@
       "local": {
         "nombre": "St. Bonaventure Bonnies",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/179.png",
-        "marcador": "0"
+        "marcador": "45"
       },
       "visitante": {
         "nombre": "VCU Rams",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png",
-        "marcador": "0"
+        "marcador": "35"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "17:58 - 2nd",
       "transmision": [
         "CBSSN"
       ],
@@ -2893,19 +2893,19 @@
       "local": {
         "nombre": "Loyola Chicago Ramblers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
-        "marcador": "0"
+        "marcador": "39"
       },
       "visitante": {
         "nombre": "George Washington Revolutionaries",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
-        "marcador": "0"
+        "marcador": "42"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "16:49 - 2nd",
       "transmision": [
         "ESPN+"
       ],
@@ -2920,19 +2920,19 @@
       "local": {
         "nombre": "Alabama A&M Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
-        "marcador": "0"
+        "marcador": "51"
       },
       "visitante": {
         "nombre": "William Carey Crusaders",
         "logo": "",
-        "marcador": "0"
+        "marcador": "51"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "15:28 - 2nd",
       "transmision": [
         "SWAC TV"
       ],
@@ -2947,19 +2947,19 @@
       "local": {
         "nombre": "Little Rock Trojans",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png",
-        "marcador": "0"
+        "marcador": "40"
       },
       "visitante": {
         "nombre": "Stetson Hatters",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
-        "marcador": "0"
+        "marcador": "32"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "ESPN+"
       ],
@@ -2974,19 +2974,19 @@
       "local": {
         "nombre": "Wisconsin Badgers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
-        "marcador": "0"
+        "marcador": "40"
       },
       "visitante": {
         "nombre": "Colorado State Rams",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
-        "marcador": "0"
+        "marcador": "36"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "16:37 - 2nd",
       "transmision": [
         "BTN"
       ],
@@ -3001,19 +3001,19 @@
       "local": {
         "nombre": "Georgetown Hoyas",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
-        "marcador": "0"
+        "marcador": "44"
       },
       "visitante": {
         "nombre": "Xavier Musketeers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
-        "marcador": "0"
+        "marcador": "31"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "FS1"
       ],
@@ -3028,19 +3028,19 @@
       "local": {
         "nombre": "Virginia Tech Hokies",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
-        "marcador": "0"
+        "marcador": "39"
       },
       "visitante": {
         "nombre": "Louisville Cardinals",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-        "marcador": "0"
+        "marcador": "35"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "19:00 - 2nd",
       "transmision": [
         "CW"
       ],
@@ -3055,19 +3055,19 @@
       "local": {
         "nombre": "Colorado Buffaloes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
-        "marcador": "0"
+        "marcador": "30"
       },
       "visitante": {
         "nombre": "Arizona State Sun Devils",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-        "marcador": "0"
+        "marcador": "36"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "6:30 - 3rd",
       "transmision": [
         "ESPN+"
       ],
@@ -3082,19 +3082,19 @@
       "local": {
         "nombre": "Saint Louis Billikens",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
-        "marcador": "0"
+        "marcador": "35"
       },
       "visitante": {
         "nombre": "Saint Joseph's Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
-        "marcador": "0"
+        "marcador": "45"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:38 - 3rd",
       "transmision": [
         "ESPN+"
       ],
@@ -3109,19 +3109,19 @@
       "local": {
         "nombre": "Oral Roberts Golden Eagles",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/198.png",
-        "marcador": "0"
+        "marcador": "67"
       },
       "visitante": {
         "nombre": "Oklahoma Wesleyan Eagles",
         "logo": "",
-        "marcador": "0"
+        "marcador": "25"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "5:48 - 3rd",
       "transmision": [
         "Summit League Network",
         "Midco Sports Plus"
@@ -3137,19 +3137,19 @@
       "local": {
         "nombre": "Arkansas State Red Wolves",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
-        "marcador": "0"
+        "marcador": "39"
       },
       "visitante": {
         "nombre": "James Madison Dukes",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-        "marcador": "0"
+        "marcador": "44"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:26 - 3rd",
       "transmision": [
         "ESPN+"
       ],
@@ -3164,19 +3164,19 @@
       "local": {
         "nombre": "Texas State Bobcats",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-        "marcador": "0"
+        "marcador": "49"
       },
       "visitante": {
         "nombre": "Brown Bears",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
-        "marcador": "0"
+        "marcador": "38"
       },
       "hora_utc": "2026-12-31T01:00Z",
       "hora_local": "2026-12-30 20:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "End of Period",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_END_PERIOD",
+      "detalle": "End of 3rd",
       "transmision": [
         "YouTube"
       ],
@@ -3191,21 +3191,21 @@
       "local": {
         "nombre": "Charros de Jalisco",
         "logo": "",
-        "marcador": "",
+        "marcador": "3",
         "id_equipo": 674
       },
       "visitante": {
         "nombre": "Aguilas de Mexicali",
         "logo": "",
-        "marcador": "",
+        "marcador": "3",
         "id_equipo": 673
       },
       "hora_utc": "2026-12-31T01:30:00Z",
       "hora_local": "2026-12-30 20:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "End 2nd",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -3218,19 +3218,19 @@
       "local": {
         "nombre": "Kansas City Roos",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png",
-        "marcador": "0"
+        "marcador": "20"
       },
       "visitante": {
         "nombre": "Lincoln (MO) Blue Tigers",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2876.png",
-        "marcador": "0"
+        "marcador": "11"
       },
       "hora_utc": "2026-12-31T01:30Z",
       "hora_local": "2026-12-30 20:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "11:51 - 1st",
       "transmision": [
         "Summit League Network",
         "Midco Sports Plus"
@@ -3246,19 +3246,19 @@
       "local": {
         "nombre": "Air Force Falcons",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-        "marcador": "0"
+        "marcador": "38"
       },
       "visitante": {
         "nombre": "Wyoming Cowgirls",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
-        "marcador": "0"
+        "marcador": "34"
       },
       "hora_utc": "2026-12-31T01:30Z",
       "hora_local": "2026-12-30 20:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "Halftime",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_HALFTIME",
+      "detalle": "Halftime",
       "transmision": [
         "MW+"
       ],
@@ -3273,19 +3273,19 @@
       "local": {
         "nombre": "Phoenix Suns",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "marcador": "0"
+        "marcador": "4"
       },
       "visitante": {
         "nombre": "Philadelphia 76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-31T02:00Z",
       "hora_local": "2026-12-30 21:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "10:33 - 1st",
       "transmision": [
         "NBA League Pass",
         "Suns Live",
@@ -3307,18 +3307,45 @@
       "visitante": {
         "nombre": "New York Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "marcador": "0"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-31T02:00Z",
       "hora_local": "2026-12-30 21:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "11:15 - 1st",
       "transmision": [
         "NBA League Pass",
         "KJZZ-TV",
         "Jazz+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-mens-college-basketball-401911563",
+      "deporte": "Basquetbol",
+      "liga": "NCAA Men's Basketball",
+      "liga_id": "mens-college-basketball",
+      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+      "local": {
+        "nombre": "SIU Edwardsville Cougars",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
+        "marcador": "10"
+      },
+      "visitante": {
+        "nombre": "Lindenwood Lions",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
+        "marcador": "6"
+      },
+      "hora_utc": "2026-12-31T02:00Z",
+      "hora_local": "2026-12-30 21:00",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "15:14 - 1st",
+      "transmision": [
+        "ESPNU"
       ],
       "fuente": "ESPN"
     },
@@ -3359,48 +3386,21 @@
       "local": {
         "nombre": "UT Martin Skyhawks",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
-        "marcador": "0"
+        "marcador": "7"
       },
       "visitante": {
         "nombre": "Morehead State Eagles",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
-        "marcador": "0"
+        "marcador": "9"
       },
       "hora_utc": "2026-12-31T02:00Z",
       "hora_local": "2026-12-30 21:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "15:20 - 1st",
       "transmision": [
         "ESPN+"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-mens-college-basketball-401911563",
-      "deporte": "Basquetbol",
-      "liga": "NCAA Men's Basketball",
-      "liga_id": "mens-college-basketball",
-      "liga_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
-      "local": {
-        "nombre": "SIU Edwardsville Cougars",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Lindenwood Lions",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-31T02:00Z",
-      "hora_local": "2026-12-30 21:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
-      "transmision": [
-        "ESPNU"
       ],
       "fuente": "ESPN"
     },
@@ -3413,19 +3413,19 @@
       "local": {
         "nombre": "UCLA Bruins",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-        "marcador": "0"
+        "marcador": "12"
       },
       "visitante": {
         "nombre": "Northwestern Wildcats",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-        "marcador": "0"
+        "marcador": "5"
       },
       "hora_utc": "2026-12-31T02:00Z",
       "hora_local": "2026-12-30 21:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "3:51 - 1st",
       "transmision": [
         "B1G+"
       ],
@@ -3440,19 +3440,19 @@
       "local": {
         "nombre": "Gonzaga Bulldogs",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2250.png",
-        "marcador": "0"
+        "marcador": "6"
       },
       "visitante": {
         "nombre": "South Dakota State Jackrabbits",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png",
-        "marcador": "0"
+        "marcador": "8"
       },
       "hora_utc": "2026-12-31T02:00Z",
       "hora_local": "2026-12-30 21:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:53 - 1st",
       "transmision": [
         "YouTube"
       ],
@@ -3467,7 +3467,7 @@
       "local": {
         "nombre": "New Mexico Lobos",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-        "marcador": "0"
+        "marcador": "8"
       },
       "visitante": {
         "nombre": "UTEP Miners",
@@ -3476,10 +3476,10 @@
       },
       "hora_utc": "2026-12-31T02:00Z",
       "hora_local": "2026-12-30 21:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "5:09 - 1st",
       "transmision": [
         "CW"
       ],
@@ -3499,14 +3499,14 @@
       "visitante": {
         "nombre": "Kansas State Wildcats",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-        "marcador": "0"
+        "marcador": "6"
       },
       "hora_utc": "2026-12-31T02:00Z",
       "hora_local": "2026-12-30 21:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "4:58 - 1st",
       "transmision": [
         "ESPN+"
       ],
@@ -3521,19 +3521,19 @@
       "local": {
         "nombre": "Washington State Cougars",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
-        "marcador": "0"
+        "marcador": "11"
       },
       "visitante": {
         "nombre": "Cal State Los Angeles Golden Eagles",
         "logo": "https://a.espncdn.com/guid/99de27d1-8d1b-bc36-946f-3f8fd67f7a56/logos/default.png",
-        "marcador": "0"
+        "marcador": "7"
       },
       "hora_utc": "2026-12-31T02:00Z",
       "hora_local": "2026-12-30 21:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "STATUS_SCHEDULED",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "STATUS_IN_PROGRESS",
+      "detalle": "5:56 - 1st",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -3546,21 +3546,21 @@
       "local": {
         "nombre": "Tomateros de Culiacan",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 678
       },
       "visitante": {
         "nombre": "Mayos de Navojoa",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 676
       },
       "hora_utc": "2026-12-31T02:05:00Z",
       "hora_local": "2026-12-30 21:05",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -3573,21 +3573,21 @@
       "local": {
         "nombre": "Yaquis de Obregon",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 680
       },
       "visitante": {
         "nombre": "Venados de Mazatlan",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 679
       },
       "hora_utc": "2026-12-31T02:10:00Z",
       "hora_local": "2026-12-30 21:10",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "In Progress",
+      "estado_norm": "in",
+      "estado_codigo": "I",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -3600,21 +3600,21 @@
       "local": {
         "nombre": "Algodoneros de Guasave",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 5482
       },
       "visitante": {
         "nombre": "Caneros de los Mochis",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 675
       },
       "hora_utc": "2026-12-31T02:30:00Z",
       "hora_local": "2026-12-30 21:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Warmup",
+      "estado_norm": "in",
+      "estado_codigo": "PW",
+      "detalle": "Top 1st",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -5531,7 +5531,5 @@
       "fuente": "ESPN"
     }
   ],
-  "errores": [
-    "soccer/chi.1: <urlopen error _ssl.c:994: The handshake operation timed out>"
-  ]
+  "errores": []
 }
