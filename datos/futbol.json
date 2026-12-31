@@ -1,224 +1,9 @@
 {
-  "fecha": "2026-12-30",
-  "actualizado": "2026-12-30 21:13",
+  "fecha": "2026-12-31",
+  "actualizado": "2026-12-31 05:16",
   "deporte": "Fútbol",
-  "total": 69,
+  "total": 73,
   "eventos": [
-    {
-      "id": "espn-eng.1-401878730",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Coventry City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Brentford",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-        "marcador": "3"
-      },
-      "hora_utc": "2026-12-30T19:30Z",
-      "hora_local": "2026-12-30 14:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Peacock"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879193",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Crystal Palace",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "AFC Bournemouth",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-30T19:30Z",
-      "hora_local": "2026-12-30 14:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Peacock"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879191",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Fulham",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Arsenal",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-30T19:30Z",
-      "hora_local": "2026-12-30 14:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Peacock"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879188",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Manchester United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "Sunderland",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "marcador": "0"
-      },
-      "hora_utc": "2026-12-30T19:30Z",
-      "hora_local": "2026-12-30 14:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Peacock"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879187",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Newcastle United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "Nottingham Forest",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-30T19:30Z",
-      "hora_local": "2026-12-30 14:30",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Peacock"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879194",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Aston Villa",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "Liverpool",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "marcador": "5"
-      },
-      "hora_utc": "2026-12-30T20:15Z",
-      "hora_local": "2026-12-30 15:15",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "USA Net",
-        "Universo"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-eng.1-401879189",
-      "deporte": "Fútbol",
-      "liga": "English Premier League",
-      "liga_id": "eng.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "local": {
-        "nombre": "Ipswich Town",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-        "marcador": "0"
-      },
-      "visitante": {
-        "nombre": "Chelsea",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "marcador": "4"
-      },
-      "hora_utc": "2026-12-30T20:15Z",
-      "hora_local": "2026-12-30 15:15",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [
-        "Peacock"
-      ],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-por.1-401885356",
-      "deporte": "Fútbol",
-      "liga": "Portuguese Primeira Liga",
-      "liga_id": "por.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
-      "local": {
-        "nombre": "Estoril",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Alverca",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-30T20:15Z",
-      "hora_local": "2026-12-30 15:15",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
     {
       "id": "espn-ksa.1-401900844",
       "deporte": "Fútbol",
@@ -1824,6 +1609,322 @@
       },
       "hora_utc": "2027-01-05T20:15Z",
       "hora_local": "2027-01-05 15:15",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ita.1-401875070",
+      "deporte": "Fútbol",
+      "liga": "Italian Serie A",
+      "liga_id": "ita.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "local": {
+        "nombre": "Juventus",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Torino",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T11:30Z",
+      "hora_local": "2027-01-06 06:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "Paramount+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ita.1-401875087",
+      "deporte": "Fútbol",
+      "liga": "Italian Serie A",
+      "liga_id": "ita.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "local": {
+        "nombre": "Frosinone",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Bologna",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T14:00Z",
+      "hora_local": "2027-01-06 09:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "Paramount+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ita.1-401875033",
+      "deporte": "Fútbol",
+      "liga": "Italian Serie A",
+      "liga_id": "ita.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "local": {
+        "nombre": "Lecce",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Parma",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T14:00Z",
+      "hora_local": "2027-01-06 09:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "Paramount+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-esp.copa_del_rey-401945483",
+      "deporte": "Fútbol",
+      "liga": "Spanish Copa del Rey",
+      "liga_id": "esp.copa_del_rey",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+      "local": {
+        "nombre": "Antequera CF",
+        "logo": "",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Real Sociedad",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T15:30Z",
+      "hora_local": "2027-01-06 10:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ita.1-401874843",
+      "deporte": "Fútbol",
+      "liga": "Italian Serie A",
+      "liga_id": "ita.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "local": {
+        "nombre": "Atalanta",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Como",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T17:00Z",
+      "hora_local": "2027-01-06 12:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "Paramount+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-esp.copa_del_rey-401945484",
+      "deporte": "Fútbol",
+      "liga": "Spanish Copa del Rey",
+      "liga_id": "esp.copa_del_rey",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+      "local": {
+        "nombre": "Athletic Club",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Deportivo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T17:45Z",
+      "hora_local": "2027-01-06 12:45",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401879175",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Crystal Palace",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Chelsea",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T19:30Z",
+      "hora_local": "2027-01-06 14:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401879173",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Fulham",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Tottenham Hotspur",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T19:30Z",
+      "hora_local": "2027-01-06 14:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401879172",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Ipswich Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Coventry City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T19:30Z",
+      "hora_local": "2027-01-06 14:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ita.1-401874778",
+      "deporte": "Fútbol",
+      "liga": "Italian Serie A",
+      "liga_id": "ita.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "local": {
+        "nombre": "Lazio",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Internazionale",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T19:45Z",
+      "hora_local": "2027-01-06 14:45",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "Paramount+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-esp.copa_del_rey-401945482",
+      "deporte": "Fútbol",
+      "liga": "Spanish Copa del Rey",
+      "liga_id": "esp.copa_del_rey",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+      "local": {
+        "nombre": "CE Europa",
+        "logo": "",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Real Madrid",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T20:00Z",
+      "hora_local": "2027-01-06 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401879171",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Leeds United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Manchester City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-06T20:15Z",
+      "hora_local": "2027-01-06 15:15",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
