@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "actualizado": "2026-12-31 13:26",
+  "actualizado": "2026-12-31 19:01",
   "deporte": "Fútbol",
   "total": 73,
   "eventos": [
@@ -63,19 +63,19 @@
       "local": {
         "nombre": "Al Ittihad",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-        "marcador": "1"
+        "marcador": "2"
       },
       "visitante": {
         "nombre": "Al Taawoun",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-        "marcador": "1"
+        "marcador": "2"
       },
       "hora_utc": "2026-12-31T17:00Z",
       "hora_local": "2026-12-31 12:00",
-      "estado": "Second Half",
-      "estado_norm": "in",
-      "estado_codigo": "STATUS_SECOND_HALF",
-      "detalle": "64'",
+      "estado": "Full Time",
+      "estado_norm": "post",
+      "estado_codigo": "STATUS_FULL_TIME",
+      "detalle": "FT",
       "transmision": [],
       "fuente": "ESPN"
     },
@@ -635,7 +635,9 @@
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [
-        "NBC"
+        "NBC",
+        "Peacock",
+        "Universo"
       ],
       "fuente": "ESPN"
     },
@@ -926,7 +928,10 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "USA Net",
+        "Universo"
+      ],
       "fuente": "ESPN"
     },
     {
@@ -1138,7 +1143,9 @@
       "estado_norm": "pre",
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
-      "transmision": [],
+      "transmision": [
+        "Peacock"
+      ],
       "fuente": "ESPN"
     },
     {
