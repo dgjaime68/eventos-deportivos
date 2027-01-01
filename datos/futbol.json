@@ -1,84 +1,9 @@
 {
-  "fecha": "2026-12-31",
-  "actualizado": "2026-12-31 19:01",
+  "fecha": "2027-01-01",
+  "actualizado": "2027-01-01 02:53",
   "deporte": "Fútbol",
-  "total": 73,
+  "total": 80,
   "eventos": [
-    {
-      "id": "espn-ksa.1-401900844",
-      "deporte": "Fútbol",
-      "liga": "Saudi Pro League",
-      "liga_id": "ksa.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
-      "local": {
-        "nombre": "Al Ettifaq",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "Al Fayha",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-        "marcador": "1"
-      },
-      "hora_utc": "2026-12-31T13:10Z",
-      "hora_local": "2026-12-31 08:10",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ksa.1-401900842",
-      "deporte": "Fútbol",
-      "liga": "Saudi Pro League",
-      "liga_id": "ksa.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
-      "local": {
-        "nombre": "Al Kholood",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-        "marcador": "1"
-      },
-      "visitante": {
-        "nombre": "Al Hazem",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-        "marcador": "3"
-      },
-      "hora_utc": "2026-12-31T15:10Z",
-      "hora_local": "2026-12-31 10:10",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
-    {
-      "id": "espn-ksa.1-401900843",
-      "deporte": "Fútbol",
-      "liga": "Saudi Pro League",
-      "liga_id": "ksa.1",
-      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
-      "local": {
-        "nombre": "Al Ittihad",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-        "marcador": "2"
-      },
-      "visitante": {
-        "nombre": "Al Taawoun",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-        "marcador": "2"
-      },
-      "hora_utc": "2026-12-31T17:00Z",
-      "hora_local": "2026-12-31 12:00",
-      "estado": "Full Time",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FULL_TIME",
-      "detalle": "FT",
-      "transmision": [],
-      "fuente": "ESPN"
-    },
     {
       "id": "espn-ksa.1-401900845",
       "deporte": "Fútbol",
@@ -1937,6 +1862,268 @@
       "estado_codigo": "STATUS_SCHEDULED",
       "detalle": "",
       "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ksa.1-401900835",
+      "deporte": "Fútbol",
+      "liga": "Saudi Pro League",
+      "liga_id": "ksa.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
+      "local": {
+        "nombre": "Al Fayha",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Neom SC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T13:35Z",
+      "hora_local": "2027-01-07 08:35",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ksa.1-401900833",
+      "deporte": "Fútbol",
+      "liga": "Saudi Pro League",
+      "liga_id": "ksa.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
+      "local": {
+        "nombre": "Al Kholood",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Al Ittihad",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T15:10Z",
+      "hora_local": "2027-01-07 10:10",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ksa.1-401900836",
+      "deporte": "Fútbol",
+      "liga": "Saudi Pro League",
+      "liga_id": "ksa.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
+      "local": {
+        "nombre": "Al Fateh",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Al Nassr",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T16:30Z",
+      "hora_local": "2027-01-07 11:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ita.1-401874999",
+      "deporte": "Fútbol",
+      "liga": "Italian Serie A",
+      "liga_id": "ita.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "local": {
+        "nombre": "Sassuolo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Udinese",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T17:30Z",
+      "hora_local": "2027-01-07 12:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "Paramount+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-esp.copa_del_rey-401945485",
+      "deporte": "Fútbol",
+      "liga": "Spanish Copa del Rey",
+      "liga_id": "esp.copa_del_rey",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+      "local": {
+        "nombre": "Castellón",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Real Betis",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T18:00Z",
+      "hora_local": "2027-01-07 13:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-esp.copa_del_rey-401945486",
+      "deporte": "Fútbol",
+      "liga": "Spanish Copa del Rey",
+      "liga_id": "esp.copa_del_rey",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+      "local": {
+        "nombre": "Tenerife",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Sevilla",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T19:00Z",
+      "hora_local": "2027-01-07 14:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-ita.1-401874787",
+      "deporte": "Fútbol",
+      "liga": "Italian Serie A",
+      "liga_id": "ita.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "local": {
+        "nombre": "Napoli",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Cagliari",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T19:45Z",
+      "hora_local": "2027-01-07 14:45",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "Paramount+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-eng.1-401879170",
+      "deporte": "Fútbol",
+      "liga": "English Premier League",
+      "liga_id": "eng.1",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "local": {
+        "nombre": "Manchester United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Newcastle United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T20:00Z",
+      "hora_local": "2027-01-07 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-esp.copa_del_rey-401945504",
+      "deporte": "Fútbol",
+      "liga": "Spanish Copa del Rey",
+      "liga_id": "esp.copa_del_rey",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+      "local": {
+        "nombre": "Sporting Gijón",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Barcelona",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T20:00Z",
+      "hora_local": "2027-01-07 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-esp.copa_del_rey-401945505",
+      "deporte": "Fútbol",
+      "liga": "Spanish Copa del Rey",
+      "liga_id": "esp.copa_del_rey",
+      "liga_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+      "local": {
+        "nombre": "Valencia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Alavés",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-07T20:00Z",
+      "hora_local": "2027-01-07 15:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
       "fuente": "ESPN"
     }
   ]
