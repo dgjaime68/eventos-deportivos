@@ -1,31 +1,31 @@
 {
-  "fecha": "2027-01-01",
-  "actualizado": "2027-01-01 22:06",
+  "fecha": "2027-01-02",
+  "actualizado": "2027-01-02 06:07",
   "deporte": "Hockey",
-  "total": 5,
+  "total": 14,
   "eventos": [
     {
-      "id": "espn-nhl-401893042",
+      "id": "espn-nhl-401893048",
       "deporte": "Hockey",
       "liga": "National Hockey League",
       "liga_id": "nhl",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
       "local": {
-        "nombre": "Nashville Predators",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
-        "marcador": "4"
-      },
-      "visitante": {
         "nombre": "Florida Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-        "marcador": "3"
+        "marcador": "0"
       },
-      "hora_utc": "2027-01-01T19:00Z",
-      "hora_local": "2027-01-01 14:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final/SO",
+      "visitante": {
+        "nombre": "Montreal Canadiens",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-02T18:00Z",
+      "hora_local": "2027-01-02 13:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "ESPN+",
         "Scripps Sports"
@@ -33,67 +33,209 @@
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nhl-401893043",
+      "id": "espn-nhl-401893047",
       "deporte": "Hockey",
       "liga": "National Hockey League",
       "liga_id": "nhl",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
       "local": {
-        "nombre": "Chicago Blackhawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-        "marcador": "3"
+        "nombre": "Detroit Red Wings",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Edmonton Oilers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-02T20:30Z",
+      "hora_local": "2027-01-02 15:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "DSN",
+        "ABC32"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893049",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Tampa Bay Lightning",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Buffalo Sabres",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-03T00:00Z",
+      "hora_local": "2027-01-02 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "MSGB",
+        "The Spot - MTN"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893050",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Washington Capitals",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Ottawa Senators",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-03T00:00Z",
+      "hora_local": "2027-01-02 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "MNMT"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893051",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Carolina Hurricanes",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Nashville Predators",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-03T00:00Z",
+      "hora_local": "2027-01-02 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "Scripps Sports",
+        "CARNHL",
+        "WRAL-TV"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893052",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Columbus Blue Jackets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+        "marcador": "0"
       },
       "visitante": {
         "nombre": "Boston Bruins",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-        "marcador": "2"
+        "marcador": "0"
       },
-      "hora_utc": "2027-01-01T20:00Z",
-      "hora_local": "2027-01-01 15:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
+      "hora_utc": "2027-01-03T00:00Z",
+      "hora_local": "2027-01-02 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "ESPN+",
-        "CHSN",
+        "CBJNHL",
         "NESN"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nhl-401893044",
+      "id": "espn-nhl-401893053",
       "deporte": "Hockey",
       "liga": "National Hockey League",
       "liga_id": "nhl",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
       "local": {
-        "nombre": "Anaheim Ducks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
-        "marcador": "3"
+        "nombre": "Minnesota Wild",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+        "marcador": "0"
       },
       "visitante": {
-        "nombre": "New Jersey Devils",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-        "marcador": "1"
+        "nombre": "St. Louis Blues",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+        "marcador": "0"
       },
-      "hora_utc": "2027-01-01T21:00Z",
-      "hora_local": "2027-01-01 16:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
+      "hora_utc": "2027-01-03T00:00Z",
+      "hora_local": "2027-01-02 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "ESPN+",
-        "MSGSN",
-        "KCOP",
-        "Prime Video (Local)",
-        "Fox 11 Plus"
+        "Blues App",
+        "BN+",
+        "MINNHL"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nhl-401893045",
+      "id": "espn-nhl-401893054",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Winnipeg Jets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Calgary Flames",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-03T00:00Z",
+      "hora_local": "2027-01-02 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893055",
       "deporte": "Hockey",
       "liga": "National Hockey League",
       "liga_id": "nhl",
@@ -101,51 +243,168 @@
       "local": {
         "nombre": "San Jose Sharks",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-        "marcador": "1"
+        "marcador": "0"
       },
       "visitante": {
-        "nombre": "Philadelphia Flyers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
-        "marcador": "2"
+        "nombre": "Toronto Maple Leafs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+        "marcador": "0"
       },
-      "hora_utc": "2027-01-01T21:00Z",
-      "hora_local": "2027-01-01 16:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
+      "hora_utc": "2027-01-03T00:00Z",
+      "hora_local": "2027-01-02 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
         "ESPN+",
-        "NBC Sports Phil",
         "NBC Sports BA"
       ],
       "fuente": "ESPN"
     },
     {
-      "id": "espn-nhl-401893046",
+      "id": "espn-nhl-401893056",
       "deporte": "Hockey",
       "liga": "National Hockey League",
       "liga_id": "nhl",
       "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
       "local": {
-        "nombre": "Pittsburgh Penguins",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-        "marcador": "2"
+        "nombre": "Dallas Stars",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+        "marcador": "0"
       },
       "visitante": {
-        "nombre": "Minnesota Wild",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-        "marcador": "5"
+        "nombre": "Chicago Blackhawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+        "marcador": "0"
       },
-      "hora_utc": "2027-01-01T23:00Z",
-      "hora_local": "2027-01-01 18:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "STATUS_FINAL",
-      "detalle": "Final",
+      "hora_utc": "2027-01-03T01:00Z",
+      "hora_local": "2027-01-02 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
       "transmision": [
-        "MINNHL",
-        "NHL Net"
+        "ESPN+",
+        "CHSN",
+        "Prime Video (Local)"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893057",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Los Angeles Kings",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "New Jersey Devils",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-03T02:00Z",
+      "hora_local": "2027-01-02 21:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "MSG",
+        "ABTV"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893058",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Utah Mammoth",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Vancouver Canucks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-03T03:00Z",
+      "hora_local": "2027-01-02 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "Utah 16",
+        "Mammoth+"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893059",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Vegas Golden Knights",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "Colorado Avalanche",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-03T03:00Z",
+      "hora_local": "2027-01-02 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "Scripps Sports",
+        "Altitude Sports"
+      ],
+      "fuente": "ESPN"
+    },
+    {
+      "id": "espn-nhl-401893060",
+      "deporte": "Hockey",
+      "liga": "National Hockey League",
+      "liga_id": "nhl",
+      "liga_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+      "local": {
+        "nombre": "Seattle Kraken",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+        "marcador": "0"
+      },
+      "visitante": {
+        "nombre": "New York Islanders",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+        "marcador": "0"
+      },
+      "hora_utc": "2027-01-03T03:00Z",
+      "hora_local": "2027-01-02 22:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "STATUS_SCHEDULED",
+      "detalle": "",
+      "transmision": [
+        "ESPN+",
+        "MSGSN",
+        "KONG",
+        "Prime Video (Local)"
       ],
       "fuente": "ESPN"
     }

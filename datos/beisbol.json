@@ -1,63 +1,9 @@
 {
-  "fecha": "2027-01-01",
-  "actualizado": "2027-01-01 22:06",
+  "fecha": "2027-01-02",
+  "actualizado": "2027-01-02 06:07",
   "deporte": "Béisbol",
-  "total": 14,
+  "total": 24,
   "eventos": [
-    {
-      "id": "mlb-851224",
-      "deporte": "Béisbol",
-      "liga": "Australian Baseball League",
-      "liga_id": "mlb-595",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Sydney Blue Sox",
-        "logo": "",
-        "marcador": "6",
-        "id_equipo": 4069
-      },
-      "visitante": {
-        "nombre": "Brisbane Bandits",
-        "logo": "",
-        "marcador": "13",
-        "id_equipo": 4065
-      },
-      "hora_utc": "2027-01-01T08:00:00Z",
-      "hora_local": "2027-01-01 03:00",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "F",
-      "detalle": "Final",
-      "transmision": [],
-      "fuente": "MLB"
-    },
-    {
-      "id": "mlb-851280",
-      "deporte": "Béisbol",
-      "liga": "Australian Baseball League",
-      "liga_id": "mlb-595",
-      "liga_logo": "",
-      "local": {
-        "nombre": "Adelaide Giants",
-        "logo": "",
-        "marcador": "9",
-        "id_equipo": 4064
-      },
-      "visitante": {
-        "nombre": "Perth Heat",
-        "logo": "",
-        "marcador": "11",
-        "id_equipo": 4068
-      },
-      "hora_utc": "2027-01-01T08:30:00Z",
-      "hora_local": "2027-01-01 03:30",
-      "estado": "Final",
-      "estado_norm": "post",
-      "estado_codigo": "F",
-      "detalle": "Final",
-      "transmision": [],
-      "fuente": "MLB"
-    },
     {
       "id": "mlb-851217",
       "deporte": "Béisbol",
@@ -67,21 +13,21 @@
       "local": {
         "nombre": "Sydney Blue Sox",
         "logo": "",
-        "marcador": "",
+        "marcador": "1",
         "id_equipo": 4069
       },
       "visitante": {
         "nombre": "Brisbane Bandits",
         "logo": "",
-        "marcador": "",
+        "marcador": "2",
         "id_equipo": 4065
       },
       "hora_utc": "2027-01-02T07:00:00Z",
       "hora_local": "2027-01-02 02:00",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Final",
+      "estado_norm": "post",
+      "estado_codigo": "F",
+      "detalle": "Final",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -94,21 +40,21 @@
       "local": {
         "nombre": "Adelaide Giants",
         "logo": "",
-        "marcador": "",
+        "marcador": "3",
         "id_equipo": 4064
       },
       "visitante": {
         "nombre": "Perth Heat",
         "logo": "",
-        "marcador": "",
+        "marcador": "0",
         "id_equipo": 4068
       },
       "hora_utc": "2027-01-02T08:30:00Z",
       "hora_local": "2027-01-02 03:30",
-      "estado": "Scheduled",
-      "estado_norm": "pre",
-      "estado_codigo": "S",
-      "detalle": "",
+      "estado": "Game Over",
+      "estado_norm": "post",
+      "estado_codigo": "O",
+      "detalle": "Game Over",
       "transmision": [],
       "fuente": "MLB"
     },
@@ -356,6 +302,33 @@
       "fuente": "MLB"
     },
     {
+      "id": "mlb-851222",
+      "deporte": "Béisbol",
+      "liga": "Australian Baseball League",
+      "liga_id": "mlb-595",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Sydney Blue Sox",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 4069
+      },
+      "visitante": {
+        "nombre": "Brisbane Bandits",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 4065
+      },
+      "hora_utc": "2027-01-03T01:00:00Z",
+      "hora_local": "2027-01-02 20:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
       "id": "mlb-850231",
       "deporte": "Béisbol",
       "liga": "Liga Mexicana del Pacifico",
@@ -375,6 +348,303 @@
       },
       "hora_utc": "2027-01-03T01:05:00Z",
       "hora_local": "2027-01-02 20:05",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-851281",
+      "deporte": "Béisbol",
+      "liga": "Australian Baseball League",
+      "liga_id": "mlb-595",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Adelaide Giants",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 4064
+      },
+      "visitante": {
+        "nombre": "Perth Heat",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 4068
+      },
+      "hora_utc": "2027-01-03T03:30:00Z",
+      "hora_local": "2027-01-02 22:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-876302",
+      "deporte": "Béisbol",
+      "liga": "Liga de Beisbol Dominicano",
+      "liga_id": "mlb-131",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Aguilas Cibaenas",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 667
+      },
+      "visitante": {
+        "nombre": "Estrellas Orientales",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 669
+      },
+      "hora_utc": "2027-01-03T21:00:00Z",
+      "hora_local": "2027-01-03 16:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-876301",
+      "deporte": "Béisbol",
+      "liga": "Liga de Beisbol Dominicano",
+      "liga_id": "mlb-131",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Leones del Escogido",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 671
+      },
+      "visitante": {
+        "nombre": "Tigres del Licey",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 672
+      },
+      "hora_utc": "2027-01-03T21:00:00Z",
+      "hora_local": "2027-01-03 16:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-876362",
+      "deporte": "Béisbol",
+      "liga": "Liga Venezuela Beisbol Profesional",
+      "liga_id": "mlb-135",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Leones del Caracas",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 695
+      },
+      "visitante": {
+        "nombre": "Aguilas del Zulia",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 692
+      },
+      "hora_utc": "2027-01-03T21:00:00Z",
+      "hora_local": "2027-01-03 16:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-871965",
+      "deporte": "Béisbol",
+      "liga": "Liga de Beisbol Profesional Roberto Clemente",
+      "liga_id": "mlb-133",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Criollos de Caguas",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 686
+      },
+      "visitante": {
+        "nombre": "Gigantes de Carolina",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 687
+      },
+      "hora_utc": "2027-01-03T23:21:00Z",
+      "hora_local": "2027-01-03 18:21",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-871976",
+      "deporte": "Béisbol",
+      "liga": "Liga de Beisbol Profesional Roberto Clemente",
+      "liga_id": "mlb-133",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Leones de Ponce",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 689
+      },
+      "visitante": {
+        "nombre": "Indios de Mayaguez",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 688
+      },
+      "hora_utc": "2027-01-03T23:21:00Z",
+      "hora_local": "2027-01-03 18:21",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-876361",
+      "deporte": "Béisbol",
+      "liga": "Liga Venezuela Beisbol Profesional",
+      "liga_id": "mlb-135",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Tigres de Aragua",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 699
+      },
+      "visitante": {
+        "nombre": "Tiburones de La Guaira",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 698
+      },
+      "hora_utc": "2027-01-03T23:30:00Z",
+      "hora_local": "2027-01-03 18:30",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-850222",
+      "deporte": "Béisbol",
+      "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Naranjeros de Hermosillo",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 677
+      },
+      "visitante": {
+        "nombre": "Venados de Mazatlan",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 679
+      },
+      "hora_utc": "2027-01-04T00:00:00Z",
+      "hora_local": "2027-01-03 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-850217",
+      "deporte": "Béisbol",
+      "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Caneros de los Mochis",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 675
+      },
+      "visitante": {
+        "nombre": "Yaquis de Obregon",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 680
+      },
+      "hora_utc": "2027-01-04T00:00:00Z",
+      "hora_local": "2027-01-03 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-850227",
+      "deporte": "Béisbol",
+      "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Algodoneros de Guasave",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 5482
+      },
+      "visitante": {
+        "nombre": "Aguilas de Mexicali",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 673
+      },
+      "hora_utc": "2027-01-04T00:00:00Z",
+      "hora_local": "2027-01-03 19:00",
+      "estado": "Scheduled",
+      "estado_norm": "pre",
+      "estado_codigo": "S",
+      "detalle": "",
+      "transmision": [],
+      "fuente": "MLB"
+    },
+    {
+      "id": "mlb-850218",
+      "deporte": "Béisbol",
+      "liga": "Liga Mexicana del Pacifico",
+      "liga_id": "mlb-132",
+      "liga_logo": "",
+      "local": {
+        "nombre": "Tomateros de Culiacan",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 678
+      },
+      "visitante": {
+        "nombre": "Charros de Jalisco",
+        "logo": "",
+        "marcador": "",
+        "id_equipo": 674
+      },
+      "hora_utc": "2027-01-04T00:05:00Z",
+      "hora_local": "2027-01-03 19:05",
       "estado": "Scheduled",
       "estado_norm": "pre",
       "estado_codigo": "S",
